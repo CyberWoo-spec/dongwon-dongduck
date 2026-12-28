@@ -483,6 +483,71 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
 .light-x{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;height:44px;padding:0 14px;border-radius:999px;border:0;
   background:rgba(255,246,229,.14);color:var(--cream);font-weight:800;font-size:13px;cursor:pointer}
 .light-hint{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));font-size:12px;color:rgba(255,246,229,.6);white-space:nowrap}
+
+/* ---------- 주문·문의 폼 업그레이드: 제품 다중 체크 · 주문 정보 · 엑셀(.xlsx) ---------- */
+.toast{white-space:normal;text-align:center;border-radius:16px;line-height:1.45;max-width:min(440px,calc(100vw - 32px))}
+.inq-h{margin:24px 0 0;font-weight:800;font-size:18px;color:var(--green);letter-spacing:-.03em}
+.inq-h small{font-size:12px;font-weight:700;color:var(--muted);margin-left:4px}
+.pq-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:18px;flex-wrap:wrap}
+.pq-title{font-size:13px;font-weight:800;color:var(--green)}
+.pq-title small{font-weight:600;color:var(--muted);margin-left:4px}
+.pq-count{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:999px;background:var(--yellow-pale);border:1px solid #EAD27F;color:var(--green-d);font-size:12.5px;font-weight:800;white-space:nowrap}
+.pq-count.has{background:var(--green);border-color:var(--green);color:var(--cream)}
+.pq-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.pq-tool{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:40px;padding:0 12px;border-radius:999px;border:1.5px solid #D9CBA9;background:#FFFBF1;color:var(--green);font-size:12.5px;font-weight:800;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .08s}
+.pq-tool:active{transform:scale(.97)}
+.pq-tool .ic{width:14px;height:14px;stroke-width:2.6}
+.pq-tool.pq-load{border-color:var(--green);background:var(--green);color:var(--cream)}
+.pq-list{display:grid;gap:8px;margin-top:10px}
+@media(min-width:640px){.pq-list{grid-template-columns:1fr 1fr}}
+.pq-item{border:1.5px solid var(--line);border-radius:16px;background:#FFFBF2;padding:10px 12px;transition:border-color .15s,background .15s,box-shadow .15s}
+.pq-item.on{border-color:var(--green);background:#FFFDF8;box-shadow:0 6px 14px rgba(20,83,45,.1)}
+.pq-main{display:flex;align-items:flex-start;gap:10px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pq-chk{position:relative;flex:none;width:26px;height:26px;margin-top:1px}
+.pq-chk input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pq-box{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;border:2px solid #C7B793;background:#fff;color:transparent;pointer-events:none;transition:background .12s,border-color .12s}
+.pq-chk input:checked + .pq-box{background:var(--green);border-color:var(--green);color:var(--yellow)}
+.pq-chk input:focus-visible + .pq-box{outline:3px solid var(--yellow);outline-offset:2px}
+.pq-box .ic{width:16px;height:16px;stroke-width:3}
+.pq-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.pq-name{font-size:14.5px;font-weight:800;color:var(--ink);line-height:1.3;word-break:keep-all}
+.pq-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.pq-badge{display:inline-flex;align-items:center;height:22px;padding:0 7px;border-radius:999px;font-size:11px;font-weight:800;background:#F6ECD4;color:var(--green-d);border:1px solid #E3D3AF;white-space:nowrap}
+.pq-badge.cool{background:var(--sprout-pale);border-color:#B9D6A2;color:var(--green)}
+.pq-badge.frozen{background:var(--yellow-pale);border-color:#EAD27F;color:var(--green-d)}
+.pq-badge.set{background:var(--yellow);border-color:var(--yellow);color:var(--green-d)}
+.pq-sub{flex:1 0 100%;font-size:11px;line-height:1.45;color:var(--muted);word-break:keep-all}
+.pq-qty{display:flex;align-items:center;gap:8px;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.pq-item:not(.on) .pq-qty{display:none}
+.pq-qty-lbl{font-size:12px;font-weight:800;color:var(--green)}
+.pq-qty .stp{height:44px}
+.pq-qty .stp button{width:44px;height:42px}
+.pq-qty .stp input{width:54px;border:0;background:transparent;text-align:center;font-weight:800;font-size:16px;color:var(--ink);font-family:inherit;padding:0;-webkit-appearance:none;appearance:none;-moz-appearance:textfield}
+.pq-qty .stp input::-webkit-outer-spin-button,.pq-qty .stp input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.pq-qty-sum{margin-left:auto;font-size:12px;font-weight:800;color:var(--green-m)}
+.req{font-style:normal;color:var(--red);font-weight:800;margin-left:2px}
+.lbl-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.lbl-row > label{margin:0}
+.same-chk{display:inline-flex;align-items:center;gap:5px;margin:0;font-size:12px;font-weight:800;color:var(--green);cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.same-chk input{width:18px;height:18px;margin:0;accent-color:var(--green);cursor:pointer}
+.inp.sync{background:var(--cream-3);color:var(--green-d);font-weight:700}
+.inq-actions{display:grid;gap:8px;margin-top:18px}
+.inq-sms-btn{width:100%;min-height:56px;font-size:16.5px;background:var(--yellow);color:var(--green-d)}
+.inq-sms-btn .ic{width:19px;height:19px;stroke-width:2.4}
+.btn-green{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:54px;padding:0 16px;border-radius:16px;border:0;
+  background:var(--green);color:var(--cream);font-size:16px;font-weight:800;font-family:inherit;cursor:pointer;
+  box-shadow:0 10px 22px rgba(20,83,45,.24);transition:transform .08s;-webkit-tap-highlight-color:transparent}
+.btn-green:active{transform:scale(.98)}
+.btn-green .ic{width:19px;height:19px;stroke-width:2.4}
+.inq-sub-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.inq-mini{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:46px;padding:0 6px;border-radius:12px;
+  border:1.5px solid #D9CBA9;background:#FFFBF1;color:var(--green);font-size:13px;font-weight:800;font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .08s}
+.inq-mini:active{transform:scale(.97)}
+.inq-mini .ic{width:15px;height:15px;stroke-width:2.5}
+.inq-honest{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:var(--yellow-pale);border:1px solid #EAD27F;
+  font-size:12px;line-height:1.55;color:var(--ink-2);word-break:keep-all}
+.inq-honest b{color:var(--green-d);font-weight:800}
+.bag-cta .bag-xlsx{background:var(--green);border:1.5px solid var(--green);color:var(--cream)}
 </style>
 </head>
 <body>
@@ -497,6 +562,8 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <symbol id="i-arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
   <symbol id="i-minus" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
 </svg>
 
 <header class="hdr" id="hdr">
@@ -774,54 +841,72 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       </a>
 
       <form class="inq" id="inquiry" novalidate>
-        <h3>도매·납품 간편 견적 문의</h3>
-        <p class="inq-sub">아래 내용을 입력한 뒤 버튼을 누르면 <b>010-7707-7289</b>로 보낼 문의 문구가 만들어지고, 모바일에서는 문자 앱이 바로 열립니다. 전화 상담은 055-381-5252.</p>
+        <h3>주문·문의 · 도매·납품 견적</h3>
+        <p class="inq-sub">받으실 제품을 <b>여러 개 체크</b>하고 수량·주문 정보를 입력한 뒤 <b>010-7707-7289</b>로 문자를 보내거나 <b>엑셀(.xlsx)</b> 파일로 저장·공유하세요. 전화 상담은 055-381-5252.</p>
+
+        <div class="pq-head">
+          <span class="pq-title" id="pqTitle">제품 선택 <small>중복 체크 가능 · 세트 포함</small></span>
+          <span class="pq-count" id="pqCount" aria-live="polite">0개 제품 선택됨</span>
+        </div>
+        <div class="pq-tools">
+          <button type="button" class="pq-tool" id="pqAll">전체 선택</button>
+          <button type="button" class="pq-tool" id="pqNone">선택 해제</button>
+          <button type="button" class="pq-tool pq-load" id="pqLoadBag"><svg class="ic"><use href="#i-bag"></use></svg>문의함 내용 불러오기</button>
+        </div>
+        <div class="pq-list" id="pqList" role="group" aria-labelledby="pqTitle"></div>
+
+        <h4 class="inq-h">주문하시는 분</h4>
         <div class="row2">
           <div class="field">
-            <label for="inqCompany">상호 / 담당자</label>
-            <input class="inp" id="inqCompany" name="company" type="text" autocomplete="organization" placeholder="예: 동원식당 김철수">
-            <p class="err">상호 또는 담당자를 입력해 주세요.</p>
+            <label for="inqName">고객 이름 <em class="req" aria-hidden="true">*</em></label>
+            <input class="inp" id="inqName" name="name" type="text" autocomplete="name" placeholder="예: 홍길동">
+            <p class="err">고객 이름을 입력해 주세요.</p>
           </div>
           <div class="field">
-            <label for="inqPhone">연락처</label>
-            <input class="inp" id="inqPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="예: 010-0000-0000">
-            <p class="err">연락처를 입력해 주세요.</p>
+            <div class="lbl-row">
+              <label for="inqDepositor">입금자 이름</label>
+              <label class="same-chk" for="inqSameDepositor"><input type="checkbox" id="inqSameDepositor"><span>고객 이름과 동일</span></label>
+            </div>
+            <input class="inp" id="inqDepositor" name="depositor" type="text" autocomplete="name" placeholder="예: 홍길동 (다르면 입력)">
           </div>
         </div>
         <div class="field">
-          <label for="inqProduct">관심 제품</label>
-          <select class="inp" id="inqProduct" name="product">
-            <option value="">관심 제품을 선택해 주세요</option>
-            <option value="전체 제품 상담">전체 제품 상담</option>
-            <option value="웰빙오리 양념불고기 1.2kg (냉장)">웰빙오리 양념불고기 1.2kg (냉장)</option>
-            <option value="웰빙오리 양념불고기 500g (냉동)">웰빙오리 양념불고기 500g (냉동)</option>
-            <option value="간장 양념 오리 주물럭 500g (냉동)">간장 양념 오리 주물럭 500g (냉동)</option>
-            <option value="신선 생오리 슬라이스 1.2kg (냉장)">신선 생오리 슬라이스 1.2kg (냉장)</option>
-            <option value="오리훈제 바베큐 슬라이스 1kg (냉장)">오리훈제 바베큐 슬라이스 1kg (냉장)</option>
-            <option value="웰빙 닭갈비 1kg~6kg (냉장)">웰빙 닭갈비 1kg~6kg (냉장)</option>
-            <option value="오리 함박 스테이크 600g 4입 (냉동)">오리 함박 스테이크 600g 4입 (냉동)</option>
-            <option value="동덕이 세트 (반반 패밀리·홈쇼핑·소포장)">동덕이 세트 (반반 패밀리·홈쇼핑·소포장)</option>
-            <option value="OEM·기타 문의">OEM·기타 문의</option>
-          </select>
+          <label for="inqPhone">전화번호 <em class="req" aria-hidden="true">*</em></label>
+          <input class="inp" id="inqPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="예: 010-0000-0000">
+          <p class="err">전화번호를 입력해 주세요.</p>
         </div>
         <div class="field">
-          <label for="inqNeed">수량 / 용도</label>
-          <input class="inp" id="inqNeed" name="need" type="text" placeholder="예: 식당용 1.2kg 주 200kg / 홈쇼핑 세트 500세트">
+          <label for="inqAddress">주소 <em class="req" aria-hidden="true">*</em></label>
+          <input class="inp" id="inqAddress" name="address" type="text" autocomplete="street-address" placeholder="예: 경남 양산시 물금읍 오봉로 86 101동 1001호">
+          <p class="err">배송 주소를 입력해 주세요.</p>
         </div>
         <div class="field">
-          <label for="inqNote">요청 사항 <small>선택</small></label>
-          <textarea class="inp" id="inqNote" name="note" rows="3" placeholder="예: 샘플 요청, 납부 조건, 희망 납기일 등"></textarea>
+          <label for="inqCompany">상호 / 업체명 <small>선택</small></label>
+          <input class="inp" id="inqCompany" name="company" type="text" autocomplete="organization" placeholder="예: 동원식당">
         </div>
-        <button type="submit" class="btn-main inq-btn">문자로 견적 문의 보내기</button>
+        <div class="field">
+          <label for="inqNote">기타 사항 <small>선택</small></label>
+          <textarea class="inp" id="inqNote" name="note" rows="3" placeholder="예: 희망 배송일, 샘플 요청, 세금계산서 여부 등"></textarea>
+        </div>
+
+        <div class="inq-actions">
+          <button type="submit" class="btn-main inq-sms-btn" id="inqSend"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 보내기</button>
+          <button type="button" class="btn-green" id="inqXlsx"><svg class="ic"><use href="#i-doc"></use></svg>엑셀(.xlsx)로 저장 · 문자/카톡 공유</button>
+          <div class="inq-sub-btns">
+            <button type="button" class="inq-mini" id="inqXlsxDl"><svg class="ic"><use href="#i-doc"></use></svg>엑셀 파일만 다운로드</button>
+            <button type="button" class="inq-mini" id="inqCopy"><svg class="ic"><use href="#i-copy"></use></svg>내용 복사</button>
+          </div>
+        </div>
+        <p class="inq-honest">휴대폰 보안상 웹 버튼이 문자 앱에 엑셀 파일을 자동으로 붙이진 못해요. <b>엑셀 저장·공유</b>를 누르시면 공유 창에서 문자·카카오톡을 골라 파일을 바로 첨부하실 수 있습니다. (수신 번호: 010-7707-7289)</p>
 
         <div class="inq-result" id="inqResult" hidden>
           <pre id="inqText"></pre>
           <div class="res-btns">
             <a class="btn-gold" id="inqCall" href="tel:055-381-5252"><svg class="ic"><use href="#i-phone"></use></svg>055-381-5252 전화하기</a>
             <a class="btn-outline-light" id="inqSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289 문자 보내기</a>
-            <button type="button" class="btn-outline-light" id="inqCopy">문의 문구 복사</button>
+            <button type="button" class="btn-outline-light" id="inqCopy2"><svg class="ic"><use href="#i-copy"></use></svg>내용 복사</button>
           </div>
-          <p class="res-hint">전화 상담은 055-381-5252, 문자 문의는 010-7707-7289로 받습니다. 모바일에서 누르면 010-7707-7289 문자 앱이 바로 열립니다. PC에서는 복사해서 보내 주세요. ‘문의 문구 복사’로 복사해 카카오톡·문자에 붙여넣어도 됩니다. 입력한 내용은 이 화면에 자동 저장되어 다음에 열어도 그대로 남아 있습니다.</p>
+          <p class="res-hint">문자로 보내거나, 위 ‘엑셀(.xlsx)로 저장 · 문자/카톡 공유’로 파일을 만들어 010-7707-7289로 보내 주세요. 입력한 내용과 체크한 제품은 이 화면에 자동 저장되어 다음에 열어도 그대로 남아 있습니다.</p>
         </div>
       </form>
     </div>
@@ -1325,7 +1410,8 @@ function renderBag(){
     + '<p class="bag-save">담은 수량은 자동으로 저장돼요. 단가·배송비는 상담 후 확정됩니다.</p>'
     + '<div class="bag-cta">'
     +   '<a class="bag-sms" href="'+smsHref(bagInquiryText())+'"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 문의</a>'
-    +   '<button type="button" class="bag-copy" data-bag-copy>문의 내용 복사</button>'
+    +   '<button type="button" class="bag-xlsx" data-bag-xlsx><svg class="ic"><use href="#i-doc"></use></svg>엑셀(.xlsx) 저장·공유</button>'
+    +   '<button type="button" class="bag-copy" data-bag-copy><svg class="ic"><use href="#i-copy"></use></svg>문의 내용 복사</button>'
     + '</div>';
   foot.hidden=false;
   $('#bagFootN').textContent = bagTotal();
@@ -1337,6 +1423,8 @@ $('#bagBody').addEventListener('click',function(e){
   if(bq){ var id=bq.getAttribute('data-bq'); var d=parseInt(bq.getAttribute('data-d'),10)||0; setQty(id,getQty(id)+d); return; }
   var bx=e.target.closest('[data-bx]');
   if(bx){ setQty(bx.getAttribute('data-bx'),0); return; }
+  var bx2=e.target.closest('[data-bag-xlsx]');
+  if(bx2){ exportBagExcel(); return; }
   var cp=e.target.closest('[data-bag-copy]');
   if(cp){ copyText(bagInquiryText(), '문의 내용을 복사했어요'); return; }
   var go=e.target.closest('#bagGoProducts');
@@ -1345,8 +1433,9 @@ $('#bagBody').addEventListener('click',function(e){
 $('#toInq').addEventListener('click',function(){
   closeSheet();
   setTimeout(function(){
+    if(bagTotal()>0) applyBagToForm(true);
     goTo('#inquiry');
-    setTimeout(function(){var c=$('#inqCompany'); if(c) try{c.focus({preventScroll:true});}catch(e){}},450);
+    setTimeout(function(){var c=$('#inqName'); if(c) try{c.focus({preventScroll:true});}catch(e){}},450);
   },180);
 });
 $('#bagBtn').addEventListener('click',function(){ openSheet('bag'); });
@@ -1366,34 +1455,239 @@ document.addEventListener('click',function(e){
   if(ad){ addItem(ad.getAttribute('data-add'),1); return; }
 });
 
-/* ---------------- inquiry form (saved per field) ---------------- */
-var INQ=[
-  ['#inqCompany','dw_inq_company'],
-  ['#inqPhone','dw_inq_phone'],
-  ['#inqProduct','dw_inq_product'],
-  ['#inqNeed','dw_inq_need'],
-  ['#inqNote','dw_inq_note']
-];
-INQ.forEach(function(pair){
-  var el=$(pair[0]), key=pair[1];
-  var saved=null;
-  try{ saved=localStorage.getItem(key); }catch(e){}
-  if(saved!==null){
-    if(el.tagName==='SELECT'){
-      var ok=false;
-      for(var i=0;i<el.options.length;i++){ if(el.options[i].value===saved) ok=true; }
-      el.value = ok ? saved : '';
-    } else {
-      el.value = saved;
+/* ---------------- 주문·문의 폼: 제품 다중 체크 + 수량 ---------------- */
+var SEL_KEY='dw_order_sel';
+var sel={};
+var hadSavedSel=false;
+try{
+  var rawSel=localStorage.getItem(SEL_KEY);
+  if(rawSel){
+    var parsed=JSON.parse(rawSel);
+    if(parsed && typeof parsed==='object'){
+      ALL.forEach(function(it){
+        var q=parseInt(parsed[it.id],10);
+        if(q>0) sel[it.id]=Math.min(999,q);
+      });
     }
   }
-  var ev = el.tagName==='SELECT' ? 'change' : 'input';
-  el.addEventListener(ev,function(){
-    try{ if(el.value) localStorage.setItem(key,el.value); else localStorage.removeItem(key); }catch(e){}
-    var f=el.closest('.field');
-    if(f && el.value.trim()) f.classList.remove('error');
+}catch(e){}
+hadSavedSel=Object.keys(sel).length>0;
+
+function clampQty(n){ n=parseInt(n,10); if(isNaN(n)||n<1) n=1; if(n>999) n=999; return n; }
+function saveSel(){
+  try{
+    var o={}; Object.keys(sel).forEach(function(k){ if(sel[k]>0) o[k]=sel[k]; });
+    if(Object.keys(o).length) localStorage.setItem(SEL_KEY, JSON.stringify(o));
+    else localStorage.removeItem(SEL_KEY);
+  }catch(e){}
+}
+function specOf(it){ return it.weight ? (it.weight+' · '+it.storage) : '세트 · 구성 상담'; }
+function labelOf(it){ return it.name + (it.weight ? (' '+it.weight+' ('+it.storage+')') : ' (세트)'); }
+function selectedItems(){
+  var out=[];
+  ALL.forEach(function(it){ if(sel[it.id]>0) out.push({it:it, q:sel[it.id]}); });
+  return out;
+}
+
+function pqItemHTML(it){
+  var inside;
+  if(it.weight){
+    inside = '<span class="pq-badge">'+it.weight+'</span>'
+      + (it.storage==='냉동' ? '<span class="pq-badge frozen">냉동</span>' : '<span class="pq-badge cool">냉장</span>')
+      + (it.badge ? '<span class="pq-badge set">'+it.badge+'</span>' : '');
+  } else {
+    inside = '<span class="pq-badge set">세트</span><span class="pq-sub">'+it.meta+'</span>';
+  }
+  var on = sel[it.id]>0;
+  var q = on ? sel[it.id] : 1;
+  return '<div class="pq-item'+(on?' on':'')+'" data-pqitem="'+it.id+'">'
+    + '<label class="pq-main" for="pq_'+it.id+'">'
+    +   '<span class="pq-chk"><input type="checkbox" id="pq_'+it.id+'" data-pqchk="'+it.id+'"'+(on?' checked':'')+'><span class="pq-box"><svg class="ic"><use href="#i-check"></use></svg></span></span>'
+    +   '<span class="pq-info"><span class="pq-name">'+it.name+'</span><span class="pq-meta">'+inside+'</span></span>'
+    + '</label>'
+    + '<div class="pq-qty">'
+    +   '<span class="pq-qty-lbl">수량</span>'
+    +   '<div class="stp" role="group" aria-label="'+it.name+' 수량">'
+    +     '<button type="button" data-pqminus="'+it.id+'" aria-label="'+it.name+' 수량 빼기"><svg class="ic"><use href="#i-minus"></use></svg></button>'
+    +     '<input type="number" min="1" max="999" step="1" inputmode="numeric" value="'+q+'" data-pqqty="'+it.id+'" aria-label="'+it.name+' 수량">'
+    +     '<button type="button" data-pqplus="'+it.id+'" aria-label="'+it.name+' 수량 더하기"><svg class="ic"><use href="#i-plus"></use></svg></button>'
+    +   '</div>'
+    +   '<span class="pq-qty-sum" data-pqsum="'+it.id+'">'+q+'개</span>'
+    + '</div>'
+    + '</div>';
+}
+
+var pqList=$('#pqList');
+function renderPqList(){
+  pqList.innerHTML = ALL.map(pqItemHTML).join('');
+  updatePqUI();
+}
+function updatePqUI(){
+  var n=selectedItems().length, total=0;
+  Object.keys(sel).forEach(function(k){ total+=sel[k]; });
+  var cnt=$('#pqCount');
+  cnt.textContent = n ? (n+'개 제품 선택됨 · 총 '+total+'개') : '0개 제품 선택됨';
+  cnt.classList.toggle('has', n>0);
+  ALL.forEach(function(it){
+    var item=$('[data-pqitem="'+it.id+'"]',pqList); if(!item) return;
+    var on=sel[it.id]>0;
+    var ck=$('[data-pqchk="'+it.id+'"]',pqList);
+    if(ck && ck.checked!==on) ck.checked=on;
+    item.classList.toggle('on',on);
+    var inp=$('[data-pqqty="'+it.id+'"]',pqList);
+    if(inp && on && document.activeElement!==inp) inp.value=sel[it.id];
+    var sum=$('[data-pqsum="'+it.id+'"]',pqList);
+    if(sum && on) sum.textContent='총 '+sel[it.id]+'개';
+  });
+}
+pqList.addEventListener('change',function(e){
+  var t=e.target;
+  if(t && t.getAttribute && t.getAttribute('data-pqchk')){
+    var id=t.getAttribute('data-pqchk');
+    var inp=$('[data-pqqty="'+id+'"]',pqList);
+    if(t.checked){ sel[id]=clampQty(inp.value); inp.value=sel[id]; }
+    else { delete sel[id]; }
+    saveSel(); updatePqUI(); return;
+  }
+  if(t && t.getAttribute && t.getAttribute('data-pqqty')){
+    var id2=t.getAttribute('data-pqqty');
+    var v=clampQty(t.value); t.value=v;
+    if(sel[id2]>0){ sel[id2]=v; saveSel(); updatePqUI(); }
+  }
+});
+pqList.addEventListener('input',function(e){
+  var t=e.target;
+  if(!(t && t.getAttribute && t.getAttribute('data-pqqty'))) return;
+  var id=t.getAttribute('data-pqqty');
+  var v=parseInt(t.value,10);
+  if(v>=1 && v<=999 && sel[id]>0){ sel[id]=v; saveSel(); updatePqUI(); }
+});
+pqList.addEventListener('click',function(e){
+  var minus=e.target.closest('[data-pqminus]');
+  var plus=e.target.closest('[data-pqplus]');
+  if(!minus && !plus) return;
+  var id=(minus||plus).getAttribute(minus?'data-pqminus':'data-pqplus');
+  var inp=$('[data-pqqty="'+id+'"]',pqList);
+  var nx=clampQty(clampQty(inp.value) + (plus?1:-1));
+  inp.value=nx;
+  if(sel[id]>0){ sel[id]=nx; saveSel(); updatePqUI(); }
+});
+$('#pqAll').addEventListener('click',function(){
+  ALL.forEach(function(it){ if(!(sel[it.id]>0)) sel[it.id]=1; });
+  saveSel(); updatePqUI();
+  toast('제품 '+ALL.length+'종을 모두 체크했어요 · 수량을 조정해 주세요');
+});
+$('#pqNone').addEventListener('click',function(){
+  sel={}; saveSel(); updatePqUI();
+  toast('제품 선택을 모두 해제했어요');
+});
+function applyBagToForm(silent){
+  var items=bagItems();
+  if(!items.length){
+    if(!silent) toast('문의함이 비어 있어요 · 제품 카드의 ‘문의함 담기’로 먼저 담아 주세요');
+    return false;
+  }
+  items.forEach(function(x){ sel[x.it.id]=Math.min(999,x.q); });
+  saveSel(); updatePqUI();
+  if(!silent) toast('문의함의 '+items.length+'개 제품을 불러왔어요 (총 '+bagTotal()+'개)');
+  return true;
+}
+$('#pqLoadBag').addEventListener('click',function(){ applyBagToForm(false); });
+
+/* ---------------- 고객 / 주문 정보 (localStorage 자동 저장) ---------------- */
+var FIELDS=[
+  ['#inqCompany','dw_inq_company'],
+  ['#inqName','dw_inq_name'],
+  ['#inqDepositor','dw_inq_depositor'],
+  ['#inqPhone','dw_inq_phone'],
+  ['#inqAddress','dw_inq_address'],
+  ['#inqNote','dw_inq_note']
+];
+var nameInp=$('#inqName'), depInp=$('#inqDepositor'), sameChk=$('#inqSameDepositor'), phoneInp=$('#inqPhone'), addrInp=$('#inqAddress');
+function storeField(key,val){ try{ if(val) localStorage.setItem(key,val); else localStorage.removeItem(key); }catch(e){} }
+FIELDS.forEach(function(pair){
+  var el=$(pair[0]), key=pair[1];
+  var saved=null; try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved!==null) el.value=saved;
+  el.addEventListener('input',function(){
+    storeField(key, el.value.trim());
+    var f=el.closest('.field'); if(f && el.value.trim()) f.classList.remove('error');
   });
 });
+function syncDepositor(){
+  if(sameChk.checked){
+    depInp.value=nameInp.value;
+    depInp.readOnly=true;
+    depInp.classList.add('sync');
+    storeField('dw_inq_depositor', depInp.value.trim());
+  } else {
+    depInp.readOnly=false;
+    depInp.classList.remove('sync');
+  }
+}
+try{ sameChk.checked = localStorage.getItem('dw_inq_same_dep')==='1'; }catch(e){}
+nameInp.addEventListener('input',function(){
+  if(sameChk.checked){ depInp.value=nameInp.value; storeField('dw_inq_depositor', depInp.value.trim()); }
+});
+sameChk.addEventListener('change',function(){
+  try{ if(sameChk.checked) localStorage.setItem('dw_inq_same_dep','1'); else localStorage.removeItem('dw_inq_same_dep'); }catch(e){}
+  syncDepositor();
+  toast(sameChk.checked ? '입금자 이름을 고객 이름과 똑같이 맞췄어요' : '입금자 이름을 직접 입력할 수 있어요');
+});
+syncDepositor();
+
+function valOf(s){ var el=$(s); return el ? el.value.trim() : ''; }
+function orderFromList(list){
+  var o={
+    name: valOf('#inqName'), depositor: valOf('#inqDepositor'), phone: valOf('#inqPhone'),
+    address: valOf('#inqAddress'), company: valOf('#inqCompany'), note: valOf('#inqNote'),
+    items: [], totalQty: 0
+  };
+  if(sameChk.checked && o.name) o.depositor=o.name;
+  list.forEach(function(x){
+    var it=x.it;
+    o.items.push({id:it.id, name:it.name, spec:specOf(it), qty:x.q, note:(it.weight?'':(it.meta||'')), label:labelOf(it)});
+    o.totalQty += x.q;
+  });
+  return o;
+}
+function collectOrder(){ return orderFromList(selectedItems()); }
+
+function orderText(o){
+  o = o || collectOrder();
+  var lines=['[동원축산 동덕이 주문·문의]'];
+  lines.push('· 고객 이름: '+(o.name||''));
+  lines.push('· 입금자 이름: '+(o.depositor||'(미입력)'));
+  lines.push('· 전화번호: '+(o.phone||''));
+  lines.push('· 주소: '+(o.address||''));
+  if(o.company) lines.push('· 상호 / 업체명: '+o.company);
+  if(o.note) lines.push('· 기타 사항: '+o.note.replace(/\s*\n\s*/g,' / '));
+  lines.push('· 선택 제품 ('+o.items.length+'종 · 총 '+o.totalQty+'개)');
+  o.items.forEach(function(it,i){ lines.push('  '+(i+1)+'. '+it.label+' × '+it.qty); });
+  lines.push('· 단가·배송비 상담 부탁드립니다.');
+  return lines.join('\n');
+}
+
+function validateOrder(){
+  var checks=[
+    {el:nameInp, msg:'고객 이름을 입력해 주세요'},
+    {el:phoneInp, msg:'전화번호를 입력해 주세요'},
+    {el:addrInp, msg:'배송 주소를 입력해 주세요'}
+  ];
+  var firstBad=null, firstMsg='';
+  checks.forEach(function(c){
+    var bad=!c.el.value.trim();
+    var f=c.el.closest('.field'); if(f) f.classList.toggle('error',bad);
+    if(bad && !firstBad){ firstBad=c.el; firstMsg=c.msg; }
+  });
+  if(firstBad){ toast(firstMsg); try{firstBad.focus({preventScroll:true});}catch(e){} return false; }
+  if(!selectedItems().length){
+    toast('받으실 제품을 1개 이상 체크해 주세요');
+    var f=$('[data-pqchk]',pqList); if(f){ try{f.focus({preventScroll:true});}catch(e){} }
+    return false;
+  }
+  return true;
+}
 
 /* ---------------- 외부 웹용: 문자(sms:) 링크 · 문구 복사 ---------------- */
 function isIOSDevice(){
@@ -1443,62 +1737,191 @@ function copyText(txt, okMsg){
 
 function bagInquiryText(){
   var items=bagItems();
-  var company=$('#inqCompany').value.trim();
-  var phone=$('#inqPhone').value.trim();
-  var sel=$('#inqProduct');
-  var prod = sel.value ? sel.options[sel.selectedIndex].text : '';
-  var need=$('#inqNeed').value.trim();
-  var note=$('#inqNote').value.trim();
-  var lines=['[동원축산 동덕이 견적 문의]'];
-  if(company) lines.push('· 상호/담당자: '+company);
-  if(phone) lines.push('· 연락처: '+phone);
-  lines.push('· 문의함: '+items.map(function(x){
-    var it=x.it;
-    return it.name + (it.weight ? (' '+it.weight) : '') + ' × '+x.q;
-  }).join(', '));
-  if(prod) lines.push('· 관심 제품: '+prod);
-  if(need) lines.push('· 수량·용도: '+need);
-  if(note) lines.push('· 요청 사항: '+note);
+  var name=valOf('#inqName'), dep=valOf('#inqDepositor'), phone=valOf('#inqPhone');
+  var addr=valOf('#inqAddress'), company=valOf('#inqCompany'), note=valOf('#inqNote');
+  if(sameChk.checked && name) dep=name;
+  var lines=['[동원축산 동덕이 주문·문의]'];
+  if(name) lines.push('· 고객 이름: '+name);
+  if(dep) lines.push('· 입금자 이름: '+dep);
+  if(phone) lines.push('· 전화번호: '+phone);
+  if(addr) lines.push('· 주소: '+addr);
+  if(company) lines.push('· 상호 / 업체명: '+company);
+  if(note) lines.push('· 기타 사항: '+note.replace(/\s*\n\s*/g,' / '));
+  lines.push('· 문의함 ('+items.length+'종):');
+  items.forEach(function(x,i){ lines.push('  '+(i+1)+'. '+labelOf(x.it)+' × '+x.q); });
   lines.push('· 단가·배송비 상담 부탁드립니다.');
   return lines.join('\n');
 }
 
-function buildInquiryText(){
-  var company=$('#inqCompany').value.trim();
-  var phone=$('#inqPhone').value.trim();
-  var sel=$('#inqProduct');
-  var prod = sel.value ? sel.options[sel.selectedIndex].text : '';
-  var need=$('#inqNeed').value.trim();
-  var note=$('#inqNote').value.trim();
-  var items=bagItems();
-  var lines=[];
-  lines.push('[동원축산 동덕이 도매·납품 견적 문의]');
-  lines.push('· 상호/담당자: '+company);
-  lines.push('· 연락처: '+phone);
-  lines.push('· 관심 제품: '+(prod||'미지정'));
-  if(need) lines.push('· 수량·용도: '+need);
-  if(note) lines.push('· 요청 사항: '+note);
-  if(items.length){
-    lines.push('· 문의함: '+items.map(function(x){
-      var it=x.it;
-      return it.name + (it.weight ? (' '+it.weight) : '') + ' × '+x.q;
-    }).join(', '));
-  }
-  return lines.join('\n');
+/* ---------------- 엑셀(.xlsx) 생성 · 공유 · 다운로드 ---------------- */
+var xlsxLib={state:0, cbs:[], flush:function(ok){
+  var cbs=xlsxLib.cbs; xlsxLib.cbs=[];
+  cbs.forEach(function(f){ try{ f(ok); }catch(e){} });
+}};
+function loadXlsx(cb){
+  if(window.XLSX){ cb(true); return; }
+  if(xlsxLib.state===2){ cb(false); return; }
+  xlsxLib.cbs.push(cb);
+  if(xlsxLib.state===1) return;
+  xlsxLib.state=1;
+  var s=document.createElement('script');
+  s.src='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';
+  s.async=true;
+  s.onload=function(){
+    if(window.XLSX){ xlsxLib.state=3; xlsxLib.flush(true); }
+    else { xlsxLib.state=2; xlsxLib.flush(false); }
+  };
+  s.onerror=function(){ xlsxLib.state=2; xlsxLib.flush(false); };
+  document.head.appendChild(s);
+  setTimeout(function(){ if(xlsxLib.state===1){ xlsxLib.state=2; xlsxLib.flush(false); } }, 8000);
 }
+function pad2(n){ return (n<10?'0':'')+n; }
+function stampNow(d){
+  d=d||new Date();
+  return ''+d.getFullYear()+pad2(d.getMonth()+1)+pad2(d.getDate())+'_'+pad2(d.getHours())+pad2(d.getMinutes());
+}
+function fmtDateTime(d){
+  var days=['일','월','화','수','목','금','토'];
+  return d.getFullYear()+'.'+pad2(d.getMonth()+1)+'.'+pad2(d.getDate())+' ('+days[d.getDay()]+') '+pad2(d.getHours())+':'+pad2(d.getMinutes());
+}
+function buildOrderAOA(o, when){
+  var aoa=[];
+  aoa.push(['동원축산 동덕이 주문·문의서']);
+  aoa.push([]);
+  aoa.push(['작성 일시', fmtDateTime(when)]);
+  aoa.push(['수신처', '010-7707-7289']);
+  aoa.push(['고객 이름', o.name||'']);
+  aoa.push(['입금자 이름', o.depositor||'']);
+  aoa.push(['전화번호', o.phone||'']);
+  aoa.push(['배송 주소', o.address||'']);
+  aoa.push(['상호 / 업체명', o.company||'']);
+  aoa.push(['기타 사항', o.note||'']);
+  aoa.push([]);
+  aoa.push(['선택 제품 ('+o.items.length+'종 · 총 '+o.totalQty+'개)']);
+  aoa.push(['번호','제품명','규격·보관','수량','비고']);
+  o.items.forEach(function(it,i){ aoa.push([i+1, it.name, it.spec, it.qty, it.note||'']); });
+  if(!o.items.length) aoa.push(['-','선택한 제품이 없습니다.','','','']);
+  aoa.push([]);
+  aoa.push(['총 선택 품목 수', o.items.length+'종']);
+  aoa.push(['총 수량 합계', o.totalQty+'개']);
+  return aoa;
+}
+function buildCheckAOA(o){
+  var map={};
+  o.items.forEach(function(it){ map[it.id]=it.qty; });
+  var aoa=[['번호','구분','제품명','규격·보관','체크','수량']];
+  ALL.forEach(function(it,i){
+    aoa.push([i+1, it.weight?'제품':'세트', it.name, specOf(it), map[it.id]?'O':'', map[it.id]||'']);
+  });
+  return aoa;
+}
+function makeOrderWorkbook(o, when){
+  var wb=XLSX.utils.book_new();
+  var ws=XLSX.utils.aoa_to_sheet(buildOrderAOA(o, when));
+  ws['!cols']=[{wch:16},{wch:32},{wch:22},{wch:8},{wch:34}];
+  try{ ws['!merges']=[{s:{r:0,c:0},e:{r:0,c:4}}]; }catch(e){}
+  XLSX.utils.book_append_sheet(wb, ws, '주문_문의서');
+  var ws2=XLSX.utils.aoa_to_sheet(buildCheckAOA(o));
+  ws2['!cols']=[{wch:6},{wch:8},{wch:30},{wch:22},{wch:8},{wch:8}];
+  XLSX.utils.book_append_sheet(wb, ws2, '제품_체크표');
+  return wb;
+}
+function csvFromAOA(aoa){
+  return aoa.map(function(r){
+    return (r||[]).map(function(c){
+      var s=(c===null||c===undefined)?'':String(c);
+      if(/[",\r\n]/.test(s)) s='"'+s.replace(/"/g,'""')+'"';
+      return s;
+    }).join(',');
+  }).join('\r\n');
+}
+function toFile(blob,name){
+  try{ return new File([blob], name, {type: blob.type}); }
+  catch(e){ blob.name=name; return blob; }
+}
+function makeOrderFile(o, kind, cb){
+  var when=new Date();
+  var base='동원축산_동덕이_'+(kind==='bag'?'문의함':'주문문의')+'_'+stampNow(when);
+  loadXlsx(function(ok){
+    if(ok && window.XLSX){
+      try{
+        var wb=makeOrderWorkbook(o, when);
+        var arr=XLSX.write(wb, {bookType:'xlsx', type:'array'});
+        var blob=new Blob([arr], {type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+        cb({file:toFile(blob, base+'.xlsx'), name:base+'.xlsx', ext:'xlsx'});
+        return;
+      }catch(e){}
+    }
+    try{
+      var csv='\ufeff'+csvFromAOA(buildOrderAOA(o, when))+'\r\n\r\n'+csvFromAOA(buildCheckAOA(o));
+      var blob2=new Blob([csv], {type:'text/csv;charset=utf-8'});
+      cb({file:toFile(blob2, base+'.csv'), name:base+'.csv', ext:'csv'});
+    }catch(e2){
+      toast('파일을 만들지 못했어요 · 잠시 후 다시 시도해 주세요');
+    }
+  });
+}
+function downloadFile(res){
+  try{
+    var url=URL.createObjectURL(res.file);
+    var a=document.createElement('a');
+    a.href=url; a.download=res.name;
+    a.style.position='fixed'; a.style.left='-9999px'; a.style.top='0';
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ try{ document.body.removeChild(a); }catch(e){} try{ URL.revokeObjectURL(url); }catch(e2){} }, 4000);
+  }catch(e){
+    toast('파일 저장을 열지 못했어요 · 브라우저에서 다시 시도해 주세요');
+  }
+}
+function toastSaved(res){
+  if(res.ext==='xlsx') toast('엑셀 파일을 저장했어요 · 문자나 카카오톡에 첨부해 010-7707-7289로 보내 주세요');
+  else toast('엑셀 라이브러리를 못 불러와 CSV로 저장했어요 · 엑셀에서 바로 열립니다');
+}
+function shareFile(res, o){
+  var title='동원축산 동덕이 주문·문의';
+  var text='동원축산 동덕이 주문·문의 ('+o.items.length+'종 · 총 '+o.totalQty+'개)';
+  var f=res.file;
+  if(navigator.canShare && navigator.share && f && f.name){
+    var can=false; try{ can=navigator.canShare({files:[f]}); }catch(e){ can=false; }
+    if(can){
+      try{
+        navigator.share({files:[f], title:title, text:text}).then(function(){
+          toast('공유 창을 열었어요 · 문자·카카오톡을 골라 010-7707-7289로 보내 주세요');
+        }).catch(function(){
+          downloadFile(res);
+          toastSaved(res);
+        });
+        return;
+      }catch(e){}
+    }
+  }
+  downloadFile(res);
+  toastSaved(res);
+}
+function handleOrderExcel(share){
+  if(!validateOrder()) return;
+  var o=collectOrder();
+  makeOrderFile(o, 'order', function(res){
+    if(share) shareFile(res, o);
+    else { downloadFile(res); toastSaved(res); }
+  });
+}
+function exportBagExcel(){
+  var items=bagItems();
+  if(!items.length){ toast('문의함이 비어 있어요'); return; }
+  var o=orderFromList(items);
+  makeOrderFile(o, 'bag', function(res){ shareFile(res, o); });
+}
+$('#inqXlsx').addEventListener('click', function(){ handleOrderExcel(true); });
+$('#inqXlsxDl').addEventListener('click', function(){ handleOrderExcel(false); });
 
+/* ---------------- 문자 보내기 · 복사 ---------------- */
 $('#inquiry').addEventListener('submit',function(e){
   e.preventDefault();
-  var company=$('#inqCompany'), phone=$('#inqPhone');
-  var firstBad=null;
-  [company,phone].forEach(function(el){
-    var bad=!el.value.trim();
-    el.closest('.field').classList.toggle('error',bad);
-    if(bad && !firstBad) firstBad=el;
-  });
-  if(firstBad){ toast('상호/담당자와 연락처를 먼저 입력해 주세요'); try{firstBad.focus();}catch(e){} return; }
-  var txt=buildInquiryText();
-  $('#inqText').textContent = txt;
+  if(!validateOrder()) return;
+  var o=collectOrder();
+  var txt=orderText(o);
+  $('#inqText').textContent=txt;
   var href=smsHref(txt);
   var sms=$('#inqSms'); if(sms) sms.setAttribute('href', href);
   var res=$('#inqResult'); res.hidden=false;
@@ -1507,13 +1930,27 @@ $('#inquiry').addEventListener('submit',function(e){
     toast('010-7707-7289 문자 앱을 여는 중이에요');
     launchSms(href);
   } else {
-    toast('견적 문의 문구를 만들었어요 · 복사해서 010-7707-7289로 보내 주세요');
+    toast('주문·문의 문구를 만들었어요 · 010-7707-7289로 복사해 보내 주세요');
   }
 });
-
 $('#inqCopy').addEventListener('click',function(){
-  copyText($('#inqText').textContent, '문의 문구를 복사했어요');
+  if(!validateOrder()) return;
+  var txt=orderText(collectOrder());
+  $('#inqText').textContent=txt;
+  var res=$('#inqResult'); res.hidden=false;
+  var sms=$('#inqSms'); if(sms) sms.setAttribute('href', smsHref(txt));
+  copyText(txt, '주문·문의 내용을 복사했어요');
 });
+$('#inqCopy2').addEventListener('click',function(){
+  copyText($('#inqText').textContent, '주문·문의 내용을 복사했어요');
+});
+
+/* ---------------- init: 제품 체크 목록 복원 / 문의함 자동 반영 ---------------- */
+renderPqList();
+if(!hadSavedSel && bagTotal()>0){
+  bagItems().forEach(function(x){ sel[x.it.id]=Math.min(999,x.q); });
+  saveSel(); updatePqUI();
+}
 
 /* ---------------- init ---------------- */
 bindSmsLinks();
