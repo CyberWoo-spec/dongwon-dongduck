@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#14532D">
-<meta name="description" content="동원축산 동덕이 — 덕분에, 맛있게. 경남 양산 물금 동원축산의 국내산 유황오리 양념불고기, 훈제, 오리함박, 웰빙 닭갈비 7종. 도매·납품·홈쇼핑 상담 055-381-5252.">
+<meta name="description" content="동원축산 동덕이 — 덕분에, 맛있게. 경남 양산 물금 동원축산의 국내산 유황오리 양념불고기, 훈제, 오리함박, 웰빙 닭갈비 7종. 도매·납품·홈쇼핑 상담 전화 055-381-5252, 주문·문의 문자 010-7707-7289.">
 <title>동원축산 동덕이 — 덕분에, 맛있게. | 양산 물금</title>
 <link rel="icon" type="image/svg+xml" href="assets/emblem-green.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="동원축산 동덕이">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="동원축산 동덕이 — 덕분에, 맛있게.">
-<meta property="og:description" content="경남 양산 물금 동원축산의 국내산 유황오리 양념불고기, 훈제, 오리함박, 웰빙 닭갈비 7종. 도매·납품·홈쇼핑 상담 055-381-5252.">
+<meta property="og:description" content="경남 양산 물금 동원축산의 국내산 유황오리 양념불고기, 훈제, 오리함박, 웰빙 닭갈비 7종. 도매·납품·홈쇼핑 상담 전화 055-381-5252, 주문·문의 문자 010-7707-7289.">
 <meta property="og:url" content="https://cyberwoo-spec.github.io/dongwon-dongduck/">
 <meta property="og:image" content="https://cyberwoo-spec.github.io/dongwon-dongduck/assets/og-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -274,6 +274,10 @@ section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top
 .set-meta{margin:0;font-size:12px;font-weight:700;color:var(--green-m);line-height:1.5;word-break:keep-all}
 .set-desc{margin:0 0 8px;font-size:12.5px;color:var(--ink-2);line-height:1.55;word-break:keep-all}
 .set-card .btn-add{margin-top:auto}
+.set-cta{display:grid;grid-template-columns:1fr;gap:6px;margin-top:6px}
+.set-cta a{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:42px;border-radius:12px;border:1.5px solid #D9CBA9;background:#FFFBF1;color:var(--green);font-weight:800;font-size:12.5px;text-decoration:none;padding:0 6px;-webkit-tap-highlight-color:transparent}
+.set-cta a.set-sms{border-color:var(--green);background:var(--green);color:var(--cream)}
+.set-cta a .ic{width:15px;height:15px;stroke-width:2.5}
 
 /* ---------- b2b ---------- */
 .b2b{padding:46px 0 56px;background:var(--cream)}
@@ -289,9 +293,17 @@ section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top
 .call-ic .ic{width:22px;height:22px}
 .call-tx{display:flex;flex-direction:column;min-width:0}
 .call-tx small{font-size:11.5px;font-weight:700;color:var(--yellow-l)}
-.call-tx strong{font-weight:800;font-size:25px;line-height:1.15;color:var(--cream);letter-spacing:.01em}
+.call-tx strong{font-weight:800;font-size:25px;line-height:1.15;color:var(--cream);letter-spacing:.01em;white-space:nowrap}
 .call-tx span{font-size:11.5px;color:#CFE0CE;line-height:1.4;margin-top:2px}
 .call-go{margin-left:auto;flex:none;background:var(--yellow);color:var(--green-d);font-weight:800;font-size:13.5px;padding:11px 14px;border-radius:12px;white-space:nowrap}
+@media(max-width:420px){.call-card{padding:14px;gap:10px}.call-card .call-tx strong{font-size:21px}.call-card .call-go{padding:9px 10px;font-size:12.5px}}
+.sms-card{display:flex;align-items:center;gap:10px;margin-top:10px;padding:14px;border-radius:22px;
+  background:#FFFDF8;border:2px solid var(--green);color:var(--green);box-shadow:0 10px 24px rgba(20,83,45,.12);text-decoration:none}
+.sms-card .call-ic{background:var(--yellow);color:var(--green-d)}
+.sms-card .call-tx small{color:var(--green-m)}
+.sms-card .call-tx strong{color:var(--green);font-size:21px;white-space:nowrap;letter-spacing:-.01em}
+.sms-card .call-tx span{color:var(--ink-2)}
+.sms-card .call-go{background:var(--green);color:var(--cream);padding:9px 10px;font-size:12.5px}
 
 .inq{margin-top:16px;background:#FFFDF8;border:1.5px solid var(--line);border-radius:24px;padding:18px 16px;box-shadow:0 10px 26px rgba(20,83,45,.07)}
 .inq h3{margin:0;font-weight:800;font-size:23px;color:var(--green);letter-spacing:-.03em}
@@ -316,11 +328,12 @@ select.inp{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.
 .inq-result pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:'Pretendard',sans-serif;font-size:13.5px;line-height:1.65;color:var(--cream);-webkit-user-select:text;user-select:text}
 .res-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
 .res-btns .btn-gold{grid-column:1/-1;min-height:48px;font-size:14.5px;border:0;cursor:pointer}
+.res-btns .btn-outline-light{grid-column:1/-1}
 .res-btns .btn-gold .ic{width:16px;height:16px;stroke-width:2.6}
 .btn-outline-light{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:5px;border-radius:12px;
   border:1.5px solid rgba(255,246,229,.45);color:var(--cream);font-weight:800;font-size:14px;text-decoration:none;padding:0 12px}
 button.btn-outline-light{background:transparent;font-family:inherit;cursor:pointer}
-@media(min-width:640px){.res-btns{grid-template-columns:1.3fr 1fr 1fr}.res-btns .btn-gold{grid-column:auto}}
+@media(min-width:640px){.res-btns{grid-template-columns:1.2fr 1.2fr 1fr}.res-btns .btn-gold,.res-btns .btn-outline-light{grid-column:auto}}
 .res-hint{margin:10px 0 0;font-size:11.5px;line-height:1.55;color:#CFE0CE}
 
 /* ---------- footer ---------- */
@@ -391,6 +404,9 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
 .stp.sm button{width:36px;height:38px}
 .stp.sm span{min-width:24px;font-size:14px}
 .sheet-foot .btn-add{flex:1;height:52px;font-size:16px;border-radius:16px}
+.ps-foot{flex-wrap:wrap;row-gap:8px}
+.ps-sms{flex:1 0 100%;height:46px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:14px;background:var(--green);color:var(--cream);font-weight:800;font-size:14.5px;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.ps-sms .ic{width:16px;height:16px;stroke-width:2.5}
 
 /* product sheet */
 .ps-media{display:grid;grid-template-columns:.88fr 1.12fr;gap:8px}
@@ -439,7 +455,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
 .bi-x{flex:none;width:44px;height:44px;border-radius:12px;border:1.5px solid #D9CBA9;background:#FFFBF1;color:var(--green);display:grid;place-items:center;cursor:pointer}
 .bi-x .ic{width:16px;height:16px;stroke-width:2.4}
 .bag-save{margin:14px 0 0;font-size:12px;color:var(--muted);line-height:1.5}
-.bag-cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.bag-cta{display:grid;grid-template-columns:1fr;gap:8px;margin-top:12px}
 .bag-cta a,.bag-cta button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:12px;
   font-weight:800;font-size:13.5px;text-decoration:none;cursor:pointer;font-family:inherit;padding:0 10px;-webkit-tap-highlight-color:transparent}
 .bag-cta .bag-sms,.bag-cta .bag-copy{background:#FFFBF1;border:1.5px solid #D9CBA9;color:var(--green)}
@@ -448,9 +464,11 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
 .bf-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--green)}
 .bf-top b{font-weight:800;font-size:19px;color:var(--green-m);margin:0 1px}
 .bf-note{font-size:11.5px;font-weight:600;color:var(--muted)}
-.bf-btns{display:flex;gap:8px}
-.bf-btns .btn-line.big{flex:1;height:50px;font-size:13.5px;gap:5px;padding:0 8px}
-.bf-btns .btn-add.big{flex:1;height:50px;font-size:14px;border-radius:14px}
+.bf-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bf-btns .btn-line.big{height:50px;font-size:13.5px;gap:5px;padding:0 8px}
+.bf-btns .btn-add.big{height:50px;font-size:14px;border-radius:14px}
+.bf-btns .bf-sms{grid-column:1/-1;height:48px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:14px;background:var(--yellow);color:var(--green-d);font-weight:800;font-size:14px;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.bf-btns .bf-sms .ic{width:16px;height:16px;stroke-width:2.6}
 .bag-empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:26px 10px}
 .bag-empty .ic.big{width:46px;height:46px;color:#B9A98A;stroke-width:1.6}
 .bag-empty p{margin:0;font-size:14px;line-height:1.6;color:var(--ink-2)}
@@ -473,6 +491,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
   <symbol id="i-snow" viewBox="0 0 24 24"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="4.9" y1="4.9" x2="19.1" y2="19.1"/><line x1="19.1" y1="4.9" x2="4.9" y2="19.1"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
@@ -677,18 +696,30 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
           <p class="set-meta">양념오리불고기 + 웰빙 닭갈비 · 분리 포장 합포장</p>
           <p class="set-desc">오리와 닭을 반반씩 — 온 가족이 둘러앉기 좋은 한 상. 구성·중량 상담 환영.</p>
           <button type="button" class="btn-add" data-add="set1" data-label="세트 문의 담기">세트 문의 담기</button>
+          <div class="set-cta">
+            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 오리·닭 반반 패밀리 세트 — 구성·중량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 010-7707-7289</a>
+            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+          </div>
         </article>
         <article class="set-card">
           <h4>홈쇼핑·선물세트</h4>
           <p class="set-meta">공영홈쇼핑·인포벨·라이브커머스·명절 선물 구성</p>
           <p class="set-desc">방송·선물용 세트 구성과 식품 QA·영상 제작까지 함께 상담해요.</p>
           <button type="button" class="btn-add" data-add="set2" data-label="세트 문의 담기">세트 문의 담기</button>
+          <div class="set-cta">
+            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 홈쇼핑·선물세트 — 구성·수량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 010-7707-7289</a>
+            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+          </div>
         </article>
         <article class="set-card">
           <h4>캠핑·혼밥 소포장</h4>
           <p class="set-meta">500g 단위 소포장 — 양념불고기·간장 주물럭·닭갈비</p>
           <p class="set-desc">1~2인 가구, 캠핑·혼밥 한 끼에 딱 맞는 크기.</p>
           <button type="button" class="btn-add" data-add="set3" data-label="세트 문의 담기">세트 문의 담기</button>
+          <div class="set-cta">
+            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 캠핑·혼밥 소포장 세트 — 구성·수량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 010-7707-7289</a>
+            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+          </div>
         </article>
       </div>
     </div>
@@ -725,16 +756,26 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       <a class="call-card" href="tel:0553815252">
         <span class="call-ic"><svg class="ic"><use href="#i-phone"></use></svg></span>
         <span class="call-tx">
-          <small>바로 전화 상담 · 양산 물금</small>
+          <small>대표전화 상담 · 양산 물금</small>
           <strong>055-381-5252</strong>
-          <span>고객센터·납품문의 055-381-5252, 5282 · FAX 055-383-2451</span>
+          <span>대표전화 055-381-5252, 5282 · FAX 055-383-2451</span>
         </span>
         <span class="call-go">전화 걸기</span>
       </a>
 
+      <a class="sms-card" id="smsCard" href="sms:01077077289" data-sms-text="[동원축산 동덕이 주문·문의] 단가·납품·주문 상담 부탁드립니다.">
+        <span class="call-ic"><svg class="ic"><use href="#i-chat"></use></svg></span>
+        <span class="call-tx">
+          <small>주문·문의 문자 접수</small>
+          <strong>010-7707-7289</strong>
+          <span>문자로 주문·문의를 보내면 내용이 자동으로 채워져요</span>
+        </span>
+        <span class="call-go">문자 보내기</span>
+      </a>
+
       <form class="inq" id="inquiry" novalidate>
         <h3>도매·납품 간편 견적 문의</h3>
-        <p class="inq-sub">아래 내용을 입력해 두면 자동으로 저장되고, 버튼 한 번으로 담당자에게 전달할 문의 문구가 만들어집니다.</p>
+        <p class="inq-sub">아래 내용을 입력한 뒤 버튼을 누르면 <b>010-7707-7289</b>로 보낼 문의 문구가 만들어지고, 모바일에서는 문자 앱이 바로 열립니다. 전화 상담은 055-381-5252.</p>
         <div class="row2">
           <div class="field">
             <label for="inqCompany">상호 / 담당자</label>
@@ -771,16 +812,16 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
           <label for="inqNote">요청 사항 <small>선택</small></label>
           <textarea class="inp" id="inqNote" name="note" rows="3" placeholder="예: 샘플 요청, 납부 조건, 희망 납기일 등"></textarea>
         </div>
-        <button type="submit" class="btn-main inq-btn">견적 문의 문구 만들기</button>
+        <button type="submit" class="btn-main inq-btn">문자로 견적 문의 보내기</button>
 
         <div class="inq-result" id="inqResult" hidden>
           <pre id="inqText"></pre>
           <div class="res-btns">
             <a class="btn-gold" id="inqCall" href="tel:055-381-5252"><svg class="ic"><use href="#i-phone"></use></svg>055-381-5252 전화하기</a>
-            <a class="btn-outline-light" id="inqSms" href="sms:055-381-5252">문자로 문의 보내기</a>
+            <a class="btn-outline-light" id="inqSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289 문자 보내기</a>
             <button type="button" class="btn-outline-light" id="inqCopy">문의 문구 복사</button>
           </div>
-          <p class="res-hint">전화 버튼으로 바로 통화하거나, ‘문자로 문의 보내기’를 누르면 위 문의 내용이 문자 앱에 자동으로 채워져요. ‘문의 문구 복사’로 복사해 카카오톡·문자에 붙여넣어도 됩니다. 입력한 내용은 이 화면에 자동 저장되어 다음에 열어도 그대로 남아 있습니다.</p>
+          <p class="res-hint">전화 상담은 055-381-5252, 문자 문의는 010-7707-7289로 받습니다. 모바일에서 누르면 010-7707-7289 문자 앱이 바로 열립니다. PC에서는 복사해서 보내 주세요. ‘문의 문구 복사’로 복사해 카카오톡·문자에 붙여넣어도 됩니다. 입력한 내용은 이 화면에 자동 저장되어 다음에 열어도 그대로 남아 있습니다.</p>
         </div>
       </form>
     </div>
@@ -802,7 +843,8 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       <div><span>대표</span>김소정</div>
       <div><span>사업자등록번호</span><b>248-24-00480</b></div>
       <div><span>주소</span>경남 양산시 물금읍 범어 647-6 / 오봉로 86</div>
-      <div><span>고객센터·납품문의</span><a href="tel:0553815252">055-381-5252</a>, <a href="tel:0553815282">5282</a> · FAX 055-383-2451</div>
+      <div><span>대표전화·납품문의</span><a href="tel:0553815252">055-381-5252</a>, <a href="tel:0553815282">5282</a> · FAX 055-383-2451</div>
+      <div><span>주문·문의 문자</span><a href="sms:01077077289" data-sms-text="[동원축산 동덕이 주문·문의] 단가·주문 상담 부탁드립니다.">010-7707-7289</a></div>
       <div><span>부정·불량 축산물 신고</span>국번없이 <b>1399</b></div>
     </div>
     <div class="foot-links">
@@ -835,13 +877,14 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       <button type="button" class="sheet-x" data-close aria-label="닫기"><svg class="ic"><use href="#i-x"></use></svg></button>
     </div>
     <div class="sheet-body" id="prodBody"></div>
-    <div class="sheet-foot">
+    <div class="sheet-foot ps-foot">
       <div class="stp" role="group" aria-label="수량 선택">
         <button type="button" id="psMinus" aria-label="수량 빼기"><svg class="ic"><use href="#i-minus"></use></svg></button>
         <span id="psQtyN" aria-live="polite">1</span>
         <button type="button" id="psPlus" aria-label="수량 더하기"><svg class="ic"><use href="#i-plus"></use></svg></button>
       </div>
       <button type="button" class="btn-add" id="psAdd">문의함에 1개 담기</button>
+      <a class="ps-sms" id="psSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 주문·문의</a>
     </div>
   </section>
 
@@ -855,6 +898,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
     <div class="sheet-foot bag-foot" id="bagFoot" hidden>
       <div class="bf-top"><span>총 <b id="bagFootN">0</b>개</span><span class="bf-note">단가·배송비 상담 후 확정</span></div>
       <div class="bf-btns">
+        <a class="bf-sms" id="bagFootSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 주문·문의</a>
         <a class="btn-line big" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
         <button type="button" class="btn-add big" id="toInq">견적 문의 폼으로</button>
       </div>
@@ -1187,6 +1231,15 @@ function productSheetHTML(p){
 function syncPsFoot(){
   $('#psQtyN').textContent = psQty;
   $('#psAdd').textContent = '문의함에 '+psQty+'개 담기';
+  var sms=$('#psSms');
+  if(sms && psId){
+    var p=null;
+    for(var i=0;i<PRODUCTS.length;i++){ if(PRODUCTS[i].id===psId){p=PRODUCTS[i];break;} }
+    if(p){
+      var txt='[동원축산 동덕이 주문·문의]\n· 제품: '+p.name+' '+p.weight+(p.storage?' ('+p.storage+')':'')+'\n· 수량: '+psQty+'개\n· 단가·주문 상담 부탁드립니다.';
+      sms.setAttribute('href', smsHref(txt));
+    }
+  }
 }
 
 function openProduct(id){
@@ -1271,11 +1324,12 @@ function renderBag(){
   body.innerHTML = rows
     + '<p class="bag-save">담은 수량은 자동으로 저장돼요. 단가·배송비는 상담 후 확정됩니다.</p>'
     + '<div class="bag-cta">'
-    +   '<a class="bag-sms" href="'+smsHref(bagInquiryText())+'">문자로 문의 보내기</a>'
+    +   '<a class="bag-sms" href="'+smsHref(bagInquiryText())+'"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 문의</a>'
     +   '<button type="button" class="bag-copy" data-bag-copy>문의 내용 복사</button>'
     + '</div>';
   foot.hidden=false;
   $('#bagFootN').textContent = bagTotal();
+  var bfs=$('#bagFootSms'); if(bfs) bfs.setAttribute('href', smsHref(bagInquiryText()));
 }
 
 $('#bagBody').addEventListener('click',function(e){
@@ -1348,7 +1402,26 @@ function isIOSDevice(){
 }
 function smsHref(txt){
   // iOS는 sms:번호&body=..., Android는 sms:번호?body=... 형식을 사용해요
-  return 'sms:055-381-5252' + (isIOSDevice() ? '&' : '?') + 'body=' + encodeURIComponent(txt);
+  return 'sms:01077077289' + (isIOSDevice() ? '&' : '?') + 'body=' + encodeURIComponent(txt);
+}
+function isMobileDevice(){
+  var ua=navigator.userAgent||'';
+  return /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
+}
+function launchSms(href){
+  try{
+    var a=document.createElement('a');
+    a.setAttribute('href', href);
+    a.style.position='fixed'; a.style.left='-9999px'; a.style.top='0';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function(){ try{ document.body.removeChild(a); }catch(e){} }, 1200);
+  }catch(err){
+    try{ window.location.href=href; }catch(e2){}
+  }
+}
+function bindSmsLinks(){
+  $$('a[data-sms-text]').forEach(function(a){ a.setAttribute('href', smsHref(a.getAttribute('data-sms-text'))); });
 }
 function copyText(txt, okMsg){
   function fallback(){
@@ -1424,11 +1497,18 @@ $('#inquiry').addEventListener('submit',function(e){
     if(bad && !firstBad) firstBad=el;
   });
   if(firstBad){ toast('상호/담당자와 연락처를 먼저 입력해 주세요'); try{firstBad.focus();}catch(e){} return; }
-  $('#inqText').textContent = buildInquiryText();
-  var sms=$('#inqSms'); if(sms) sms.setAttribute('href', smsHref($('#inqText').textContent));
+  var txt=buildInquiryText();
+  $('#inqText').textContent = txt;
+  var href=smsHref(txt);
+  var sms=$('#inqSms'); if(sms) sms.setAttribute('href', href);
   var res=$('#inqResult'); res.hidden=false;
   try{ res.scrollIntoView({behavior:'smooth',block:'nearest'}); }catch(e){}
-  toast('견적 문의 문구를 만들었어요');
+  if(isMobileDevice()){
+    toast('010-7707-7289 문자 앱을 여는 중이에요');
+    launchSms(href);
+  } else {
+    toast('견적 문의 문구를 만들었어요 · 복사해서 010-7707-7289로 보내 주세요');
+  }
 });
 
 $('#inqCopy').addEventListener('click',function(){
@@ -1436,6 +1516,7 @@ $('#inqCopy').addEventListener('click',function(){
 });
 
 /* ---------------- init ---------------- */
+bindSmsLinks();
 renderGrid();
 refreshBag();
 onScroll();
