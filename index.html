@@ -40,7 +40,7 @@
   --ink:#222222; --ink-2:#555047; --muted:#7B7465;
   --sprout:#7FB069; --sprout-pale:#EAF3E3;
   --line:#E7DAC0; --line-2:#F0E7D2;
-  --hdr:60px;
+  --hdr:60px; --kbar:0px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -51,7 +51,7 @@ img{max-width:100%}
 button{font-family:inherit}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
-section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top) + 62px)}
+section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top) + var(--kbar) + 62px)}
 .ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 16px}
 @media(min-width:760px){.wrap{padding:0 24px}}
@@ -97,7 +97,7 @@ section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top
 
 /* ---------- hero ---------- */
 .hero{position:relative;overflow:hidden;color:var(--cream);
-  padding:calc(var(--hdr) + env(safe-area-inset-top) + 22px) 0 70px;background:var(--green)}
+  padding:calc(var(--hdr) + env(safe-area-inset-top) + var(--kbar) + 22px) 0 70px;background:var(--green)}
 .hero::after{content:'';position:absolute;right:-90px;top:-70px;width:300px;height:300px;border-radius:50%;
   background:rgba(255,197,61,.1);pointer-events:none}
 .hero-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px}
@@ -161,7 +161,7 @@ section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top
 
 /* ---------- products ---------- */
 .products{padding:40px 0 46px;background:var(--cream)}
-.tabs-bar{position:sticky;top:calc(var(--hdr) + env(safe-area-inset-top));z-index:40;margin:16px -16px 0;padding:10px 16px;
+.tabs-bar{position:sticky;top:calc(var(--hdr) + env(safe-area-inset-top) + var(--kbar));z-index:40;margin:16px -16px 0;padding:10px 16px;
   background:rgba(255,246,229,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
   border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
 .tabs-bar.stuck{border-bottom-color:var(--line);box-shadow:0 8px 18px rgba(20,83,45,.07)}
@@ -558,6 +558,33 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
 .bag-cta .bag-xlsx,.bag-cta .bag-csv{background:#FFFBF1;border:1.5px solid #D9CBA9;color:var(--green)}
 .bag-cta-2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .bag-cta-2 button{min-height:46px;padding:0 6px;font-size:12.5px;line-height:1.25}
+
+/* ---------- 카카오톡 인앱 브라우저: 외부 브라우저 열기 배너·보조 안내 (카톡 UA에서만 표시) ---------- */
+.kbar{background:var(--yellow);color:var(--ink);border-top:1.5px solid rgba(20,83,45,.22);border-bottom:1.5px solid rgba(20,83,45,.28);
+  padding:9px 12px 10px;display:flex;flex-direction:column;gap:7px}
+.kbar-top{display:flex;align-items:flex-start;gap:8px}
+.kbar-ic{flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);color:var(--yellow);display:grid;place-items:center;margin-top:1px}
+.kbar-ic .ic{width:15px;height:15px;stroke-width:2.4}
+.kbar-tx{flex:1;min-width:0;margin:0;font-size:12.5px;font-weight:700;line-height:1.48;color:var(--ink);word-break:keep-all}
+.kbar-tx code{font-family:inherit;font-weight:800;background:rgba(255,246,229,.7);border-radius:5px;padding:1px 4px;color:var(--green-d)}
+.kbar-x{flex:none;width:36px;height:36px;margin:-6px -5px 0 0;border:0;border-radius:50%;background:transparent;color:var(--green-d);display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.kbar-x:active{background:rgba(20,83,45,.14)}
+.kbar-x .ic{width:18px;height:18px;stroke-width:2.6}
+.kbar-act{display:flex;flex-direction:column;gap:5px}
+.kbar-open{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 14px;border-radius:12px;
+  background:var(--green);color:var(--cream);font-size:14.5px;font-weight:800;text-decoration:none;letter-spacing:-.02em;
+  box-shadow:0 6px 14px rgba(20,83,45,.22);-webkit-tap-highlight-color:transparent}
+.kbar-open:active{transform:scale(.98)}
+.kbar-open .ic{width:16px;height:16px;stroke-width:2.8}
+.kbar-note{margin:0;font-size:11px;font-weight:700;line-height:1.4;color:var(--ink);word-break:keep-all;text-align:center}
+.knote{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 12px;border-radius:14px;
+  background:var(--yellow-pale);border:1.5px solid #EAD27F;color:var(--ink)}
+.knote-tx{flex:1 1 190px;min-width:0;margin:0;font-size:12.5px;font-weight:700;line-height:1.5;word-break:keep-all}
+.knote-tx b{display:block;color:var(--green-d);font-weight:800;font-size:13px}
+.knote-open{flex:0 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:44px;padding:0 12px;border-radius:12px;
+  background:var(--green);color:var(--cream);font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.knote-open:active{transform:scale(.98)}
+.knote-open .ic{width:14px;height:14px;stroke-width:2.8}
 </style>
 </head>
 <body>
@@ -597,6 +624,19 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       <span class="bag-lbl">문의함</span>
       <span class="bag-n" id="bagN">0</span>
     </button>
+  </div>
+
+  <!-- 카카오톡 인앱 브라우저에서만 표시: 외부 브라우저 열기 배너 -->
+  <div class="kbar" id="kbar" role="region" aria-label="카카오톡 외부 브라우저 안내" data-kakao-only hidden>
+    <div class="kbar-top">
+      <span class="kbar-ic" aria-hidden="true"><svg class="ic"><use href="#i-chat"></use></svg></span>
+      <p class="kbar-tx">카카오톡에서는 파일 저장(<code>.png</code>·<code>.csv</code>·<code>.xlsx</code>)이 막혀 있어요. 아래 버튼을 눌러 크롬·사파리로 열어 주세요.</p>
+      <button type="button" class="kbar-x" id="kbarClose" aria-label="카카오톡 안내 닫기"><svg class="ic"><use href="#i-x"></use></svg></button>
+    </div>
+    <div class="kbar-act">
+      <a class="kbar-open" id="kbarOpen" data-kakao-open href="#">외부 브라우저로 열기<svg class="ic"><use href="#i-arrow"></use></svg></a>
+      <p class="kbar-note">안 열리면 우측 하단 ⋮ → '다른 브라우저로 열기'</p>
+    </div>
   </div>
 </header>
 
@@ -902,6 +942,11 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
 
         <div class="inq-actions">
           <button type="submit" class="btn-main inq-sms-btn" id="inqSend"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 보내기</button>
+          <!-- 카카오톡 인앱 브라우저에서만 표시: 저장 버튼 바로 위 보조 안내 -->
+          <div class="knote" id="inqKakaoNote" data-kakao-only hidden>
+            <p class="knote-tx"><b>카카오톡에서는 저장이 막혀 있어요</b>외부 브라우저로 열면 PNG·CSV·XLSX 저장·공유가 돼요.</p>
+            <a class="knote-open" id="inqKakaoOpen" data-kakao-open href="#">외부 브라우저로 열기<svg class="ic"><use href="#i-arrow"></use></svg></a>
+          </div>
           <button type="button" class="btn-green inq-png-btn" id="inqPngShare">
             <span class="png-badge">MMS 추천</span>
             <span class="png-lbl"><svg class="ic"><use href="#i-img"></use></svg>주문서 이미지(.png) 저장 · 문자/카톡 공유</span>
@@ -1019,6 +1064,19 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
 'use strict';
 var $=function(s,r){return (r||document).querySelector(s);};
 var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+
+/* ---------------- 카카오톡 인앱 브라우저 감지 · 외부 브라우저 열기 ---------------- */
+var ua = navigator.userAgent || '';
+var isKakao = /KAKAOTALK/i.test(ua);
+var KAKAO_OPEN_PREFIX = 'kakaotalk://web/openExternal?url=';
+function kakaoOpenHref(){ return KAKAO_OPEN_PREFIX + encodeURIComponent(location.href); }
+function kakaoNoteHTML(){
+  if(!isKakao) return '';
+  return '<div class="knote" data-kakao-note>'
+    + '<p class="knote-tx"><b>카카오톡에서는 저장이 막혀 있어요</b>외부 브라우저로 열면 PNG·CSV·XLSX 저장·공유가 돼요.</p>'
+    + '<a class="knote-open" data-kakao-open href="'+kakaoOpenHref()+'">외부 브라우저로 열기<svg class="ic"><use href="#i-arrow"></use></svg></a>'
+    + '</div>';
+}
 
 /* ---------------- data ---------------- */
 var PRODUCTS=[
@@ -1150,9 +1208,15 @@ function bagTotal(){return bagItems().reduce(function(s,x){return s+x.q;},0);}
 
 /* ---------------- toast ---------------- */
 var toastTimer=null;
-function toast(msg){
+function toast(msg, ms){
   var t=$('#toast'); t.textContent=msg; t.classList.add('show');
-  clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove('show');}, ms||2200);
+}
+/* 파일 저장·공유 토스트 — 카톡 인앱 브라우저에서는 외부 브라우저로 열기를 함께 안내 */
+var KAKAO_SAVE_TIP='카톡에서 저장이 안 되면 ‘외부 브라우저로 열기’를 눌러 주세요';
+function toastFile(msg){
+  if(isKakao) toast(msg+' · '+KAKAO_SAVE_TIP, 4600);
+  else toast(msg);
 }
 
 /* ---------------- grid ---------------- */
@@ -1425,6 +1489,7 @@ function renderBag(){
   }).join('');
   body.innerHTML = rows
     + '<p class="bag-save">담은 수량은 자동으로 저장돼요. 단가·배송비는 상담 후 확정됩니다.</p>'
+    + kakaoNoteHTML()
     + '<div class="bag-cta">'
     +   '<a class="bag-sms" href="'+smsHref(bagInquiryText())+'"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 문의</a>'
     +   '<button type="button" class="bag-png" data-bag-png><svg class="ic"><use href="#i-img"></use></svg>주문서 이미지(.png) 저장·공유</button>'
@@ -1895,12 +1960,12 @@ function downloadFile(res){
     document.body.appendChild(a); a.click();
     setTimeout(function(){ try{ document.body.removeChild(a); }catch(e){} try{ URL.revokeObjectURL(url); }catch(e2){} }, 4000);
   }catch(e){
-    toast('파일 저장을 열지 못했어요 · 브라우저에서 다시 시도해 주세요');
+    toastFile('파일 저장을 열지 못했어요 · 브라우저에서 다시 시도해 주세요');
   }
 }
 function toastSaved(res){
-  if(res.ext==='xlsx') toast('엑셀 파일을 저장했어요 · 문자나 카카오톡에 첨부해 010-7707-7289로 보내 주세요');
-  else toast('엑셀 라이브러리를 못 불러와 CSV로 저장했어요 · 엑셀에서 바로 열립니다');
+  if(res.ext==='xlsx') toastFile('엑셀 파일을 저장했어요 · 문자나 카카오톡에 첨부해 010-7707-7289로 보내 주세요');
+  else toastFile('엑셀 라이브러리를 못 불러와 CSV로 저장했어요 · 엑셀에서 바로 열립니다');
 }
 function shareFile(res, o){
   var title='동원축산 동덕이 주문·문의';
@@ -1911,7 +1976,7 @@ function shareFile(res, o){
     if(can){
       try{
         navigator.share({files:[f], title:title, text:text}).then(function(){
-          toast('공유 창을 열었어요 · 문자·카카오톡을 골라 010-7707-7289로 보내 주세요');
+          toastFile('공유 창을 열었어요 · 문자·카카오톡을 골라 010-7707-7289로 보내 주세요');
         }).catch(function(){
           downloadFile(res);
           toastSaved(res);
@@ -2179,7 +2244,7 @@ function makeOrderPng(o, when, cb){
 }
 var PNG_SAVED_MSG='주문서 이미지를 저장했어요 · 문자나 카톡에 사진으로 첨부해 010-7707-7289로 보내 주세요';
 function downloadPngOrder(o, when){
-  makeOrderPng(o, when, function(res){ downloadFile(res); toast(PNG_SAVED_MSG); });
+  makeOrderPng(o, when, function(res){ downloadFile(res); toastFile(PNG_SAVED_MSG); });
 }
 function sharePngOrder(o, when){
   makeOrderPng(o, when, function(res){
@@ -2194,16 +2259,16 @@ function sharePngOrder(o, when){
           shared=true;
           if(pr && pr.then){
             pr.then(function(){
-              toast('공유 창을 열었어요 · 문자·카카오톡을 골라 010-7707-7289로 보내 주세요');
+              toastFile('공유 창을 열었어요 · 문자·카카오톡을 골라 010-7707-7289로 보내 주세요');
             }).catch(function(){
               downloadFile(res);
-              toast(PNG_SAVED_MSG);
+              toastFile(PNG_SAVED_MSG);
             });
-          } else { toast('공유 창을 열었어요 · 문자·카카오톡을 골라 010-7707-7289로 보내 주세요'); }
+          } else { toastFile('공유 창을 열었어요 · 문자·카카오톡을 골라 010-7707-7289로 보내 주세요'); }
         }catch(e){ shared=false; }
       }
     }
-    if(!shared){ downloadFile(res); toast(PNG_SAVED_MSG); }
+    if(!shared){ downloadFile(res); toastFile(PNG_SAVED_MSG); }
   });
 }
 function buildOrderCsv(o, when){
@@ -2218,7 +2283,7 @@ function downloadOrderCsv(){
   if(!validateOrder()) return;
   var o=collectOrder(), when=new Date();
   downloadFile(makeOrderCsvFile(o, when));
-  toast('CSV(.csv) 파일을 저장했어요 · 엑셀에서 한글 그대로 열립니다');
+  toastFile('CSV(.csv) 파일을 저장했어요 · 엑셀에서 한글 그대로 열립니다');
 }
 function exportBagPng(share){
   var items=bagItems();
@@ -2230,7 +2295,7 @@ function exportBagCsv(){
   var items=bagItems();
   if(!items.length){ toast('문의함이 비어 있어요'); return; }
   downloadFile(makeOrderCsvFile(orderFromList(items), new Date()));
-  toast('CSV(.csv) 파일을 저장했어요 · 엑셀에서 한글 그대로 열립니다');
+  toastFile('CSV(.csv) 파일을 저장했어요 · 엑셀에서 한글 그대로 열립니다');
 }
 $('#inqPngShare').addEventListener('click', function(){
   if(!validateOrder()) return;
@@ -2280,10 +2345,33 @@ if(!hadSavedSel && bagTotal()>0){
   saveSel(); updatePqUI();
 }
 
+/* ---------------- 카카오톡 인앱 브라우저: 배너·보조 안내·외부 브라우저 열기 ---------------- */
+var kbarEl=$('#kbar');
+function syncKbar(){
+  var h=(isKakao && kbarEl && !kbarEl.hidden) ? kbarEl.offsetHeight : 0;
+  document.documentElement.style.setProperty('--kbar', h+'px');
+}
+function initKakao(){
+  if(!isKakao) return;
+  document.documentElement.classList.add('is-kakao');
+  $$('[data-kakao-only]').forEach(function(el){ el.hidden=false; });
+  var href=kakaoOpenHref();
+  $$('[data-kakao-open]').forEach(function(a){ a.setAttribute('href', href); });
+  var x=$('#kbarClose');
+  if(x) x.addEventListener('click', function(){ if(kbarEl) kbarEl.hidden=true; syncKbar(); });
+  syncKbar();
+  window.addEventListener('resize', syncKbar);
+  window.addEventListener('load', syncKbar);
+  if(window.ResizeObserver && kbarEl){ try{ new ResizeObserver(syncKbar).observe(kbarEl); }catch(e){} }
+  if(document.fonts && document.fonts.ready && document.fonts.ready.then){ try{ document.fonts.ready.then(syncKbar); }catch(e){} }
+  setTimeout(syncKbar, 300);
+}
+
 /* ---------------- init ---------------- */
 bindSmsLinks();
 renderGrid();
 refreshBag();
+initKakao();
 onScroll();
 })();
 </script>
