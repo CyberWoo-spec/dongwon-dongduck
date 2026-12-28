@@ -6,7 +6,11 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#14532D">
 <meta name="description" content="동원축산 동덕이 — 덕분에, 맛있게. 경남 양산 물금 동원축산의 국내산 유황오리 양념불고기, 훈제, 오리함박, 웰빙 닭갈비 7종. 도매·납품·홈쇼핑 상담 전화 055-381-5252, 주문·문의 문자 010-7707-7289.">
-<title>동원축산 동덕이 — 덕분에, 맛있게. | 양산 물금</title>
+<title class="notranslate" translate="no">동원축산 동덕이 — 덕분에, 맛있게. | 양산 물금</title>
+<script>
+/* 저장된 언어(dw_lang)를 첫 렌더 전에 미리 적용해 언어·RTL 깜빡임을 줄입니다 */
+(function(){try{var l=localStorage.getItem('dw_lang')||'';if(l&&l!=='ko'){document.documentElement.lang=l;if(l==='ar')document.documentElement.dir='rtl';}}catch(e){}})();
+</script>
 <link rel="icon" type="image/svg+xml" href="assets/emblem-green.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <!-- 외부 웹(카카오톡·문자·SNS) 공유 미리보기 -->
@@ -110,7 +114,7 @@ section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top
 .hero-jp{margin:2px 0 0;font-size:13px;font-weight:600;color:var(--yellow-l)}
 .hero-sub{margin:14px 0 0;font-size:15px;line-height:1.68;color:rgba(255,246,229,.86);max-width:46ch;word-break:keep-all}
 .hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.hero-tags span{display:inline-flex;align-items:center;gap:5px;padding:7px 11px 7px 9px;border-radius:999px;
+.hero-tags > span{display:inline-flex;align-items:center;gap:5px;padding:7px 11px 7px 9px;border-radius:999px;
   background:rgba(255,246,229,.08);border:1px solid rgba(255,246,229,.28);font-size:12.5px;font-weight:700;color:var(--cream)}
 .hero-tags .ic{width:14px;height:14px;color:var(--yellow);stroke-width:2.8}
 .hero-cta{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
@@ -585,6 +589,87 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   background:var(--green);color:var(--cream);font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .knote-open:active{transform:scale(.98)}
 .knote-open .ic{width:14px;height:14px;stroke-width:2.8}
+
+/* ---------- 20개국 언어 선택기 (브랜드 v1.0 컬러만 사용 · 파랑 0건) ---------- */
+.lang-btn{margin-left:auto;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:3px;height:42px;padding:0 10px;border-radius:999px;
+  border:1.5px solid #D9CBA9;background:var(--cream-2);color:var(--green);font-weight:800;font-size:12.5px;letter-spacing:.01em;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,border-color .15s;font-family:inherit;white-space:nowrap}
+.lang-btn:hover{background:var(--sprout-pale)}
+.lang-btn:active{transform:scale(.97)}
+.lang-btn .ic{width:14px;height:14px;stroke-width:2.6}
+.lang-btn .lang-globe{display:none;width:15px;height:15px}
+.lang-btn .lang-caret{transform:rotate(90deg);margin-right:-2px;opacity:.75}
+.hdr-in .bag-btn{margin-left:0}
+@media(min-width:760px){.lang-btn{height:42px;padding:0 13px;font-size:13px;gap:5px}.lang-btn .lang-globe{display:block}}
+@media(max-width:420px){
+  .hdr-in{gap:5px}
+  .lang-btn{padding:0 8px;gap:1px;font-size:12px}
+  .lang-btn .ic{width:12px;height:12px}
+}
+@media(max-width:359px){.lang-btn .lang-caret{display:none}}
+
+.lang-overlay{position:fixed;inset:0;z-index:90;display:flex;align-items:flex-end;justify-content:center}
+.lang-overlay .lang-scrim{position:absolute;inset:0;background:rgba(8,25,14,.64);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);opacity:0;transition:opacity .2s}
+.lang-overlay.open .lang-scrim{opacity:1}
+.lang-sheet{position:relative;z-index:1;width:100%;max-width:560px;max-height:90vh;max-height:90dvh;display:flex;flex-direction:column;
+  background:var(--cream-2);border-radius:26px 26px 0 0;box-shadow:0 -10px 50px rgba(0,0,0,.45);
+  transform:translateY(26px);opacity:0;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .2s;overflow:hidden;padding-bottom:env(safe-area-inset-bottom)}
+.lang-overlay.open .lang-sheet{transform:none;opacity:1}
+@media(min-width:720px){
+  .lang-overlay{align-items:center;padding:20px}
+  .lang-sheet{border-radius:28px;max-width:660px;max-height:86vh}
+}
+.lang-head{flex:none;display:flex;align-items:flex-start;gap:10px;padding:18px 16px 12px 20px;border-bottom:1px solid var(--line)}
+.lang-head h2{margin:0;font-weight:800;font-size:22px;line-height:1.25;color:var(--green);letter-spacing:-.03em}
+.lang-head p{margin:3px 0 0;font-size:12.5px;line-height:1.5;color:var(--ink-2);word-break:keep-all}
+.lang-head .lang-x{flex:none;margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:#F1E5CC;color:var(--green);display:grid;place-items:center;cursor:pointer}
+.lang-head .lang-x .ic{width:20px;height:20px;stroke-width:2.4}
+.lang-grid{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:14px 16px 8px}
+@media(min-width:560px){.lang-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px 20px 10px}}
+@media(min-width:900px){.lang-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.lang-sheet{max-width:760px}.lang-item .lnative{white-space:normal;line-height:1.15}}
+.lang-item{display:flex;align-items:center;gap:8px;min-height:50px;padding:7px 10px;border-radius:14px;border:1.5px solid var(--line);background:#FFFDF8;color:var(--ink);text-align:left;cursor:pointer;font-family:inherit;-webkit-tap-highlight-color:transparent;transition:border-color .15s,background .15s,transform .08s;direction:ltr}
+.lang-item:active{transform:scale(.97)}
+.lang-item:hover{border-color:#C7B793;background:var(--cream)}
+.lang-item .flag{flex:none;font-size:20px;line-height:1;font-family:"Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif}
+.lang-item .ltx{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2}
+.lang-item .lnative{font-size:13px;font-weight:800;color:var(--green);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang-item .lcode{font-size:10px;font-weight:700;color:var(--muted);letter-spacing:.04em;margin-top:2px}
+.lang-item .lchk{display:none;flex:none;width:18px;height:18px;border-radius:50%;background:var(--yellow);color:var(--green-d);place-items:center}
+.lang-item .lchk .ic{width:11px;height:11px;stroke-width:3.4}
+.lang-item[aria-selected="true"]{background:var(--green);border-color:var(--green)}
+.lang-item[aria-selected="true"] .lnative{color:var(--cream)}
+.lang-item[aria-selected="true"] .lcode{color:var(--yellow-l)}
+.lang-item[aria-selected="true"] .lchk{display:grid}
+.lang-foot{flex:none;margin:0;padding:10px 20px 14px;font-size:11.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line-2);word-break:keep-all}
+@media(max-width:420px){.lang-head{padding:16px 12px 10px 16px}.lang-head h2{font-size:20px}.lang-grid{padding:12px 12px 6px;gap:7px}.lang-item{padding:6px 8px;gap:6px}.lang-item .flag{font-size:18px}.lang-item .lnative{font-size:12.5px}.lang-foot{padding:9px 16px 12px}}
+
+/* 번역 보존(notranslate) 유틸 */
+.nt{font-style:normal;font-weight:inherit}
+[translate="no"]{unicode-bidi:isolate}
+
+/* 한국어 이외 언어: 번역문은 띄어쓰기가 적으므로 keep-all을 풀어 넘침을 막는다 */
+html:not([lang="ko"]) *{word-break:normal;overflow-wrap:break-word}
+html:not([lang="ko"]) .foot-info span{flex:0 1 auto;min-width:0;max-width:100%}
+html:not([lang="ko"]) .call-go{white-space:normal;line-height:1.2;text-align:center}
+html:not([lang="ko"]) .name-letter{font-size:16px}
+/* 모바일 헤더: 번역문이 길어져도 한 줄에 딱 맞도록 장소 배지·문의함 글자 숨김(아이콘+숫자는 유지) */
+html:not([lang="ko"]) .brand-loc{display:none}
+@media(max-width:560px){html:not([lang="ko"]) .bag-lbl{display:none}html:not([lang="ko"]) .bag-btn{padding:0 9px}}
+
+/* 긴 번역 제목이 히어로에서 넘치지 않도록 언어별 크기 보정 */
+html[lang="en"] .hero h1{font-size:clamp(40px,9.4vw,68px)}
+html[lang="ja"] .hero h1,html[lang="zh-CN"] .hero h1,html[lang="zh-TW"] .hero h1{font-size:clamp(40px,9.4vw,68px)}
+html[lang="fr"] .hero h1,html[lang="de"] .hero h1,html[lang="nl"] .hero h1,html[lang="es"] .hero h1,html[lang="pt"] .hero h1,html[lang="it"] .hero h1,
+html[lang="ru"] .hero h1,html[lang="ar"] .hero h1,html[lang="vi"] .hero h1,html[lang="id"] .hero h1,html[lang="ms"] .hero h1,html[lang="tl"] .hero h1,
+html[lang="tr"] .hero h1,html[lang="hi"] .hero h1{font-size:clamp(34px,8.2vw,58px)}
+
+/* 구글 웹사이트 번역 위젯: 기본 상단 바·팝업·툴팁·위젯 UI 숨김 */
+#google_translate_element,.goog-te-gadget{display:none!important}
+.goog-te-banner-frame,iframe.skiptranslate{display:none!important}
+body{top:0!important}
+.goog-te-balloon-frame,#goog-gt-tt,.goog-tooltip,.goog-tooltip:hover{display:none!important}
+.goog-text-highlight{background:none!important;box-shadow:none!important}
 </style>
 </head>
 <body>
@@ -602,6 +687,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="16" y2="17"/></symbol>
   <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
   <symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.8"/><path d="M21 15l-5-5L5 21"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><line x1="3" y1="12" x2="21" y2="12"/><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z"/></symbol>
 </svg>
 
 <header class="hdr" id="hdr">
@@ -609,19 +695,24 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
     <a class="brand" href="#top" aria-label="동원축산 동덕이, 맨 위로">
       <img class="brand-sym" src="assets/emblem-green.svg" alt="" width="44" height="44">
       <span class="brand-tx">
-        <span class="brand-name"><b>동원축산</b> <em>동덕이</em> <i class="brand-loc">양산 물금</i></span>
-        <span class="brand-sub">DONGWON LIVESTOCK · DONGDEOGI</span>
+        <span class="brand-name"><b translate="no">동원축산</b> <em translate="no">동덕이</em> <i class="brand-loc">양산 물금</i></span>
+        <span class="brand-sub notranslate" translate="no">DONGWON LIVESTOCK · DONGDEOGI</span>
       </span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="#products">제품</a>
-      <a href="#brand">브랜드</a>
-      <a href="#b2b">납품·홈쇼핑</a>
-      <a href="#inquiry">문의</a>
+      <a href="#products" data-i18n="navProducts">제품</a>
+      <a href="#brand" data-i18n="navBrand">브랜드</a>
+      <a href="#b2b" data-i18n="navB2B">납품·홈쇼핑</a>
+      <a href="#inquiry" data-i18n="navInquiry">문의</a>
     </nav>
+    <button type="button" class="lang-btn notranslate" id="langBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="langOverlay" aria-label="언어 선택 · Language" translate="no">
+      <svg class="ic lang-globe" aria-hidden="true"><use href="#i-globe"></use></svg>
+      <span id="langBtnCode">KO</span>
+      <svg class="ic lang-caret" aria-hidden="true"><use href="#i-arrow"></use></svg>
+    </button>
     <button type="button" class="bag-btn" id="bagBtn" aria-label="문의함 열기">
       <svg class="ic"><use href="#i-bag"></use></svg>
-      <span class="bag-lbl">문의함</span>
+      <span class="bag-lbl" data-i18n="bagLabel">문의함</span>
       <span class="bag-n" id="bagN">0</span>
     </button>
   </div>
@@ -645,20 +736,20 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <section class="hero" id="top">
     <div class="hero-in">
       <div class="hero-copy">
-        <span class="hero-pill"><span class="dot"></span>양산 물금 · 동원축산 동덕이</span>
-        <h1>덕분에,<br><em>맛있게.</em></h1>
-        <p class="hero-en">Delicious, thanks to Duck.</p>
-        <p class="hero-jp">おかげさまで、美味しく。</p>
-        <p class="hero-sub">국내산 유황오리 양념불고기부터 훈제, 육즙 가득 오리함박, 매콤 닭갈비까지 — 경남 양산 물금에서 냉장·냉동 그대로 보내드립니다.</p>
+        <span class="hero-pill"><span class="dot"></span><span data-i18n="heroPill">양산 물금 · <span class="notranslate" translate="no">동원축산 동덕이</span></span></span>
+        <h1 data-i18n="heroTitle">덕분에,<br><em>맛있게.</em></h1>
+        <p class="hero-en notranslate" translate="no">Delicious, thanks to Duck.</p>
+        <p class="hero-jp notranslate" translate="no">おかげさまで、美味しく。</p>
+        <p class="hero-sub" data-i18n="heroSub">국내산 유황오리 양념불고기부터 훈제, 육즙 가득 오리함박, 매콤 닭갈비까지 — 경남 양산 물금에서 냉장·냉동 그대로 보내드립니다.</p>
         <div class="hero-tags">
-          <span><svg class="ic"><use href="#i-check"></use></svg>HACCP 인증</span>
-          <span><svg class="ic"><use href="#i-check"></use></svg>국내산 유황오리</span>
-          <span><svg class="ic"><use href="#i-check"></use></svg>냉장·냉동 직배송</span>
-          <span><svg class="ic"><use href="#i-check"></use></svg>B2B 대량 납품</span>
+          <span><svg class="ic"><use href="#i-check"></use></svg><span class="ht" data-i18n="tag1"><span class="notranslate" translate="no">HACCP</span> 인증</span></span>
+          <span><svg class="ic"><use href="#i-check"></use></svg><span class="ht" data-i18n="tag2">국내산 유황오리</span></span>
+          <span><svg class="ic"><use href="#i-check"></use></svg><span class="ht" data-i18n="tag3">냉장·냉동 직배송</span></span>
+          <span><svg class="ic"><use href="#i-check"></use></svg><span class="ht" data-i18n="tag4">B2B 대량 납품</span></span>
         </div>
         <div class="hero-cta">
-          <a class="btn-main" href="#products">제품 전체 보기</a>
-          <a class="btn-ghost" href="#b2b">도매·납품 문의</a>
+          <a class="btn-main" href="#products" data-i18n="cta1">제품 전체 보기</a>
+          <a class="btn-ghost" href="#b2b" data-i18n="cta2">도매·납품 문의</a>
         </div>
       </div>
       <div class="hero-vis">
@@ -680,10 +771,10 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <!-- STATS -->
   <section class="stats-wrap" aria-label="동원축산 동덕이 핵심 강점">
     <div class="stats">
-      <div class="stat"><b>100%</b><strong>국내산 유황오리 원육</strong><span>양념불고기·생오리 라인업</span></div>
-      <div class="stat"><b>HACCP</b><strong>안전관리인증</strong><span>식품의약품안전처 안전관리인증</span></div>
-      <div class="stat"><b>7종</b><strong>냉장·냉동 라인업</strong><span>오리·닭·함박 7종</span></div>
-      <div class="stat"><b>B2B</b><strong>소매·업소·OEM·홈쇼핑</strong><span>대량·맞춤 견적 상담</span></div>
+      <div class="stat"><b>100%</b><strong data-i18n="stat1t">국내산 유황오리 원육</strong><span data-i18n="stat1d">양념불고기·생오리 라인업</span></div>
+      <div class="stat"><b translate="no">HACCP</b><strong data-i18n="stat2t">안전관리인증</strong><span data-i18n="stat2d">식품의약품안전처 안전관리인증</span></div>
+      <div class="stat"><b>7종</b><strong data-i18n="stat3t">냉장·냉동 라인업</strong><span data-i18n="stat3d">오리·닭·함박 7종</span></div>
+      <div class="stat"><b translate="no">B2B</b><strong data-i18n="stat4t">소매·업소·OEM·홈쇼핑</strong><span data-i18n="stat4d">대량·맞춤 견적 상담</span></div>
     </div>
   </section>
 
@@ -691,9 +782,9 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <section class="products" id="products">
     <div class="wrap">
       <header class="sec-head">
-        <p class="eyebrow">PRODUCTS · 7</p>
-        <h2>오늘 한 끼는, <em>동덕이 7종</em></h2>
-        <p>실제 제품 라벨과 영양성분 그대로 담았어요. 가격·단가는 문의 후 확정됩니다.</p>
+        <p class="eyebrow notranslate" translate="no">PRODUCTS · 7</p>
+        <h2 data-i18n="prodTitle">오늘 한 끼는, <em>동덕이 7종</em></h2>
+        <p data-i18n="prodDesc">실제 제품 라벨과 영양성분 그대로 담았어요. 가격·단가는 문의 후 확정됩니다.</p>
       </header>
       <div class="tabs-bar" id="tabsBar">
         <div class="tabs" id="tabs" role="group" aria-label="제품 카테고리"></div>
@@ -708,42 +799,42 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
     <div class="wrap">
       <header class="sec-head">
         <p class="eyebrow">BRAND · 동덕이</p>
-        <h2>동덕이는 <em>‘덕(duck)’</em>이자 <em>‘덕분’</em>입니다</h2>
-        <p>양산 물금의 축산 전문성을 귀엽고 믿음직한 오리 캐릭터 ‘동덕이’로 잇습니다.</p>
+        <h2 data-i18n="brandTitle">동덕이는 <em>‘덕(duck)’</em>이자 <em>‘덕분’</em>입니다</h2>
+        <p data-i18n="brandDesc">양산 물금의 축산 전문성을 귀엽고 믿음직한 오리 캐릭터 ‘동덕이’로 잇습니다.</p>
       </header>
 
       <!-- slogan -->
       <div class="slogan-card">
         <div>
-          <p class="slogan-kicker">동원축산 동덕이 · DONGWON LIVESTOCK · DONGDEOGI</p>
-          <p class="slogan-big">덕분에, <em>맛있게.</em></p>
-          <p class="slogan-sub">Delicious, thanks to Duck. · おかげさまで、美味しく。</p>
+          <p class="slogan-kicker"><span class="notranslate" translate="no">동원축산 동덕이 · DONGWON LIVESTOCK · DONGDEOGI</span></p>
+          <p class="slogan-big" data-i18n="sloganBig">덕분에, <em>맛있게.</em></p>
+          <p class="slogan-sub notranslate" translate="no">Delicious, thanks to Duck. · おかげさまで、美味しく。</p>
         </div>
-        <p class="slogan-note">고객에게는 감사의 말, 브랜드에게는 이름의 유래.<br>포장·간판·SNS 어디에 붙여도 뜻이 통합니다.</p>
+        <p class="slogan-note" data-i18n="sloganNote">고객에게는 감사의 말, 브랜드에게는 이름의 유래.<br>포장·간판·SNS 어디에 붙여도 뜻이 통합니다.</p>
       </div>
 
       <!-- name origin: 동 · 덕 · 이 -->
-      <h3 class="sub-title">동·덕·이, 이름의 유래</h3>
+      <h3 class="sub-title" data-i18n="subName">동·덕·이, 이름의 유래</h3>
       <div class="name-grid">
         <article class="name-card">
-          <span class="name-letter" aria-hidden="true">동</span>
+          <span class="name-letter" aria-hidden="true" translate="no">동</span>
           <h3>동원축산의 동</h3>
           <p>양산 물금에서 쌓은 전문성과 신뢰</p>
         </article>
         <article class="name-card">
-          <span class="name-letter" aria-hidden="true">덕</span>
+          <span class="name-letter" aria-hidden="true" translate="no">덕</span>
           <h3>오리 duck의 덕</h3>
           <p>동원오리에서 이어진 정체성, 한 번 들으면 안 잊히는 이름</p>
         </article>
         <article class="name-card">
-          <span class="name-letter" aria-hidden="true">이</span>
+          <span class="name-letter" aria-hidden="true" translate="no">이</span>
           <h3>친근한 ‘이’</h3>
           <p>동네 단골이 부르는 이름처럼 가깝게</p>
         </article>
       </div>
 
       <!-- three promises -->
-      <h3 class="sub-title">동덕이의 세 가지 약속</h3>
+      <h3 class="sub-title" data-i18n="subPromise">동덕이의 세 가지 약속</h3>
       <div class="promise-grid">
         <article class="promise-card">
           <span class="n">01</span>
@@ -763,7 +854,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       </div>
 
       <!-- character -->
-      <h3 class="sub-title">동덕이를 소개합니다<small>CHARACTER</small></h3>
+      <h3 class="sub-title"><span data-i18n="subChar">동덕이를 소개합니다</span><small>CHARACTER</small></h3>
       <div class="char-card">
         <div class="char-vis">
           <img class="c-wave" src="assets/char_wave.png" alt="손을 흔드는 초록 앞치마 동덕이" width="589" height="619" loading="lazy">
@@ -780,7 +871,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       </div>
 
       <!-- expressions 6 -->
-      <h3 class="sub-title">동덕이 표정 6종<small>SIX EXPRESSIONS</small></h3>
+      <h3 class="sub-title"><span data-i18n="subExp">동덕이 표정 6종</span><small>SIX EXPRESSIONS</small></h3>
       <p class="sub-lead">짧고 다정하게, 과장 없이 — 동덕이가 전하는 소식은 표정으로 먼저 말합니다.</p>
       <div class="exp-grid">
         <article class="exp-card"><div class="exp-im"><img src="assets/exp_happy.png" alt="반가움 표정의 동덕이" width="585" height="575" loading="lazy"></div><h4>반가움</h4><p>신제품·추천 부위·후기 감사 인사</p></article>
@@ -792,7 +883,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       </div>
 
       <!-- official packaging -->
-      <h3 class="sub-title">공식 포장 — 크림 위, 초록 아래, 노란 배지<small>PACKAGING</small></h3>
+      <h3 class="sub-title"><span data-i18n="subPack">공식 포장 — 크림 위, 초록 아래, 노란 배지</span><small>PACKAGING</small></h3>
       <p class="sub-lead">진열대에서 3초 안에 읽히게 — 동덕이 얼굴 → 제품명 → 중량·가격 순서를 지킵니다.</p>
       <div class="pack-card">
         <figure>
@@ -807,7 +898,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
       </div>
 
       <!-- sets -->
-      <h3 class="sub-title">동덕이 세트 제안<small>GIFT &amp; SET</small></h3>
+      <h3 class="sub-title"><span data-i18n="subSets">동덕이 세트 제안</span><small>GIFT &amp; SET</small></h3>
       <div class="sets">
         <article class="set-card">
           <h4>오리·닭 반반 패밀리 세트</h4>
@@ -815,8 +906,8 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
           <p class="set-desc">오리와 닭을 반반씩 — 온 가족이 둘러앉기 좋은 한 상. 구성·중량 상담 환영.</p>
           <button type="button" class="btn-add" data-add="set1" data-label="세트 문의 담기">세트 문의 담기</button>
           <div class="set-cta">
-            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 오리·닭 반반 패밀리 세트 — 구성·중량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 010-7707-7289</a>
-            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 오리·닭 반반 패밀리 세트 — 구성·중량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 <span class="notranslate" translate="no">010-7707-7289</span></a>
+            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 <span class="notranslate" translate="no">055-381-5252</span></a>
           </div>
         </article>
         <article class="set-card">
@@ -825,8 +916,8 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
           <p class="set-desc">방송·선물용 세트 구성과 식품 QA·영상 제작까지 함께 상담해요.</p>
           <button type="button" class="btn-add" data-add="set2" data-label="세트 문의 담기">세트 문의 담기</button>
           <div class="set-cta">
-            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 홈쇼핑·선물세트 — 구성·수량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 010-7707-7289</a>
-            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 홈쇼핑·선물세트 — 구성·수량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 <span class="notranslate" translate="no">010-7707-7289</span></a>
+            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 <span class="notranslate" translate="no">055-381-5252</span></a>
           </div>
         </article>
         <article class="set-card">
@@ -835,8 +926,8 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
           <p class="set-desc">1~2인 가구, 캠핑·혼밥 한 끼에 딱 맞는 크기.</p>
           <button type="button" class="btn-add" data-add="set3" data-label="세트 문의 담기">세트 문의 담기</button>
           <div class="set-cta">
-            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 캠핑·혼밥 소포장 세트 — 구성·수량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 010-7707-7289</a>
-            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+            <a class="set-sms" href="sms:01077077289" data-sms-text="[동원축산 동덕이 세트 주문·문의] 캠핑·혼밥 소포장 세트 — 구성·수량 상담 부탁드립니다."><svg class="ic"><use href="#i-chat"></use></svg>문자 <span class="notranslate" translate="no">010-7707-7289</span></a>
+            <a class="set-call" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 <span class="notranslate" translate="no">055-381-5252</span></a>
           </div>
         </article>
       </div>
@@ -847,9 +938,9 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <section class="b2b" id="b2b">
     <div class="wrap">
       <header class="sec-head">
-        <p class="eyebrow">FOR BUSINESS</p>
-        <h2>식당·급식·유통·홈쇼핑, <em>동원축산 동덕이</em>와 함께하세요</h2>
-        <p>냉장·냉동 7종을 업태에 맞게 — 납품·OEM·방송 세트 구성까지 상담해 드립니다.</p>
+        <p class="eyebrow notranslate" translate="no">FOR BUSINESS</p>
+        <h2 data-i18n="b2bTitle">식당·급식·유통·홈쇼핑, <em>동원축산 동덕이</em>와 함께하세요</h2>
+        <p data-i18n="b2bDesc">냉장·냉동 7종을 업태에 맞게 — 납품·OEM·방송 세트 구성까지 상담해 드립니다.</p>
       </header>
 
       <div class="b2b-grid">
@@ -875,8 +966,8 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
         <span class="call-ic"><svg class="ic"><use href="#i-phone"></use></svg></span>
         <span class="call-tx">
           <small>대표전화 상담 · 양산 물금</small>
-          <strong>055-381-5252</strong>
-          <span>대표전화 055-381-5252, 5282 · FAX 055-383-2451</span>
+          <strong class="notranslate" translate="no">055-381-5252</strong>
+          <span>대표전화 <span class="notranslate" translate="no">055-381-5252, 5282</span> · FAX <span class="notranslate" translate="no">055-383-2451</span></span>
         </span>
         <span class="call-go">전화 걸기</span>
       </a>
@@ -885,15 +976,15 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
         <span class="call-ic"><svg class="ic"><use href="#i-chat"></use></svg></span>
         <span class="call-tx">
           <small>주문·문의 문자 접수</small>
-          <strong>010-7707-7289</strong>
+          <strong class="notranslate" translate="no">010-7707-7289</strong>
           <span>문자로 주문·문의를 보내면 내용이 자동으로 채워져요</span>
         </span>
         <span class="call-go">문자 보내기</span>
       </a>
 
       <form class="inq" id="inquiry" novalidate>
-        <h3>주문·문의 · 도매·납품 견적</h3>
-        <p class="inq-sub">받으실 제품을 <b>여러 개 체크</b>하고 수량·주문 정보를 입력한 뒤 <b>010-7707-7289</b>로 문자를 보내거나 <b>주문서 이미지(.png)</b>·<b>CSV</b>·<b>엑셀(.xlsx)</b> 파일로 저장·공유하세요. 전화 상담은 055-381-5252.</p>
+        <h3 data-i18n="inqTitle">주문·문의 · 도매·납품 견적</h3>
+        <p class="inq-sub">받으실 제품을 <b>여러 개 체크</b>하고 수량·주문 정보를 입력한 뒤 <b class="notranslate" translate="no">010-7707-7289</b>로 문자를 보내거나 <b>주문서 이미지(.png)</b>·<b>CSV</b>·<b>엑셀(.xlsx)</b> 파일로 저장·공유하세요. 전화 상담은 <span class="notranslate" translate="no">055-381-5252</span>.</p>
 
         <div class="pq-head">
           <span class="pq-title" id="pqTitle">제품 선택 <small>중복 체크 가능 · 세트 포함</small></span>
@@ -941,7 +1032,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
         </div>
 
         <div class="inq-actions">
-          <button type="submit" class="btn-main inq-sms-btn" id="inqSend"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 보내기</button>
+          <button type="submit" class="btn-main inq-sms-btn" id="inqSend"><svg class="ic"><use href="#i-chat"></use></svg><span class="notranslate" translate="no">010-7707-7289</span>로 문자 보내기</button>
           <!-- 카카오톡 인앱 브라우저에서만 표시: 저장 버튼 바로 위 보조 안내 -->
           <div class="knote" id="inqKakaoNote" data-kakao-only hidden>
             <p class="knote-tx"><b>카카오톡에서는 저장이 막혀 있어요</b>외부 브라우저로 열면 PNG·CSV·XLSX 저장·공유가 돼요.</p>
@@ -959,16 +1050,16 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
             <button type="button" class="inq-mini" id="inqCopy"><svg class="ic"><use href="#i-copy"></use></svg>내용 복사</button>
           </div>
         </div>
-        <p class="inq-honest"><b>문자(MMS)</b>로 표를 보내실 땐 <b>주문서 이미지(.png)</b>가 가장 확실해요. <b>카카오톡·이메일</b>은 <b>.csv</b>·<b>.xlsx</b>도 잘 열립니다. ‘주문서 이미지(.png) 저장 · 문자/카톡 공유’를 누르면 공유 창에서 문자·카카오톡을 골라 바로 첨부할 수 있어요. (수신 번호: 010-7707-7289)</p>
+        <p class="inq-honest"><b>문자(MMS)</b>로 표를 보내실 땐 <b>주문서 이미지(.png)</b>가 가장 확실해요. <b>카카오톡·이메일</b>은 <b>.csv</b>·<b>.xlsx</b>도 잘 열립니다. ‘주문서 이미지(.png) 저장 · 문자/카톡 공유’를 누르면 공유 창에서 문자·카카오톡을 골라 바로 첨부할 수 있어요. (수신 번호: <span class="notranslate" translate="no">010-7707-7289</span>)</p>
 
         <div class="inq-result" id="inqResult" hidden>
           <pre id="inqText"></pre>
           <div class="res-btns">
-            <a class="btn-gold" id="inqCall" href="tel:055-381-5252"><svg class="ic"><use href="#i-phone"></use></svg>055-381-5252 전화하기</a>
-            <a class="btn-outline-light" id="inqSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289 문자 보내기</a>
+            <a class="btn-gold" id="inqCall" href="tel:055-381-5252"><svg class="ic"><use href="#i-phone"></use></svg><span class="notranslate" translate="no">055-381-5252</span> 전화하기</a>
+            <a class="btn-outline-light" id="inqSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg><span class="notranslate" translate="no">010-7707-7289</span> 문자 보내기</a>
             <button type="button" class="btn-outline-light" id="inqCopy2"><svg class="ic"><use href="#i-copy"></use></svg>내용 복사</button>
           </div>
-          <p class="res-hint">문자로 보내거나, 위 ‘주문서 이미지(.png) 저장 · 문자/카톡 공유’로 이미지를 만들어 010-7707-7289로 보내 주세요. 입력한 내용과 체크한 제품은 이 화면에 자동 저장되어 다음에 열어도 그대로 남아 있습니다.</p>
+          <p class="res-hint">문자로 보내거나, 위 ‘주문서 이미지(.png) 저장 · 문자/카톡 공유’로 이미지를 만들어 <span class="notranslate" translate="no">010-7707-7289</span>로 보내 주세요. 입력한 내용과 체크한 제품은 이 화면에 자동 저장되어 다음에 열어도 그대로 남아 있습니다.</p>
         </div>
       </form>
     </div>
@@ -980,25 +1071,25 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
     <div class="foot-brand">
       <img src="assets/emblem-yellow.svg" alt="" width="42" height="42" loading="lazy">
       <span class="fb-tx">
-        <span class="fb-name">동원축산 <em>동덕이</em></span>
-        <span class="fb-sub">DONGWON LIVESTOCK · DONGDEOGI</span>
+        <span class="fb-name"><span translate="no">동원축산</span> <em translate="no">동덕이</em></span>
+        <span class="fb-sub notranslate" translate="no">DONGWON LIVESTOCK · DONGDEOGI</span>
       </span>
     </div>
-    <p class="foot-slogan">덕분에, <em>맛있게.</em></p>
+    <p class="foot-slogan" data-i18n="footSlogan">덕분에, <em>맛있게.</em></p>
     <div class="foot-info">
-      <div><span>상호</span>동원축산 동덕이 (양산 물금)</div>
+      <div><span>상호</span><span translate="no">동원축산 동덕이</span> (양산 물금)</div>
       <div><span>대표</span>김소정</div>
-      <div><span>사업자등록번호</span><b>248-24-00480</b></div>
+      <div><span>사업자등록번호</span><b class="notranslate" translate="no">248-24-00480</b></div>
       <div><span>주소</span>경남 양산시 물금읍 범어 647-6 / 오봉로 86</div>
-      <div><span>대표전화·납품문의</span><a href="tel:0553815252">055-381-5252</a>, <a href="tel:0553815282">5282</a> · FAX 055-383-2451</div>
-      <div><span>주문·문의 문자</span><a href="sms:01077077289" data-sms-text="[동원축산 동덕이 주문·문의] 단가·주문 상담 부탁드립니다.">010-7707-7289</a></div>
+      <div><span>대표전화·납품문의</span><a class="notranslate" translate="no" href="tel:0553815252">055-381-5252</a>, <a class="notranslate" translate="no" href="tel:0553815282">5282</a> · FAX <span class="notranslate" translate="no">055-383-2451</span></div>
+      <div><span>주문·문의 문자</span><a class="notranslate" translate="no" href="sms:01077077289" data-sms-text="[동원축산 동덕이 주문·문의] 단가·주문 상담 부탁드립니다.">010-7707-7289</a></div>
       <div><span>부정·불량 축산물 신고</span>국번없이 <b>1399</b></div>
     </div>
     <div class="foot-links">
-      <a href="#products">제품</a>
-      <a href="#brand">브랜드</a>
-      <a href="#b2b">납품·홈쇼핑</a>
-      <a href="#inquiry">문의</a>
+      <a href="#products" data-i18n="navProducts">제품</a>
+      <a href="#brand" data-i18n="navBrand">브랜드</a>
+      <a href="#b2b" data-i18n="navB2B">납품·홈쇼핑</a>
+      <a href="#inquiry" data-i18n="navInquiry">문의</a>
     </div>
     <p class="foot-copy">© 2026 동원축산 동덕이 (DONGWON LIVESTOCK · DONGDEOGI). All rights reserved. · 제품 정보는 각 제품 라벨 기준이며, 조리 예시 사진은 연출 이미지입니다.</p>
   </div>
@@ -1031,7 +1122,7 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
         <button type="button" id="psPlus" aria-label="수량 더하기"><svg class="ic"><use href="#i-plus"></use></svg></button>
       </div>
       <button type="button" class="btn-add" id="psAdd">문의함에 1개 담기</button>
-      <a class="ps-sms" id="psSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 주문·문의</a>
+      <a class="ps-sms" id="psSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg><span class="notranslate" translate="no">010-7707-7289</span>로 문자 주문·문의</a>
     </div>
   </section>
 
@@ -1045,8 +1136,8 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
     <div class="sheet-foot bag-foot" id="bagFoot" hidden>
       <div class="bf-top"><span>총 <b id="bagFootN">0</b>개</span><span class="bf-note">단가·배송비 상담 후 확정</span></div>
       <div class="bf-btns">
-        <a class="bf-sms" id="bagFootSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 주문·문의</a>
-        <a class="btn-line big" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+        <a class="bf-sms" id="bagFootSms" href="sms:01077077289"><svg class="ic"><use href="#i-chat"></use></svg><span class="notranslate" translate="no">010-7707-7289</span>로 문자 주문·문의</a>
+        <a class="btn-line big" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 <span class="notranslate" translate="no">055-381-5252</span></a>
         <button type="button" class="btn-add big" id="toInq">견적 문의 폼으로</button>
       </div>
     </div>
@@ -1058,6 +1149,25 @@ button.btn-outline-light{background:transparent;font-family:inherit;cursor:point
   <button type="button" class="light-x" aria-label="확대 닫기">닫기</button>
   <span class="light-hint">화면을 탭하면 닫혀요</span>
 </div>
+
+<!-- 20개국 언어 선택 모달 (언어 이름은 원어 그대로 · 번역 제외) -->
+<div class="lang-overlay notranslate" id="langOverlay" hidden translate="no">
+  <div class="lang-scrim" data-lang-close></div>
+  <section class="lang-sheet" role="dialog" aria-modal="true" aria-labelledby="langTitle" aria-describedby="langSub">
+    <div class="lang-head">
+      <div>
+        <h2 id="langTitle">언어 선택</h2>
+        <p id="langSub">20개국 언어로 페이지를 볼 수 있어요</p>
+      </div>
+      <button type="button" class="lang-x" id="langClose" aria-label="닫기"><svg class="ic"><use href="#i-x"></use></svg></button>
+    </div>
+    <div class="lang-grid" id="langGrid" role="listbox" aria-label="언어 목록"></div>
+    <p class="lang-foot" id="langFoot">선택한 언어는 이 기기에 저장되어 다음 방문에도 유지됩니다.</p>
+  </section>
+</div>
+
+<!-- Google Translate Website Element (언어 선택 시 동적 로드 · 숨김 처리됨) -->
+<div id="google_translate_element" aria-hidden="true"></div>
 
 <script>
 (function(){
@@ -1235,7 +1345,7 @@ function cardHTML(p){
   return '<article class="card">'
     + '<button type="button" class="card-media" data-open="'+p.id+'" aria-label="'+p.name+' '+p.weight+' 상세 보기">'
     +   '<img src="'+p.img+'" alt="'+p.name+' '+p.weight+' 실제 제품 포장 사진" width="800" height="1067" loading="lazy">'
-    +   store+'<span class="badge wt">'+p.weight+'</span>'+(p.badge?'<span class="badge pick">'+p.badge+'</span>':'')
+    +   store+'<span class="badge wt" translate="no">'+p.weight+'</span>'+(p.badge?'<span class="badge pick">'+p.badge+'</span>':'')
     + '</button>'
     + '<div class="card-body">'
     +   '<h3 class="card-name">'+p.name+'</h3>'
@@ -1351,7 +1461,7 @@ function nutriHTML(p){
   var rows=[['열량',p.nut.kcal],['나트륨',p.nut.na],['탄수화물',p.nut.carb],['당류',p.nut.sugar],['지방',p.nut.fat],
             ['포화지방',p.nut.sat],['트랜스지방',p.nut.trans],['콜레스테롤',p.nut.chol],['단백질',p.nut.pro]]
     .filter(function(r){return !!r[1];});
-  return '<div class="nutri">'+rows.map(function(r){return '<div><span>'+r[0]+'</span><b>'+r[1]+'</b></div>';}).join('')+'</div>'
+  return '<div class="nutri">'+rows.map(function(r){return '<div><span>'+r[0]+'</span><b translate="no">'+r[1]+'</b></div>';}).join('')+'</div>'
     + (p.nutNote?'<p class="nut-note">'+p.nutNote+'</p>':'');
 }
 
@@ -1362,11 +1472,11 @@ function productSheetHTML(p){
   var kv=[
     ['원재료', p.raw + (p.rawSub?'<span class="kv-sub">'+p.rawSub+'</span>':'')],
     ['제품유형', p.type],
-    ['품목보고번호', p.report ? p.report : 'DUCK-SEONG FOOD 협력제품 · 라벨 뒷면 표기'],
+    ['품목보고번호', p.report ? '<span class="notranslate" translate="no">'+p.report+'</span>' : '<span class="notranslate" translate="no">DUCK-SEONG FOOD</span> 협력제품 · 라벨 뒷면 표기'],
     ['보관방법', p.storeText],
     ['소비기한', p.expiry ? (p.expiry+' (예시) · 실제 제품 전면 하단 표시일까지') : '제품 별도 표기 (전면 하단)']
   ];
-  if(p.permit) kv.push(['영업허가', p.permit]);
+  if(p.permit) kv.push(['영업허가', '<span class="notranslate" translate="no">'+p.permit+'</span>']);
   (p.extra||[]).forEach(function(x){kv.push(x);});
 
   return ''
@@ -1380,8 +1490,8 @@ function productSheetHTML(p){
   +     '<figcaption>조리 예시</figcaption>'
   +   '</figure>'
   + '</div>'
-  + '<h3 class="ps-name">'+p.name+'<span>'+p.weight+'</span></h3>'
-  + '<div class="ps-chips">'+storeChip+'<span class="chip">'+p.weight+'</span>'+(p.haccp===false?'':'<span class="chip haccp">HACCP</span>')+'<span class="chip price">가격·단가 문의</span></div>'
+  + '<h3 class="ps-name">'+p.name+'<span translate="no">'+p.weight+'</span></h3>'
+  + '<div class="ps-chips">'+storeChip+'<span class="chip" translate="no">'+p.weight+'</span>'+(p.haccp===false?'':'<span class="chip haccp">HACCP</span>')+'<span class="chip price">가격·단가 문의</span></div>'
   + '<p class="ps-lead">'+p.lead+'</p>'
   + '<h4 class="ps-h">원재료 · 스펙</h4>'
   + '<dl class="kv">'+kv.map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>';}).join('')+'</dl>'
@@ -1491,7 +1601,7 @@ function renderBag(){
     + '<p class="bag-save">담은 수량은 자동으로 저장돼요. 단가·배송비는 상담 후 확정됩니다.</p>'
     + kakaoNoteHTML()
     + '<div class="bag-cta">'
-    +   '<a class="bag-sms" href="'+smsHref(bagInquiryText())+'"><svg class="ic"><use href="#i-chat"></use></svg>010-7707-7289로 문자 문의</a>'
+    +   '<a class="bag-sms" href="'+smsHref(bagInquiryText())+'"><svg class="ic"><use href="#i-chat"></use></svg><span class="notranslate" translate="no">010-7707-7289</span>로 문자 문의</a>'
     +   '<button type="button" class="bag-png" data-bag-png><svg class="ic"><use href="#i-img"></use></svg>주문서 이미지(.png) 저장·공유</button>'
     +   '<div class="bag-cta-2">'
     +     '<button type="button" class="bag-xlsx" data-bag-xlsx><svg class="ic"><use href="#i-doc"></use></svg>엑셀(.xlsx) 저장·공유</button>'
@@ -1582,7 +1692,7 @@ function selectedItems(){
 function pqItemHTML(it){
   var inside;
   if(it.weight){
-    inside = '<span class="pq-badge">'+it.weight+'</span>'
+    inside = '<span class="pq-badge" translate="no">'+it.weight+'</span>'
       + (it.storage==='냉동' ? '<span class="pq-badge frozen">냉동</span>' : '<span class="pq-badge cool">냉장</span>')
       + (it.badge ? '<span class="pq-badge set">'+it.badge+'</span>' : '');
   } else {
@@ -2367,12 +2477,628 @@ function initKakao(){
   setTimeout(syncKbar, 300);
 }
 
+/* ---------------- 20개국 언어 선택기: 로컬 딕셔너리(즉시) + Google Translate(전체 페이지) ---------------- */
+var LANG_KEY='dw_lang';
+var LANG_LIST=[
+ {code:'ko',short:'KO',flag:'🇰🇷',native:'한국어'},
+ {code:'en',short:'EN',flag:'🇺🇸',native:'English'},
+ {code:'ja',short:'JA',flag:'🇯🇵',native:'日本語'},
+ {code:'zh-CN',short:'简中',flag:'🇨🇳',native:'简体中文'},
+ {code:'zh-TW',short:'繁中',flag:'🇹🇼',native:'繁體中文'},
+ {code:'fr',short:'FR',flag:'🇫🇷',native:'Français'},
+ {code:'es',short:'ES',flag:'🇪🇸',native:'Español'},
+ {code:'de',short:'DE',flag:'🇩🇪',native:'Deutsch'},
+ {code:'it',short:'IT',flag:'🇮🇹',native:'Italiano'},
+ {code:'pt',short:'PT',flag:'🇵🇹',native:'Português'},
+ {code:'ru',short:'RU',flag:'🇷🇺',native:'Русский'},
+ {code:'ar',short:'AR',flag:'🇸🇦',native:'العربية'},
+ {code:'vi',short:'VI',flag:'🇻🇳',native:'Tiếng Việt'},
+ {code:'th',short:'TH',flag:'🇹🇭',native:'ไทย'},
+ {code:'id',short:'ID',flag:'🇮🇩',native:'Bahasa Indonesia'},
+ {code:'ms',short:'MS',flag:'🇲🇾',native:'Bahasa Melayu'},
+ {code:'tl',short:'TL',flag:'🇵🇭',native:'Filipino'},
+ {code:'hi',short:'HI',flag:'🇮🇳',native:'हिन्दी'},
+ {code:'tr',short:'TR',flag:'🇹🇷',native:'Türkçe'},
+ {code:'nl',short:'NL',flag:'🇳🇱',native:'Nederlands'}
+];
+var LANG_UI={
+ ko:{title:'언어 선택',sub:'20개국 언어로 페이지를 볼 수 있어요',foot:'선택한 언어는 이 기기에 저장되어 다음 방문에도 유지됩니다.',close:'닫기'},
+ en:{title:'Choose language',sub:'View this page in 20 languages',foot:'Your language is saved on this device for your next visit.',close:'Close'},
+ ja:{title:'言語を選択',sub:'20か国語でページを表示できます',foot:'選択した言語はこの端末に保存され、次回の訪問でも使われます。',close:'閉じる'},
+ 'zh-CN':{title:'选择语言',sub:'可用 20 种语言查看此页面',foot:'所选语言会保存在此设备上，下次访问时继续使用。',close:'关闭'},
+ 'zh-TW':{title:'選擇語言',sub:'可用 20 種語言瀏覽此頁面',foot:'所選語言會儲存在此裝置上，下次造訪時繼續使用。',close:'關閉'},
+ fr:{title:'Choisir la langue',sub:'Affichez cette page en 20 langues',foot:'La langue choisie est enregistrée sur cet appareil pour votre prochaine visite.',close:'Fermer'},
+ es:{title:'Elegir idioma',sub:'Vea esta página en 20 idiomas',foot:'El idioma elegido se guarda en este dispositivo para su próxima visita.',close:'Cerrar'},
+ de:{title:'Sprache wählen',sub:'Diese Seite in 20 Sprachen ansehen',foot:'Die gewählte Sprache wird auf diesem Gerät für Ihren nächsten Besuch gespeichert.',close:'Schließen'},
+ it:{title:'Scegli la lingua',sub:'Visualizza questa pagina in 20 lingue',foot:'La lingua scelta viene salvata su questo dispositivo per la prossima visita.',close:'Chiudi'},
+ pt:{title:'Escolher idioma',sub:'Veja esta página em 20 idiomas',foot:'O idioma escolhido fica salvo neste dispositivo para a próxima visita.',close:'Fechar'},
+ ru:{title:'Выбор языка',sub:'Страница доступна на 20 языках',foot:'Выбранный язык сохраняется на этом устройстве для следующего визита.',close:'Закрыть'},
+ ar:{title:'اختر اللغة',sub:'اعرض هذه الصفحة بـ 20 لغة',foot:'تُحفظ اللغة المختارة على هذا الجهاز لزيارتك القادمة.',close:'إغلاق'},
+ vi:{title:'Chọn ngôn ngữ',sub:'Xem trang này bằng 20 ngôn ngữ',foot:'Ngôn ngữ đã chọn được lưu trên thiết bị này cho lần truy cập sau.',close:'Đóng'},
+ th:{title:'เลือกภาษา',sub:'ดูหน้านี้ได้ใน 20 ภาษา',foot:'ภาษาที่เลือกจะถูกบันทึกไว้ในอุปกรณ์นี้สำหรับการเข้าชมครั้งถัดไป',close:'ปิด'},
+ id:{title:'Pilih bahasa',sub:'Lihat halaman ini dalam 20 bahasa',foot:'Bahasa yang dipilih disimpan di perangkat ini untuk kunjungan berikutnya.',close:'Tutup'},
+ ms:{title:'Pilih bahasa',sub:'Lihat halaman ini dalam 20 bahasa',foot:'Bahasa yang dipilih disimpan pada peranti ini untuk lawatan seterusnya.',close:'Tutup'},
+ tl:{title:'Pumili ng wika',sub:'Tingnan ang page na ito sa 20 wika',foot:'Naka-save ang napiling wika sa device na ito para sa susunod na pagbisita.',close:'Isara'},
+ hi:{title:'भाषा चुनें',sub:'इस पृष्ठ को 20 भाषाओं में देखें',foot:'चुनी गई भाषा अगली बार के लिए इस डिवाइस पर सहेजी जाती है।',close:'बंद करें'},
+ tr:{title:'Dil seçin',sub:'Bu sayfayı 20 dilde görüntüleyin',foot:'Seçilen dil bir sonraki ziyaretiniz için bu cihazda kaydedilir.',close:'Kapat'},
+ nl:{title:'Taal kiezen',sub:'Bekijk deze pagina in 20 talen',foot:'De gekozen taal wordt op dit apparaat opgeslagen voor uw volgende bezoek.',close:'Sluiten'}
+};
+/* 핵심 5개 수출 언어(영·일·중간·중번·프)는 페이지의 핵심 문구를 0.01초 만에 직접 바꾸는 내장 딕셔너리.
+   나머지 15개 언어도 제목·내비·히어로·주요 섹션 제목은 내장 딕셔너리로 먼저 바꾸고,
+   세부 문구는 Google Translate가 페이지 전체를 번역합니다. */
+var I18N={
+ en:{
+  docTitle:'Dongwon Livestock Dongdeogi — Delicious, thanks to Duck. | Yangsan Mulgeum',
+  navProducts:'Products',navBrand:'Brand',navB2B:'Wholesale · Home Shopping',navInquiry:'Contact',bagLabel:'Inquiry Bag',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Delicious,<br><em>thanks to Duck.</em>',
+  heroSub:'From Korean sulfur-duck bulgogi to smoked duck, juicy duck hambak steaks and spicy dakgalbi — chilled or frozen, shipped straight from Mulgeum, Yangsan.',
+  tag1:'HACCP Certified',tag2:'Korean Sulfur Duck',tag3:'Chilled · Frozen Delivery',tag4:'B2B Bulk Supply',
+  cta1:'View All Products',cta2:'Wholesale · Supply Inquiry',
+  stat1t:'100% Korean Sulfur Duck',stat1d:'Bulgogi & fresh duck line-up',
+  stat2t:'Safety Management Certified',stat2d:'MFDS HACCP certification',
+  stat3t:'Chilled & Frozen Line-up',stat3d:'Duck, chicken & hambak — 7 products',
+  stat4t:'Retail · Restaurant · OEM · Home Shopping',stat4d:'Bulk & custom quotes',
+  prodTitle:'Today’s meal, <em>7 Dongdeogi picks</em>',
+  prodDesc:'Real product labels and nutrition facts, exactly as they are. Prices and unit prices are confirmed after your inquiry.',
+  brandTitle:'Dongdeogi is <em>‘duck’</em> and <em>‘thanks’</em>',
+  brandDesc:'We carry the livestock expertise of Mulgeum, Yangsan into a friendly, trustworthy duck character named Dongdeogi.',
+  sloganBig:'Delicious, <em>thanks to Duck.</em>',
+  sloganNote:'A word of thanks to our customers, and the story behind our name.<br>It makes sense on packaging, signage and social media alike.',
+  b2bTitle:'Restaurants, cafeterias, retail & home shopping — <em>partner with Dongwon Livestock Dongdeogi</em>',
+  b2bDesc:'Seven chilled and frozen products, matched to your business — supply, OEM and broadcast-ready sets, all by consultation.',
+  inqTitle:'Order & Inquiry · Wholesale Quotes',
+  footSlogan:'Delicious, <em>thanks to Duck.</em>',
+  subName:'Dong · Deok · I — the story of our name',
+  subPromise:'Dongdeogi’s three promises',
+  subChar:'Meet Dongdeogi',
+  subExp:'Dongdeogi’s six expressions',
+  subPack:'Official packaging — cream top, green bottom, yellow badge',
+  subSets:'Dongdeogi set suggestions'
+ },
+ ja:{
+  docTitle:'ドンウォン畜産 ドンドギ — おかげさまで、美味しく。 | 梁山 勿禁',
+  navProducts:'商品',navBrand:'ブランド',navB2B:'卸売・通信販売',navInquiry:'お問い合わせ',bagLabel:'お問い合わせ',
+  heroPill:'梁山 勿禁 · ドンウォン畜産 ドンドギ',
+  heroTitle:'おかげさまで、<br><em>美味しく。</em>',
+  heroSub:'韓国産硫黄鴨の味付けプルコギから燻製、肉汁たっぷりの鴨ハンバーグ、ピリ辛タッカルビまで — 慶尚南道梁山・勿禁から冷蔵・冷凍のままお届けします。',
+  tag1:'HACCP認証',tag2:'韓国産硫黄鴨',tag3:'冷蔵・冷凍直送',tag4:'B2B大量納品',
+  cta1:'商品をすべて見る',cta2:'卸売・納品のご相談',
+  stat1t:'韓国産硫黄鴨の原肉100%',stat1d:'味付けプルコギ・生鴨ラインナップ',
+  stat2t:'安全管理認証',stat2d:'食品医薬品安全処の安全管理認証',
+  stat3t:'冷蔵・冷凍ラインナップ',stat3d:'鴨・鶏・ハンバーグの7種',
+  stat4t:'小売・飲食店・OEM・通信販売',stat4d:'大量・オーダーメイド見積り',
+  prodTitle:'今日の一食は、<em>ドンドギ7種</em>',
+  prodDesc:'実際の製品ラベルと栄養成分をそのまま掲載しました。価格・単価はお問い合わせ後に確定します。',
+  brandTitle:'ドンドギは<em>「鴨（duck）」</em>であり、<em>「おかげ」</em>の意味も込めています',
+  brandDesc:'梁山・勿禁の畜産の専門性を、愛らしく頼もしい鴨のキャラクター「ドンドギ」に託します。',
+  sloganBig:'おかげさまで、<em>美味しく。</em>',
+  sloganNote:'お客様へは感謝の言葉、ブランドにとっては名前の由来。<br>パッケージ・看板・SNSのどこに置いても意味が通じます。',
+  b2bTitle:'飲食店・給食・流通・通信販売は、<em>ドンウォン畜産 ドンドギ</em>と',
+  b2bDesc:'冷蔵・冷凍の7種を業態に合わせて — 納品・OEM・放送用セットの構成までご相談ください。',
+  inqTitle:'ご注文・お問い合わせ · 卸売・納品見積り',
+  footSlogan:'おかげさまで、<em>美味しく。</em>',
+  subName:'ドン・ドク・イ、名前の由来',
+  subPromise:'ドンドギの3つの約束',
+  subChar:'ドンドギの紹介',
+  subExp:'ドンドギの表情6種',
+  subPack:'公式パッケージ — 上はクリーム、下はグリーン、黄色いバッジ',
+  subSets:'ドンドギ セットのご提案'
+ },
+ 'zh-CN':{
+  docTitle:'东元畜牧 东德基 — 多亏了鸭，真美味。 | 梁山 勿禁',
+  navProducts:'产品',navBrand:'品牌',navB2B:'批发·电视购物',navInquiry:'咨询',bagLabel:'询价单',
+  heroPill:'梁山 勿禁 · 东元畜牧 东德基',
+  heroTitle:'多亏了鸭，<br><em>真美味。</em>',
+  heroSub:'从韩国产硫磺鸭调味烤肉到熏鸭、肉汁满满的鸭肉汉堡排、香辣鸡排 — 从庆南梁山勿禁冷鲜、冷冻直发到家。',
+  tag1:'HACCP认证',tag2:'韩国产硫磺鸭',tag3:'冷鲜·冷冻直送',tag4:'B2B批量供货',
+  cta1:'查看全部产品',cta2:'批发·供货咨询',
+  stat1t:'100%韩国产硫磺鸭原肉',stat1d:'调味烤肉·生鸭系列',
+  stat2t:'安全管理认证',stat2d:'韩国食品医药品安全处安全管理认证',
+  stat3t:'冷鲜·冷冻系列',stat3d:'鸭·鸡·汉堡排共7款',
+  stat4t:'零售·餐饮·OEM·电视购物',stat4d:'批量·定制报价咨询',
+  prodTitle:'今天这一餐，<em>东德基7款</em>',
+  prodDesc:'如实呈现真实产品标签与营养成分。价格·单价咨询后确认。',
+  brandTitle:'东德基，既是<em>“鸭（duck）”</em>，也是<em>“多亏（德分）”</em>',
+  brandDesc:'把梁山勿禁的畜产专业经验，寄托在可爱又可靠的鸭子角色“东德基”身上。',
+  sloganBig:'多亏了鸭，<em>真美味。</em>',
+  sloganNote:'对顾客是感谢的话，对品牌是名字的由来。<br>贴在包装、招牌、SNS上都能会意。',
+  b2bTitle:'餐饮·团餐·流通·电视购物，<em>与东元畜牧 东德基</em>携手',
+  b2bDesc:'冷鲜·冷冻7款按业态搭配 — 供货·OEM·节目套装配置均可咨询。',
+  inqTitle:'订购·咨询 · 批发·供货报价',
+  footSlogan:'多亏了鸭，<em>真美味。</em>',
+  subName:'东·德·基，名字的由来',
+  subPromise:'东德基的三个约定',
+  subChar:'认识东德基',
+  subExp:'东德基的6种表情',
+  subPack:'官方包装 — 上奶油、下绿色、黄色徽章',
+  subSets:'东德基套装推荐'
+ },
+ 'zh-TW':{
+  docTitle:'東元畜牧 東德基 — 多虧了鴨，真美味。 | 梁山 勿禁',
+  navProducts:'產品',navBrand:'品牌',navB2B:'批發·電視購物',navInquiry:'洽詢',bagLabel:'洽詢清單',
+  heroPill:'梁山 勿禁 · 東元畜牧 東德基',
+  heroTitle:'多虧了鴨，<br><em>真美味。</em>',
+  heroSub:'從韓國產硫磺鴨調味烤肉到燻鴨、肉汁滿滿的鴨肉漢堡排、香辣雞排 — 從慶南梁山勿禁冷藏、冷凍直送到府。',
+  tag1:'HACCP認證',tag2:'韓國產硫磺鴨',tag3:'冷藏·冷凍直送',tag4:'B2B大量供貨',
+  cta1:'查看全部產品',cta2:'批發·供貨洽詢',
+  stat1t:'100%韓國產硫磺鴨原肉',stat1d:'調味烤肉·生鴨系列',
+  stat2t:'安全管理認證',stat2d:'韓國食品醫藥品安全處安全管理認證',
+  stat3t:'冷藏·冷凍系列',stat3d:'鴨·雞·漢堡排共7款',
+  stat4t:'零售·餐飲·OEM·電視購物',stat4d:'大量·客製報價洽詢',
+  prodTitle:'今天這一餐，<em>東德基7款</em>',
+  prodDesc:'如實呈現真實產品標籤與營養成分。價格·單價於洽詢後確認。',
+  brandTitle:'東德基，既是<em>「鴨（duck）」</em>，也是<em>「多虧（德分）」</em>',
+  brandDesc:'將梁山勿禁的畜產專業，寄託在可愛又可靠的鴨子角色「東德基」身上。',
+  sloganBig:'多虧了鴨，<em>真美味。</em>',
+  sloganNote:'對顧客是感謝的話，對品牌是名字的由來。<br>貼在包裝、招牌、SNS上都能會意。',
+  b2bTitle:'餐飲·團膳·流通·電視購物，<em>與東元畜牧 東德基</em>攜手',
+  b2bDesc:'冷藏·冷凍7款依業態搭配 — 供貨·OEM·節目組合規劃均可洽詢。',
+  inqTitle:'訂購·洽詢 · 批發·供貨報價',
+  footSlogan:'多虧了鴨，<em>真美味。</em>',
+  subName:'東·德·基，名字的由來',
+  subPromise:'東德基的三個約定',
+  subChar:'認識東德基',
+  subExp:'東德基的6種表情',
+  subPack:'官方包裝 — 上奶油、下綠色、黃色徽章',
+  subSets:'東德基套裝推薦'
+ },
+ fr:{
+  docTitle:'Élevage Dongwon Dongdeogi — Délicieux, grâce au canard. | Yangsan Mulgeum',
+  navProducts:'Produits',navBrand:'Marque',navB2B:'Gros · Téléachat',navInquiry:'Contact',bagLabel:'Demandes',
+  heroPill:'Yangsan Mulgeum · Élevage Dongwon Dongdeogi',
+  heroTitle:'Délicieux,<br><em>grâce au canard.</em>',
+  heroSub:'Du bulgogi de canard au soufre de Corée au canard fumé, en passant par les steaks hachés de canard juteux et le dakgalbi épicé — livrés frais ou congelés depuis Mulgeum, Yangsan.',
+  tag1:'Certifié HACCP',tag2:'Canard au soufre de Corée',tag3:'Livraison frais · congelé',tag4:'Fourniture B2B en gros',
+  cta1:'Voir tous les produits',cta2:'Devis gros · fourniture',
+  stat1t:'100 % canard au soufre de Corée',stat1d:'Bulgogi mariné et canard frais',
+  stat2t:'Certification de sécurité sanitaire',stat2d:'Certification HACCP du ministère de la Sécurité alimentaire',
+  stat3t:'Gamme frais et congelé',stat3d:'7 produits : canard, poulet, steak haché',
+  stat4t:'Détail · Restaurants · OEM · Téléachat',stat4d:'Devis en gros et sur mesure',
+  prodTitle:'Le repas du jour, <em>7 spécialités Dongdeogi</em>',
+  prodDesc:'Étiquettes et valeurs nutritionnelles réelles, telles quelles. Prix et prix unitaires confirmés après votre demande.',
+  brandTitle:'Dongdeogi, c’est <em>« canard (duck) »</em> et <em>« merci »</em>',
+  brandDesc:'Nous confions le savoir-faire d’élevage de Mulgeum, Yangsan, à un personnage de canard attachant et fiable : Dongdeogi.',
+  sloganBig:'Délicieux, <em>grâce au canard.</em>',
+  sloganNote:'Un mot de remerciement pour nos clients, et l’origine de notre nom.<br>Sur un emballage, une enseigne ou les réseaux sociaux, le sens reste le même.',
+  b2bTitle:'Restaurants, cantines, distribution et téléachat — <em>avec Élevage Dongwon Dongdeogi</em>',
+  b2bDesc:'Sept produits frais et congelés adaptés à votre activité — fourniture, OEM et coffrets pour la diffusion, sur consultation.',
+  inqTitle:'Commande & demande · Devis gros et fourniture',
+  footSlogan:'Délicieux, <em>grâce au canard.</em>',
+  subName:'Dong · Deok · I, l’origine de notre nom',
+  subPromise:'Les trois promesses de Dongdeogi',
+  subChar:'Voici Dongdeogi',
+  subExp:'Les six expressions de Dongdeogi',
+  subPack:'Emballage officiel — crème en haut, vert en bas, badge jaune',
+  subSets:'Nos coffrets Dongdeogi'
+ },
+ es:{
+  docTitle:'Dongwon Livestock Dongdeogi — Delicioso, gracias al pato. | Yangsan Mulgeum',
+  navProducts:'Productos',navBrand:'Marca',navB2B:'Mayorista · Televenta',navInquiry:'Contacto',bagLabel:'Solicitudes',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Delicioso,<br><em>gracias al pato.</em>',
+  heroSub:'Desde bulgogi de pato al azufre de Corea hasta pato ahumado, jugosas hamburguesas de pato y dakgalbi picante — fríos o congelados, enviados desde Mulgeum, Yangsan.',
+  cta1:'Ver todos los productos',cta2:'Consulta mayorista · suministro',
+  prodTitle:'La comida de hoy, <em>7 productos Dongdeogi</em>',
+  brandTitle:'Dongdeogi es <em>«pato (duck)»</em> y <em>«gracias»</em>',
+  sloganBig:'Delicioso, <em>gracias al pato.</em>',
+  b2bTitle:'Restaurantes, comedores, distribución y televenta — <em>con Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Pedidos y consultas · Cotización mayorista',
+  footSlogan:'Delicioso, <em>gracias al pato.</em>'
+ },
+ de:{
+  docTitle:'Dongwon Livestock Dongdeogi — Köstlich, dank der Ente. | Yangsan Mulgeum',
+  navProducts:'Produkte',navBrand:'Marke',navB2B:'Großhandel · Teleshopping',navInquiry:'Kontakt',bagLabel:'Anfragen',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Köstlich,<br><em>dank der Ente.</em>',
+  heroSub:'Vom koreanischen Schwefelenten-Bulgogi über geräucherte Ente bis zu saftigen Entensteaks und würzigem Dakgalbi — gekühlt oder tiefgefroren direkt aus Mulgeum, Yangsan.',
+  cta1:'Alle Produkte ansehen',cta2:'Großhandel · Lieferanfrage',
+  prodTitle:'Das heutige Essen, <em>7 Dongdeogi-Sorten</em>',
+  brandTitle:'Dongdeogi ist <em>„Ente (duck)“</em> und <em>„Dank“</em>',
+  sloganBig:'Köstlich, <em>dank der Ente.</em>',
+  b2bTitle:'Restaurants, Kantinen, Handel und Teleshopping — <em>mit Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Bestellung & Anfrage · Großhandelsangebot',
+  footSlogan:'Köstlich, <em>dank der Ente.</em>'
+ },
+ it:{
+  docTitle:'Dongwon Livestock Dongdeogi — Delizioso, grazie all’anatra. | Yangsan Mulgeum',
+  navProducts:'Prodotti',navBrand:'Marchio',navB2B:'Ingrosso · Teleshopping',navInquiry:'Contatti',bagLabel:'Richieste',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Delizioso,<br><em>grazie all’anatra.</em>',
+  heroSub:'Dal bulgogi di anatra allo zolfo coreana all’anatra affumicata, fino a succose bistecche di anatra e dakgalbi piccante — serviti freschi o surgelati da Mulgeum, Yangsan.',
+  cta1:'Vedi tutti i prodotti',cta2:'Richiesta ingrosso · fornitura',
+  prodTitle:'Il pasto di oggi, <em>7 specialità Dongdeogi</em>',
+  brandTitle:'Dongdeogi è <em>«anatra (duck)»</em> e <em>«grazie»</em>',
+  sloganBig:'Delizioso, <em>grazie all’anatra.</em>',
+  b2bTitle:'Ristoranti, mense, distribuzione e teleshopping — <em>con Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Ordini e richieste · Preventivo ingrosso',
+  footSlogan:'Delizioso, <em>grazie all’anatra.</em>'
+ },
+ pt:{
+  docTitle:'Dongwon Livestock Dongdeogi — Delicioso, graças ao pato. | Yangsan Mulgeum',
+  navProducts:'Produtos',navBrand:'Marca',navB2B:'Atacado · Televendas',navInquiry:'Contato',bagLabel:'Pedidos',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Delicioso,<br><em>graças ao pato.</em>',
+  heroSub:'Do bulgogi de pato ao enxofre coreano ao pato defumado, passando por suculentos hambúrgueres de pato e dakgalbi picante — resfriados ou congelados, enviados de Mulgeum, Yangsan.',
+  cta1:'Ver todos os produtos',cta2:'Consulta atacado · fornecimento',
+  prodTitle:'A refeição de hoje, <em>7 produtos Dongdeogi</em>',
+  brandTitle:'Dongdeogi é <em>«pato (duck)»</em> e <em>«graças»</em>',
+  sloganBig:'Delicioso, <em>graças ao pato.</em>',
+  b2bTitle:'Restaurantes, refeitórios, varejo e televendas — <em>com Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Pedidos e contato · Cotação atacado',
+  footSlogan:'Delicioso, <em>graças ao pato.</em>'
+ },
+ ru:{
+  docTitle:'Dongwon Livestock Dongdeogi — Вкусно, благодаря утке. | Янсан Мульгым',
+  navProducts:'Продукция',navBrand:'Бренд',navB2B:'Опт · Телемагазин',navInquiry:'Контакты',bagLabel:'Заявки',
+  heroPill:'Янсан Мульгым · Dongwon Livestock Dongdeogi',
+  heroTitle:'Вкусно,<br><em>благодаря утке.</em>',
+  heroSub:'От корейского утиного пулькоги до копчёной утки, сочных утиных котлет и острого таккальби — в охлаждённом или замороженном виде прямо из Мульгыма, Янсан.',
+  cta1:'Все продукты',cta2:'Опт · запрос поставки',
+  prodTitle:'Сегодня на стол — <em>7 видов Dongdeogi</em>',
+  brandTitle:'Dongdeogi — это <em>«утка (duck)»</em> и <em>«спасибо»</em>',
+  sloganBig:'Вкусно, <em>благодаря утке.</em>',
+  b2bTitle:'Рестораны, столовые, ритейл и телемагазины — <em>вместе с Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Заказ и контакты · Оптовый расчёт',
+  footSlogan:'Вкусно, <em>благодаря утке.</em>'
+ },
+ ar:{
+  docTitle:'Dongwon Livestock Dongdeogi — لذيذ بفضل البطة. | يانغسان مولغيوم',
+  navProducts:'المنتجات',navBrand:'العلامة',navB2B:'الجملة · التلفزيون',navInquiry:'اتصل بنا',bagLabel:'طلبات الاستفسار',
+  heroPill:'يانغسان مولغيوم · Dongwon Livestock Dongdeogi',
+  heroTitle:'لذيذ،<br><em>بفضل البطة.</em>',
+  heroSub:'من بولوغوغي البط الكوري إلى البط المدخن وأقراص البط الشهية ودكغالبي الحار — يُرسل طازجًا أو مجمدًا من مولغيوم، يانغسان.',
+  cta1:'عرض جميع المنتجات',cta2:'استفسار الجملة · التوريد',
+  prodTitle:'وجبة اليوم، <em>7 منتجات من Dongdeogi</em>',
+  brandTitle:'Dongdeogi تعني <em>«البطة (duck)»</em> و<em>«شكرًا»</em>',
+  sloganBig:'لذيذ، <em>بفضل البطة.</em>',
+  b2bTitle:'المطاعم والمقاصف والتوزيع والتسوق التلفزيوني — <em>مع Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'الطلب والاستفسار · عرض سعر الجملة',
+  footSlogan:'لذيذ، <em>بفضل البطة.</em>'
+ },
+ vi:{
+  docTitle:'Dongwon Livestock Dongdeogi — Ngon lành, nhờ vịt. | Yangsan Mulgeum',
+  navProducts:'Sản phẩm',navBrand:'Thương hiệu',navB2B:'Bán sỉ · Teleshopping',navInquiry:'Liên hệ',bagLabel:'Phiếu hỏi hàng',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Ngon lành,<br><em>nhờ vịt.</em>',
+  heroSub:'Từ bulgogi vịt lưu huỳnh Hàn Quốc đến vịt hun khói, bánh thịt vịt mọng nước và dakgalbi cay — giao ngay hàng mát hoặc đông lạnh từ Mulgeum, Yangsan.',
+  cta1:'Xem tất cả sản phẩm',cta2:'Hỏi hàng sỉ · cung cấp',
+  prodTitle:'Bữa ăn hôm nay, <em>7 loại Dongdeogi</em>',
+  brandTitle:'Dongdeogi vừa là <em>“vịt (duck)”</em> vừa là <em>“nhờ ơn”</em>',
+  sloganBig:'Ngon lành, <em>nhờ vịt.</em>',
+  b2bTitle:'Nhà hàng, bếp ăn tập thể, bán lẻ và teleshopping — <em>cùng Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Đặt hàng & liên hệ · Báo giá bán sỉ',
+  footSlogan:'Ngon lành, <em>nhờ vịt.</em>'
+ },
+ th:{
+  docTitle:'Dongwon Livestock Dongdeogi — อร่อยเพราะเป็ด | ยังซัน มุลกึม',
+  navProducts:'สินค้า',navBrand:'แบรนด์',navB2B:'ขายส่ง · ช้อปทีวี',navInquiry:'ติดต่อ',bagLabel:'รายการสอบถาม',
+  heroPill:'ยังซัน มุลกึม · Dongwon Livestock Dongdeogi',
+  heroTitle:'อร่อย<br><em>เพราะเป็ด</em>',
+  heroSub:'จากบูลโกกิเป็ดซัลเฟอร์เกาหลี ถึงเป็ดรมควัน สเต็กเป็ดชุ่มฉ่ำ และดักกัลบีเผ็ด — ส่ง chilled หรือแช่แข็งตรงจากมุลกึม ยังซัน',
+  cta1:'ดูสินค้าทั้งหมด',cta2:'สอบถามขายส่ง · จัดส่ง',
+  prodTitle:'มื้อวันนี้ <em>7 อย่างจาก Dongdeogi</em>',
+  brandTitle:'Dongdeogi คือ <em>“เป็ด (duck)”</em> และ <em>“เพราะท่าน”</em>',
+  sloganBig:'อร่อย <em>เพราะเป็ด</em>',
+  b2bTitle:'ร้านอาหาร โรงอาหาร การจัดจำหน่าย และช้อปทีวี — <em>ร่วมกับ Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'สั่งซื้อ · สอบถาม · ใบเสนอราคาขายส่ง',
+  footSlogan:'อร่อย <em>เพราะเป็ด</em>'
+ },
+ id:{
+  docTitle:'Dongwon Livestock Dongdeogi — Lezat, berkat bebek. | Yangsan Mulgeum',
+  navProducts:'Produk',navBrand:'Merek',navB2B:'Grosir · Teleshopping',navInquiry:'Kontak',bagLabel:'Daftar permintaan',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Lezat,<br><em>berkat bebek.</em>',
+  heroSub:'Dari bulgogi bebek belerang Korea hingga bebek asap, steak bebek berair, dan dakgalbi pedas — dikirim dingin atau beku langsung dari Mulgeum, Yangsan.',
+  cta1:'Lihat semua produk',cta2:'Tanya grosir · pasokan',
+  prodTitle:'Hidangan hari ini, <em>7 produk Dongdeogi</em>',
+  brandTitle:'Dongdeogi adalah <em>“bebek (duck)”</em> dan <em>“terima kasih”</em>',
+  sloganBig:'Lezat, <em>berkat bebek.</em>',
+  b2bTitle:'Restoran, katering, distribusi, dan teleshopping — <em>bersama Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Pesanan & kontak · Penawaran grosir',
+  footSlogan:'Lezat, <em>berkat bebek.</em>'
+ },
+ ms:{
+  docTitle:'Dongwon Livestock Dongdeogi — Lazat, berkat itik. | Yangsan Mulgeum',
+  navProducts:'Produk',navBrand:'Jenama',navB2B:'Borong · Teleshopping',navInquiry:'Hubungi',bagLabel:'Senarai pertanyaan',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Lazat,<br><em>berkat itik.</em>',
+  heroSub:'Dari bulgogi itik sulfur Korea hingga itik salai, stik itik berair dan dakgalbi pedas — dihantar segar atau beku dari Mulgeum, Yangsan.',
+  cta1:'Lihat semua produk',cta2:'Pertanyaan borong · bekalan',
+  prodTitle:'Hidangan hari ini, <em>7 produk Dongdeogi</em>',
+  brandTitle:'Dongdeogi ialah <em>“itik (duck)”</em> dan <em>“terima kasih”</em>',
+  sloganBig:'Lazat, <em>berkat itik.</em>',
+  b2bTitle:'Restoran, kafeteria, pengedaran dan teleshopping — <em>bersama Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Pesanan & pertanyaan · Sebut harga borong',
+  footSlogan:'Lazat, <em>berkat itik.</em>'
+ },
+ tl:{
+  docTitle:'Dongwon Livestock Dongdeogi — Masarap, dahil sa pato. | Yangsan Mulgeum',
+  navProducts:'Mga Produkto',navBrand:'Brand',navB2B:'Pakyao · Teleshopping',navInquiry:'Kontak',bagLabel:'Listahan ng katanungan',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Masarap,<br><em>dahil sa pato.</em>',
+  heroSub:'Mula sa bulgogi ng sulfur duck ng Korea hanggang smoked duck, makatas na duck steaks, at maanghang na dakgalbi — ipinapadala nang chilled o frozen mula sa Mulgeum, Yangsan.',
+  cta1:'Tingnan lahat ng produkto',cta2:'Pakyao · katanungan sa suplay',
+  prodTitle:'Ang ulam ngayon, <em>7 produkto ng Dongdeogi</em>',
+  brandTitle:'Ang Dongdeogi ay <em>“pato (duck)”</em> at <em>“salamat”</em>',
+  sloganBig:'Masarap, <em>dahil sa pato.</em>',
+  b2bTitle:'Mga restawran, kantina, distribution at teleshopping — <em>kasama ang Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Order at katanungan · Quote sa pakyao',
+  footSlogan:'Masarap, <em>dahil sa pato.</em>'
+ },
+ hi:{
+  docTitle:'Dongwon Livestock Dongdeogi — बत्तख की बदौलत, स्वादिष्ट। | यांग्सान मुलगुम',
+  navProducts:'उत्पाद',navBrand:'ब्रांड',navB2B:'थोक · होम शॉपिंग',navInquiry:'संपर्क',bagLabel:'पूछताछ सूची',
+  heroPill:'यांग्सान मुलगुम · Dongwon Livestock Dongdeogi',
+  heroTitle:'बत्तख की बदौलत,<br><em>स्वादिष्ट।</em>',
+  heroSub:'कोरियाई सल्फर बत्तख बुलगोगी से लेकर स्मोक्ड बत्तख, रसीले बत्तख स्टेक और तीखी दकगलबी तक — मुलगुम, यांग्सान से चिल्ड या फ्रोज़न सीधे डिलीवरी।',
+  cta1:'सभी उत्पाद देखें',cta2:'थोक · आपूर्ति पूछताछ',
+  prodTitle:'आज का भोजन, <em>Dongdeogi के 7 उत्पाद</em>',
+  brandTitle:'Dongdeogi <em>“बत्तख (duck)”</em> भी है और <em>“शुक्रिया”</em> भी',
+  sloganBig:'बत्तख की बदौलत, <em>स्वादिष्ट।</em>',
+  b2bTitle:'रेस्टोरेंट, कैंटीन, वितरण और होम शॉपिंग — <em>Dongwon Livestock Dongdeogi के साथ</em>',
+  inqTitle:'ऑर्डर व पूछताछ · थोक कोटेशन',
+  footSlogan:'बत्तख की बदौलत, <em>स्वादिष्ट।</em>'
+ },
+ tr:{
+  docTitle:'Dongwon Livestock Dongdeogi — Ördek sayesinde lezzetli. | Yangsan Mulgeum',
+  navProducts:'Ürünler',navBrand:'Marka',navB2B:'Toptan · TV Alışveriş',navInquiry:'İletişim',bagLabel:'Talep listesi',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Ördek sayesinde,<br><em>lezzetli.</em>',
+  heroSub:'Kore’nin kükürtlü ördek bulgogisinden füme ördeğe, sulu ördek köftesine ve acılı dakgalbiye kadar — Mulgeum, Yangsan’dan soğuk veya dondurulmuş olarak doğrudan gönderilir.',
+  cta1:'Tüm ürünleri gör',cta2:'Toptan · tedarik talebi',
+  prodTitle:'Bugünün sofrası, <em>7 Dongdeogi ürünü</em>',
+  brandTitle:'Dongdeogi hem <em>“ördek (duck)”</em> hem de <em>“teşekkür”</em> demek',
+  sloganBig:'Ördek sayesinde, <em>lezzetli.</em>',
+  b2bTitle:'Restoranlar, yemekhaneler, perakende ve TV alışverişi — <em>Dongwon Livestock Dongdeogi ile</em>',
+  inqTitle:'Sipariş & iletişim · Toptan teklif',
+  footSlogan:'Ördek sayesinde, <em>lezzetli.</em>'
+ },
+ nl:{
+  docTitle:'Dongwon Livestock Dongdeogi — Heerlijk, dankzij de eend. | Yangsan Mulgeum',
+  navProducts:'Producten',navBrand:'Merk',navB2B:'Groothandel · Teleshopping',navInquiry:'Contact',bagLabel:'Aanvragen',
+  heroPill:'Yangsan Mulgeum · Dongwon Livestock Dongdeogi',
+  heroTitle:'Heerlijk,<br><em>dankzij de eend.</em>',
+  heroSub:'Van Koreaanse zwaveleend-bulgogi tot gerookte eend, sappige eendensteaks en pittige dakgalbi — gekoeld of diepgevroren rechtstreeks uit Mulgeum, Yangsan.',
+  cta1:'Alle producten bekijken',cta2:'Groothandel · leveringsaanvraag',
+  prodTitle:'De maaltijd van vandaag, <em>7 Dongdeogi-producten</em>',
+  brandTitle:'Dongdeogi is <em>‘eend (duck)’</em> én <em>‘dank’</em>',
+  sloganBig:'Heerlijk, <em>dankzij de eend.</em>',
+  b2bTitle:'Restaurants, kantines, retail en teleshopping — <em>met Dongwon Livestock Dongdeogi</em>',
+  inqTitle:'Bestelling & aanvraag · Groothandelsofferte',
+  footSlogan:'Heerlijk, <em>dankzij de eend.</em>'
+ }
+};
+
+var LANG_CODES=LANG_LIST.map(function(l){return l.code;});
+var GOOGLE_LANGS=LANG_CODES.join(',');
+var GOOGTRANS_COOKIE='googtrans';
+var GT_SCRIPT='https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+var ORIG_TITLE=document.title;
+var ORIG_I18N=[];
+var curLang='ko';
+var gtReady=false, gtLoading=false, gtCbs=[], gtUsed=false, gtDead=false, gtFailed=false, gtComboTimer=null;
+
+function langByCode(c){ for(var i=0;i<LANG_LIST.length;i++){ if(LANG_LIST[i].code===c) return LANG_LIST[i]; } return null; }
+
+function collectI18n(){
+  ORIG_I18N = $$('[data-i18n]').map(function(el){ return {el:el, html:el.innerHTML}; });
+}
+
+function applyLocalDict(lang){
+  var dict = (lang==='ko') ? null : (I18N[lang]||null);
+  ORIG_I18N.forEach(function(it){
+    var key=it.el.getAttribute('data-i18n');
+    if(dict && Object.prototype.hasOwnProperty.call(dict,key)){
+      if(it.el.innerHTML!==dict[key]) it.el.innerHTML=dict[key];
+      it.el.setAttribute('translate','no');
+    } else {
+      if(it.el.innerHTML!==it.html) it.el.innerHTML=it.html;
+      it.el.removeAttribute('translate');
+    }
+  });
+  if(lang==='ko'){
+    if(document.title!==ORIG_TITLE) document.title=ORIG_TITLE;
+  } else if(dict && dict.docTitle){
+    if(document.title!==dict.docTitle) document.title=dict.docTitle;
+  } else if(document.title!==ORIG_TITLE){
+    document.title=ORIG_TITLE;
+  }
+  // 슬로건 3개 언어 병기: 제목과 같은 언어의 보조 슬로건은 중복이므로 숨김
+  var he=$('.hero-en'), hj=$('.hero-jp'), ss=$('.slogan-sub');
+  if(he) he.hidden = (lang==='en');
+  if(hj) hj.hidden = (lang==='ja');
+  if(ss) ss.hidden = (lang==='en' || lang==='ja');
+}
+
+function setGoogCookie(lang){
+  try{
+    if(lang==='ko'){
+      var past='expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+      document.cookie=GOOGTRANS_COOKIE+'=; '+past;
+      document.cookie=GOOGTRANS_COOKIE+'=/ko/ko; '+past;
+      if(location.hostname){ document.cookie=GOOGTRANS_COOKIE+'=; '+past+'; domain='+location.hostname; }
+    } else {
+      document.cookie=GOOGTRANS_COOKIE+'=/ko/'+lang+'; path=/';
+    }
+  }catch(e){}
+}
+function readGoogCookie(){
+  try{
+    var m=document.cookie.match(/(?:^|;\s*)googtrans=\/ko\/([^;]+)/);
+    if(!m) return null;
+    var c=decodeURIComponent(m[1]);
+    return langByCode(c) ? c : null;
+  }catch(e){ return null; }
+}
+
+function gtFlush(ok){
+  gtLoading=false;
+  var cbs=gtCbs; gtCbs=[];
+  cbs.forEach(function(f){ try{ f && f(ok); }catch(e){} });
+}
+function loadGoogleTranslate(cb){
+  if(gtReady){ if(cb) cb(true); return; }
+  if(gtFailed){ if(cb) cb(false); return; }
+  if(gtLoading){ if(cb) gtCbs.push(cb); return; }
+  gtLoading=true; if(cb) gtCbs.push(cb);
+  window.googleTranslateElementInit=function(){
+    try{
+      new google.translate.TranslateElement({pageLanguage:'ko', includedLanguages:GOOGLE_LANGS, autoDisplay:false}, 'google_translate_element');
+    }catch(e){}
+    var tries=0;
+    clearInterval(gtComboTimer);
+    gtComboTimer=setInterval(function(){
+      tries++;
+      if(document.querySelector('.goog-te-combo')){
+        clearInterval(gtComboTimer); gtReady=true; gtUsed=true; gtFlush(true);
+      } else if(tries>80){
+        clearInterval(gtComboTimer); gtFlush(false);
+      }
+    }, 150);
+  };
+  var s=document.createElement('script');
+  s.src=GT_SCRIPT; s.async=true;
+  s.onerror=function(){ gtFailed=true; gtFlush(false); };
+  document.head.appendChild(s);
+  setTimeout(function(){ if(!gtReady) gtFlush(false); }, 14000);
+}
+function triggerGoogle(lang){
+  var combo=document.querySelector('.goog-te-combo');
+  if(!combo) return false;
+  try{
+    combo.value=lang;
+    combo.dispatchEvent(new Event('change',{bubbles:true}));
+    return true;
+  }catch(e){ return false; }
+}
+
+function updateLangUI(lang){
+  var info=langByCode(lang)||LANG_LIST[0];
+  var ui=LANG_UI[lang]||LANG_UI.ko;
+  var bc=$('#langBtnCode'); if(bc) bc.textContent=info.short;
+  var lt=$('#langTitle'); if(lt) lt.textContent=ui.title;
+  var ls=$('#langSub'); if(ls) ls.textContent=ui.sub;
+  var lf=$('#langFoot'); if(lf) lf.textContent=ui.foot;
+  var lx=$('#langClose'); if(lx) lx.setAttribute('aria-label',ui.close||'닫기');
+  $$('.lang-item').forEach(function(b){ b.setAttribute('aria-selected', b.getAttribute('data-lang')===lang?'true':'false'); });
+}
+
+function applyLang(lang){
+  if(!langByCode(lang)) lang='ko';
+  curLang=lang;
+  try{ localStorage.setItem(LANG_KEY, lang); }catch(e){}
+  document.documentElement.lang=lang;
+  if(lang==='ar') document.documentElement.setAttribute('dir','rtl');
+  else document.documentElement.removeAttribute('dir');
+  updateLangUI(lang);
+  applyLocalDict(lang);           /* 1) 내장 딕셔너리로 즉시 전환 (0.01초) */
+  if(lang==='ko'){
+    setGoogCookie('ko');
+    lockTitle('ko');
+    if(gtUsed){
+      triggerGoogle('ko');        /* 2) Google Translate 원문 복귀 */
+      gtDead=true;                /* 원문 복귀 후 위젯은 다시 번역하지 않으므로 다음 전환 시 새로고침 */
+      setTimeout(function(){
+        var cl=document.documentElement.className||'';
+        if(/translated-(ltr|rtl)/.test(cl)){ try{ location.reload(); }catch(e){} }
+      }, 1600);
+    }
+    return;
+  }
+  setGoogCookie(lang);
+  if(gtDead){
+    try{ location.reload(); return; }catch(e){}
+  }
+  loadGoogleTranslate(function(ok){
+    if(!ok) return;
+    if(curLang!==lang) return;
+    var combo=document.querySelector('.goog-te-combo');
+    if(combo && combo.value===lang) return;   /* 쿠키로 이미 자동 번역됨 */
+    triggerGoogle(lang);          /* 3) Google Translate로 페이지 전체 자동 번역 */
+  });
+  lockTitle(lang);
+}
+function lockTitle(lang){
+  var dict=(lang==='ko')?null:I18N[lang];
+  var want=(dict && dict.docTitle) ? dict.docTitle : ORIG_TITLE;
+  [150, 800, 2000, 3800].forEach(function(ms){
+    setTimeout(function(){ try{ if(curLang===lang && document.title!==want) document.title=want; }catch(e){} }, ms);
+  });
+}
+
+var langOverlay=null, langLastFocus=null;
+function buildLangGrid(){
+  var grid=$('#langGrid'); if(!grid) return;
+  grid.innerHTML=LANG_LIST.map(function(l){
+    return '<button type="button" class="lang-item" role="option" data-lang="'+l.code+'" aria-selected="'+(l.code===curLang)+'">'
+      + '<span class="flag" aria-hidden="true">'+l.flag+'</span>'
+      + '<span class="ltx"><span class="lnative">'+l.native+'</span><span class="lcode">'+l.code+'</span></span>'
+      + '<span class="lchk"><svg class="ic"><use href="#i-check"></use></svg></span>'
+      + '</button>';
+  }).join('');
+}
+function openLang(){
+  if(!langOverlay) return;
+  langLastFocus=document.activeElement;
+  langOverlay.hidden=false;
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){
+    langOverlay.classList.add('open');
+    var lb=$('#langBtn'); if(lb) lb.setAttribute('aria-expanded','true');
+  }); });
+  document.documentElement.classList.add('lock');
+  setTimeout(function(){
+    var cur=$('.lang-item[aria-selected="true"]') || $('#langClose');
+    if(cur){ try{ cur.focus({preventScroll:true}); }catch(e){} }
+    var active=$('.lang-item[aria-selected="true"]');
+    if(active && active.scrollIntoView){ try{ active.scrollIntoView({block:'nearest'}); }catch(e){} }
+  }, 140);
+}
+function closeLang(){
+  if(!langOverlay || langOverlay.hidden) return;
+  langOverlay.classList.remove('open');
+  var lb=$('#langBtn'); if(lb) lb.setAttribute('aria-expanded','false');
+  if(!sheetOpen) document.documentElement.classList.remove('lock');
+  setTimeout(function(){ if(langOverlay) langOverlay.hidden=true; }, 260);
+  if(langLastFocus && langLastFocus.focus){ try{ langLastFocus.focus({preventScroll:true}); }catch(e){} }
+}
+
+function initLang(){
+  collectI18n();
+  langOverlay=$('#langOverlay');
+  /* 저장된 언어 → 없으면 googtrans 쿠키 → 기본 ko */
+  var saved=null;
+  try{ saved=localStorage.getItem(LANG_KEY); }catch(e){}
+  if(!saved || !langByCode(saved)) saved=readGoogCookie();
+  if(!saved || !langByCode(saved)) saved='ko';
+  curLang=saved;
+  buildLangGrid();
+  var lb=$('#langBtn'); if(lb) lb.addEventListener('click', openLang);
+  var lx=$('#langClose'); if(lx) lx.addEventListener('click', closeLang);
+  if(langOverlay){
+    langOverlay.addEventListener('click', function(e){
+      if(e.target.closest('[data-lang-close]')){ closeLang(); return; }
+      var b=e.target.closest('.lang-item');
+      if(b){
+        var l=b.getAttribute('data-lang');
+        closeLang();
+        applyLang(l);
+      }
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key==='Escape' && langOverlay && !langOverlay.hidden){ closeLang(); }
+  });
+  applyLang(saved);
+}
+
 /* ---------------- init ---------------- */
 bindSmsLinks();
 renderGrid();
 refreshBag();
 initKakao();
 onScroll();
+initLang();
 })();
 </script>
 </body>
