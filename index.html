@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#1D0F08">
+<meta name="description" content="양산 동원축산의 국내산 유황오리 양념불고기, 훈제, 오리함박, 닭갈비까지 — 동덕이 공식 랜딩페이지. 도매·납품·홈쇼핑 상담.">
+<title>동덕이 — 동원축산 공식 랜딩페이지</title>
+<link rel="icon" type="image/webp" href="assets/bi-mark.webp">
+<link rel="apple-touch-icon" href="assets/bi-mark.webp">
+<!-- 외부 웹(카카오톡·문자·SNS) 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="동원축산 × 동덕이">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="동덕이 — 동원축산 공식 랜딩페이지">
+<meta property="og:description" content="양산 동원축산의 국내산 유황오리 양념불고기, 훈제, 오리함박, 닭갈비까지 — 동덕이 공식 랜딩페이지. 도매·납품·홈쇼핑 상담.">
+<meta property="og:url" content="https://cyberwoo-spec.github.io/dongwon-dongduck/">
+<meta property="og:image" content="https://cyberwoo-spec.github.io/dongwon-dongduck/assets/food-hero.jpg">
+<meta property="og:image:alt" content="동덕이 양념오리불고기 조리 예시">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 웹 폰트: 제목 Jua(Google Fonts) + 본문 Pretendard(jsDelivr CDN) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link rel="preload" as="image" href="assets/food-hero.jpg">
+<style>
+/* LOOK — what this page could be, off the phone:
+   1. a cast-iron grill pan on glowing charcoal (black iron, ember orange, smoke)
+   2. a butcher's glass meat case (steel tray, cream label paper, price tags)
+   3. a kraft delivery box stamped with a chili-red duck seal
+   This page is (1): a sizzling cast-iron pan on glowing charcoal — a charred roast
+   ground (#140B06 → #2B1710) with ember glow (#F26D19), and the product cards sit
+   on warm label-paper cream (#FFF4E3) like the vacuum-pack label itself.
+   Display: Jua (round, cute). Reading: Pretendard. */
+
+:root{
+  --roast-950:#120A05; --roast-900:#1B0F09; --roast-800:#2B1710; --roast-700:#3D2216;
+  --ember:#F26D19; --ember-2:#FF9A4D; --chili:#D9321C; --gold:#FFB432; --honey:#F5A623;
+  --cream:#FFF4E3; --cream-2:#FFFBF5; --paper:#F8EAD3; --line:#E8D4B8;
+  --ink:#2B1A10; --ink-2:#6A5240; --muted:#8A735F;
+  --green:#166534; --navy:#0A3D6B;
+  --hdr:56px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html.lock{overflow:hidden}
+body{margin:0;font-family:'Pretendard',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;background:var(--cream-2);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+[hidden]{display:none!important}
+img{max-width:100%}
+button{font-family:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid #FFB432;outline-offset:2px}
+section[id],form[id]{scroll-margin-top:calc(var(--hdr) + env(safe-area-inset-top) + 62px)}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 16px}
+@media(min-width:760px){.wrap{padding:0 24px}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+/* ---------- fixed header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;padding-top:env(safe-area-inset-top);
+  background:linear-gradient(180deg,rgba(18,10,5,.94) 0%,rgba(18,10,5,.6) 72%,rgba(18,10,5,0) 100%);
+  border-bottom:1px solid transparent;transition:background .25s,border-color .25s,box-shadow .25s}
+.hdr.scrolled{background:rgba(20,11,6,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-bottom-color:rgba(255,180,50,.22);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.hdr-in{height:var(--hdr);max-width:1180px;margin:0 auto;padding:0 14px;display:flex;align-items:center;gap:8px}
+.brand{display:flex;align-items:center;gap:6px;text-decoration:none;min-height:44px}
+.brand-ci{width:30px;height:30px;border-radius:50%;flex:none;display:block}
+.brand-ci-t{font-size:12.5px;font-weight:800;color:#FFE7C4;letter-spacing:-.02em}
+.brand-x{font-size:11px;color:rgba(255,231,196,.6);margin:0 1px}
+.brand-bi-t{font-family:'Jua','Pretendard',sans-serif;font-size:22px;font-weight:400;color:var(--gold);line-height:1;transform:translateY(1px);text-shadow:0 2px 10px rgba(242,109,25,.5)}
+.nav{display:none;margin-left:16px;gap:2px}
+.nav a{padding:10px 12px;color:rgba(255,231,196,.82);font-size:14px;font-weight:700;text-decoration:none;border-radius:10px}
+.nav a:hover{color:#FFD27A;background:rgba(255,180,50,.1)}
+.bag-btn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 11px;border-radius:999px;
+  border:1.5px solid rgba(255,180,50,.45);background:rgba(255,180,50,.12);color:#FFE7C4;font-weight:800;font-size:13px;
+  cursor:pointer;-webkit-tap-highlight-color:transparent}
+.bag-btn .ic{width:17px;height:17px}
+.bag-n{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:rgba(255,231,196,.18);color:#FFE7C4;
+  font-size:12px;font-weight:800;display:inline-grid;place-items:center}
+.bag-n.has{background:var(--ember);color:#fff;box-shadow:0 0 0 3px rgba(242,109,25,.28)}
+@media(min-width:900px){.nav{display:flex}}
+@media(max-width:359px){.bag-lbl{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#FFF1DC;padding:calc(var(--hdr) + env(safe-area-inset-top) + 18px) 0 68px;
+  background:
+    radial-gradient(120% 75% at 88% -5%, rgba(242,109,25,.44) 0%, rgba(242,109,25,0) 55%),
+    radial-gradient(90% 55% at -10% 105%, rgba(217,50,28,.3) 0%, rgba(217,50,28,0) 60%),
+    linear-gradient(180deg,#120A05 0%,#24130C 48%,#3A1D11 100%)}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:46%;pointer-events:none;
+  background:repeating-linear-gradient(90deg,rgba(255,196,120,.06) 0 1.5px,transparent 1.5px 36px);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 65%);mask-image:linear-gradient(180deg,transparent,#000 65%)}
+.hero-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 16px}
+.hero-pill{display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;background:rgba(255,241,220,.08);
+  border:1px solid rgba(255,180,50,.32);font-size:12px;font-weight:700;color:#FFE3B8}
+.hero-pill .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.hero h1{margin:14px 0 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;
+  font-size:clamp(31px,8.4vw,58px);line-height:1.22;letter-spacing:-.01em;color:#FFF4E2;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--gold);text-shadow:0 0 30px rgba(242,109,25,.62)}
+.hero-sub{margin:14px 0 0;font-size:15px;line-height:1.66;color:rgba(255,231,196,.85);max-width:48ch;word-break:keep-all}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.hero-tags span{display:inline-flex;align-items:center;gap:5px;padding:7px 11px 7px 9px;border-radius:999px;
+  background:rgba(255,241,220,.08);border:1px solid rgba(255,180,50,.26);font-size:12.5px;font-weight:700;color:#FFE9CC}
+.hero-tags .ic{width:14px;height:14px;color:var(--gold);stroke-width:2.8}
+.hero-cta{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn-ember,.btn-outline{min-height:54px;padding:0 20px;border-radius:16px;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  font-size:16px;font-weight:800;text-decoration:none;cursor:pointer;border:0;transition:transform .08s}
+.btn-ember{flex:1 1 160px;background:linear-gradient(135deg,#FF9A4D 0%,#F26D19 45%,#D9321C 100%);color:#fff;
+  box-shadow:0 12px 26px rgba(242,109,25,.42),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-outline{flex:1 1 160px;border:1.5px solid rgba(255,231,196,.42);color:#FFE9CC;background:rgba(20,11,6,.35)}
+.btn-ember:active,.btn-outline:active{transform:scale(.97)}
+.hero-vis{margin-top:26px}
+.hero-frame{position:relative}
+.hero-main{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:26px;
+  border:2px solid rgba(255,180,50,.4);box-shadow:0 26px 60px rgba(0,0,0,.55),0 0 0 10px rgba(242,109,25,.08)}
+.hero-stamp{position:absolute;top:-20px;right:-2px;width:84px;height:84px;border-radius:50%;border:3px solid #FFF4E3;
+  box-shadow:0 10px 24px rgba(0,0,0,.5);animation:bob 4.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:rotate(9deg) translateY(0)}50%{transform:rotate(6deg) translateY(-5px)}}
+.hero-chip{position:absolute;left:12px;bottom:12px;padding:8px 12px;border-radius:12px;background:rgba(18,10,5,.74);
+  border:1px solid rgba(255,180,50,.36);font-family:'Jua','Pretendard',sans-serif;font-size:15px;color:#FFE9CC;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.hero-note{position:absolute;right:12px;bottom:12px;padding:4px 8px;border-radius:8px;background:rgba(18,10,5,.6);font-size:11px;color:rgba(255,241,220,.75)}
+@media(min-width:920px){
+  .hero-in{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
+  .hero-vis{margin-top:0}
+}
+
+/* ---------- stats strip ---------- */
+.stats-wrap{background:var(--cream);padding:0 16px}
+.stats{max-width:1180px;margin:-32px auto 0;position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px 10px;padding:20px 14px;border-radius:24px;background:linear-gradient(180deg,#2E1910,#1B0F09);
+  border:1px solid rgba(255,180,50,.28);box-shadow:0 20px 44px rgba(30,17,10,.35)}
+.stat{text-align:left}
+.stat b{display:block;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:30px;line-height:1.05;color:var(--gold)}
+.stat strong{display:block;margin-top:6px;font-size:13.5px;font-weight:800;color:#FFF1DC;letter-spacing:-.01em}
+.stat span{display:block;margin-top:3px;font-size:11.5px;color:#D9B99A;line-height:1.45}
+@media(min-width:760px){
+  .stats{grid-template-columns:repeat(4,minmax(0,1fr));padding:22px 20px}
+  .stat{text-align:center;border-left:1px solid rgba(255,180,50,.16)}
+  .stat:first-child{border-left:0}
+}
+
+/* ---------- section heads ---------- */
+.sec-head h2{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:clamp(25px,6.4vw,38px);
+  line-height:1.26;color:var(--roast-800);letter-spacing:-.01em;word-break:keep-all}
+.sec-head h2 em{font-style:normal;color:var(--ember)}
+.sec-head p{margin:10px 0 0;font-size:14.5px;line-height:1.62;color:var(--ink-2);word-break:keep-all}
+.sec-head.light h2{color:#FFF4E2}
+.sec-head.light h2 em{color:var(--gold)}
+.sec-head.light p{color:#E9CDAC}
+
+/* ---------- products ---------- */
+.products{padding:32px 0 46px;background:linear-gradient(180deg,#FFF4E3 0%,#FFF9F0 62%,#FFFBF5 100%)}
+.tabs-bar{position:sticky;top:calc(var(--hdr) + env(safe-area-inset-top));z-index:40;margin:16px -16px 0;padding:10px 16px;
+  background:rgba(255,246,232,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.tabs-bar.stuck{border-bottom-color:var(--line);box-shadow:0 8px 20px rgba(43,23,16,.08)}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px}
+.tabs::-webkit-scrollbar{display:none}
+.chip-t{flex:none;display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 15px;border-radius:999px;
+  border:1.5px solid #E2CCAD;background:#FFFBF4;color:#6A4B34;font-size:14px;font-weight:800;cursor:pointer;white-space:nowrap;
+  -webkit-tap-highlight-color:transparent;transition:background .15s,color .15s,border-color .15s}
+.chip-t .n{font-size:11.5px;font-weight:800;opacity:.6}
+.chip-t[aria-pressed="true"]{background:var(--roast-800);border-color:var(--roast-800);color:#FFE9CC;box-shadow:0 8px 16px rgba(43,23,16,.22)}
+.chip-t:active{transform:scale(.97)}
+@media(min-width:760px){.tabs-bar{margin-left:-24px;margin-right:-24px;padding-left:24px;padding-right:24px}}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(min-width:1060px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}}
+
+.card{display:flex;flex-direction:column;background:#FFFCF7;border:1.5px solid #EAD6BA;border-radius:20px;overflow:hidden;
+  box-shadow:0 6px 18px rgba(90,52,28,.06)}
+.card-media{position:relative;display:block;width:100%;aspect-ratio:3/4;padding:0;border:0;
+  background:linear-gradient(180deg,#FBF0DE,#F3E0C5);cursor:pointer;overflow:hidden;-webkit-tap-highlight-color:transparent}
+.card-media img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .3s}
+.card-media:active img{transform:scale(1.04)}
+.card-body{display:flex;flex-direction:column;flex:1;padding:10px 10px 12px;gap:4px}
+.badge{position:absolute;display:inline-flex;align-items:center;gap:3px;height:25px;padding:0 8px;border-radius:999px;
+  font-size:11px;font-weight:800;white-space:nowrap}
+.badge.cool{left:8px;top:8px;background:rgba(22,101,52,.94);color:#F3FFF4}
+.badge.frozen{left:8px;top:8px;background:rgba(10,61,107,.94);color:#EAF4FF}
+.badge.frozen .ic{width:12px;height:12px;stroke-width:2.4}
+.badge.wt{right:8px;bottom:8px;background:rgba(26,14,8,.86);color:#FFD27A;font-family:'Jua','Pretendard',sans-serif;
+  font-weight:400;font-size:13.5px;height:27px;padding:0 10px}
+.badge.pick{right:8px;top:8px;background:linear-gradient(135deg,#FFC14D,#F59E0B);color:#3A1C06;font-family:'Jua','Pretendard',sans-serif;
+  font-weight:400;font-size:12.5px}
+.card-name{margin:2px 0 0;font-size:14.5px;font-weight:800;line-height:1.32;color:var(--ink);letter-spacing:-.01em;word-break:keep-all}
+.card-raw{margin:0;font-size:11.5px;line-height:1.45;color:var(--ink-2);word-break:keep-all}
+.card-kcal{margin:0;font-size:11px;color:var(--muted);line-height:1.4}
+.card-price{margin:auto 0 0;padding-top:6px;font-size:13px;font-weight:800;color:var(--ember)}
+.card-btns{display:flex;flex-direction:column;gap:6px;padding-top:6px}
+.btn-line,.btn-add{min-height:44px;border-radius:12px;font-weight:800;font-size:13px;display:inline-flex;align-items:center;
+  justify-content:center;gap:5px;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .08s,background .15s;text-decoration:none}
+.btn-line{background:#FFF7EA;border:1.5px solid #DCC4A3;color:#5B3B26}
+.btn-add{border:0;background:linear-gradient(135deg,#FF9A4D 0%,#F26D19 52%,#E2570F 100%);color:#fff;box-shadow:0 6px 14px rgba(242,109,25,.28)}
+.btn-add.added{background:linear-gradient(135deg,#23925A,#166534);box-shadow:0 6px 14px rgba(22,101,52,.28)}
+.btn-line:active,.btn-add:active{transform:scale(.97)}
+.btn-gold{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:0 14px;border-radius:12px;
+  background:linear-gradient(135deg,#FFC14D,#FF9A2E);color:#3A1C06;font-weight:800;font-size:13.5px;text-decoration:none;cursor:pointer}
+.btn-gold .ic{width:16px;height:16px;stroke-width:2.6}
+.card.promo{position:relative;overflow:hidden;justify-content:center;padding:18px 14px;border-color:rgba(255,180,50,.35);
+  background:radial-gradient(120% 90% at 100% 0%, rgba(242,109,25,.5), transparent 60%),linear-gradient(160deg,#2B1710,#1A0E08);min-height:240px}
+.promo-k{align-self:flex-start;margin:0;padding:5px 10px;border-radius:999px;background:rgba(255,180,50,.16);
+  border:1px solid rgba(255,180,50,.4);color:#FFD27A;font-size:11.5px;font-weight:800}
+.promo-t{margin:10px 0 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:21px;line-height:1.3;color:#FFF1DC}
+.promo-d{margin:8px 0 14px;font-size:12px;line-height:1.55;color:#E3C8A8}
+.fineprint{margin:14px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted)}
+
+/* ---------- brand (CI × BI) ---------- */
+.brand-sec{padding:52px 0 56px;color:#FFE7C4;
+  background:
+    radial-gradient(90% 55% at 0% 0%, rgba(10,61,107,.4), transparent 58%),
+    radial-gradient(80% 55% at 100% 12%, rgba(242,109,25,.32), transparent 55%),
+    linear-gradient(180deg,#1B0F09 0%,#2B1710 55%,#190E08 100%)}
+.duo{display:grid;gap:14px;margin-top:24px}
+.duo-card{position:relative;overflow:hidden;border-radius:26px;padding:24px 18px 20px;text-align:center;
+  border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.duo-card.ci{background:radial-gradient(120% 90% at 20% 0%, rgba(255,255,255,.14), transparent 50%),linear-gradient(160deg,#0A3D6B 0%,#0D4B5C 55%,#166534 100%)}
+.duo-card.bi{background:radial-gradient(120% 90% at 80% 0%, rgba(255,220,130,.45), transparent 55%),linear-gradient(160deg,#F26D19 0%,#D9321C 62%,#7A1D10 100%)}
+.duo-emblem{width:124px;height:124px;border-radius:50%;background:#FFF4E3;border:4px solid rgba(255,255,255,.55);
+  box-shadow:0 14px 30px rgba(0,0,0,.4);object-fit:cover;display:block;margin:0 auto 12px}
+.duo-role{display:inline-block;margin:0;padding:5px 12px;border-radius:999px;background:rgba(0,0,0,.28);font-size:12.5px;font-weight:800;color:#FFE9CC;letter-spacing:.02em}
+.duo-card h3{margin:8px 0 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:30px;line-height:1.15;color:#FFF6E8;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+.duo-card h3 span{display:block;margin-top:2px;font-family:'Pretendard',sans-serif;font-size:11px;font-weight:800;letter-spacing:.16em;opacity:.8}
+.duo-card ul{list-style:none;margin:16px 0 0;padding:0;text-align:left;display:grid;gap:8px}
+.duo-card li{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;line-height:1.5;font-weight:600;color:#FFF6E8;word-break:keep-all}
+.duo-card li .ic{width:16px;height:16px;margin-top:2px;stroke-width:2.8;color:#FFD27A}
+@media(min-width:820px){.duo{grid-template-columns:1fr 1fr;gap:18px}}
+.brand-shot{margin:18px 0 0;border-radius:24px;overflow:hidden;border:1px solid rgba(255,180,50,.28);position:relative;background:#1A0E08}
+.brand-shot img{display:block;width:100%;height:auto}
+.brand-shot figcaption{position:absolute;left:12px;bottom:12px;right:12px;max-width:fit-content;padding:8px 12px;border-radius:12px;
+  background:rgba(18,10,5,.76);font-size:12.5px;font-weight:700;color:#FFE9CC}
+.sets-title{margin:30px 0 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:23px;color:#FFF1DC}
+.sets{display:grid;gap:12px;margin-top:12px}
+@media(min-width:820px){.sets{grid-template-columns:repeat(3,1fr);gap:16px}}
+.set-card{display:flex;flex-direction:column;gap:6px;background:rgba(255,244,227,.07);border:1px solid rgba(255,180,50,.26);border-radius:20px;padding:16px 16px 14px}
+.set-card h4{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:19px;color:var(--gold);line-height:1.3}
+.set-meta{margin:0;font-size:12px;font-weight:700;color:#FFD9A6;line-height:1.5;word-break:keep-all}
+.set-desc{margin:0 0 8px;font-size:12.5px;color:#E9CDAC;line-height:1.55;word-break:keep-all}
+.set-card .btn-add{margin-top:auto}
+
+/* ---------- b2b ---------- */
+.b2b{padding:48px 0 56px;background:linear-gradient(180deg,#FFF9F0,#FFF1DC)}
+.b2b-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+.b2b-card{background:#FFFCF7;border:1.5px solid #EAD6BA;border-radius:20px;padding:16px;box-shadow:0 6px 18px rgba(90,52,28,.05)}
+.b2b-card h3{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:19px;line-height:1.3;color:var(--roast-800);letter-spacing:-.01em}
+.b2b-card p{margin:7px 0 0;font-size:13px;line-height:1.6;color:var(--ink-2);word-break:keep-all}
+@media(min-width:560px){.b2b-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.b2b-grid{grid-template-columns:repeat(4,1fr);gap:14px}}
+.call-card{display:flex;align-items:center;gap:12px;margin-top:16px;padding:16px;border-radius:22px;
+  background:linear-gradient(135deg,#2B1710,#49230F);color:#FFF1DC;border:1px solid rgba(255,180,50,.35);
+  box-shadow:0 14px 30px rgba(43,23,16,.25);text-decoration:none}
+.call-ic{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#FF9A4D,#F26D19);display:grid;place-items:center;flex:none;color:#fff}
+.call-ic .ic{width:22px;height:22px}
+.call-tx{display:flex;flex-direction:column;min-width:0}
+.call-tx small{font-size:11.5px;font-weight:700;color:#FFD27A}
+.call-tx strong{font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:25px;line-height:1.15;color:#FFF4E2;letter-spacing:.02em}
+.call-tx span{font-size:11.5px;color:#D9B99A;line-height:1.4;margin-top:2px}
+.call-go{margin-left:auto;flex:none;background:var(--ember);color:#fff;font-weight:800;font-size:13.5px;padding:11px 14px;border-radius:12px;white-space:nowrap}
+
+.inq{margin-top:16px;background:#FFFCF7;border:1.5px solid #EAD6BA;border-radius:24px;padding:18px 16px;box-shadow:0 10px 26px rgba(90,52,28,.07)}
+.inq h3{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:23px;color:var(--roast-800)}
+.inq .inq-sub{margin:6px 0 0;font-size:13px;line-height:1.6;color:var(--ink-2);word-break:keep-all}
+.row2{display:grid}
+@media(min-width:640px){.row2{grid-template-columns:1fr 1fr;gap:0 12px}}
+.field{margin-top:12px}
+.field label{display:block;margin-bottom:6px;font-size:12.5px;font-weight:800;color:#5B3B26}
+.field label small{font-weight:600;color:var(--muted);margin-left:4px}
+.inp{display:block;width:100%;min-height:50px;padding:12px 14px;border-radius:14px;border:1.5px solid #E0CBAF;background:#FFF7EA;
+  font-family:inherit;font-size:16px;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s,background .15s;-webkit-appearance:none;appearance:none}
+textarea.inp{min-height:88px;resize:vertical;line-height:1.55}
+.inp::placeholder{color:#B49B83}
+.inp:focus{border-color:var(--ember);background:#fff;box-shadow:0 0 0 3px rgba(242,109,25,.18)}
+select.inp{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236A5240' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+.field.error .inp{border-color:var(--chili);box-shadow:0 0 0 3px rgba(217,50,28,.14)}
+.err{margin:5px 0 0;font-size:12px;font-weight:700;color:var(--chili);display:none}
+.field.error .err{display:block}
+.inq-btn{margin-top:16px;width:100%;min-height:54px;font-size:16px}
+.inq-result{margin-top:14px;background:#24130C;border-radius:18px;padding:14px;border:1px solid rgba(255,180,50,.3)}
+.inq-result pre{margin:0;white-space:pre-wrap;word-break:break-word;font-family:'Pretendard',sans-serif;font-size:13.5px;line-height:1.65;color:#FFE9CC;-webkit-user-select:text;user-select:text}
+.res-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.res-btns .btn-gold{grid-column:1/-1;min-height:48px;font-size:14.5px;border:0;cursor:pointer;font-family:inherit}
+.res-btns .btn-gold .ic{width:16px;height:16px;stroke-width:2.6}
+.btn-outline-light{min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:5px;border-radius:12px;
+  border:1.5px solid rgba(255,231,196,.45);color:#FFE9CC;font-weight:800;font-size:14px;text-decoration:none;padding:0 12px}
+button.btn-outline-light{background:transparent;font-family:inherit;cursor:pointer}
+@media(min-width:640px){.res-btns{grid-template-columns:1.3fr 1fr 1fr}.res-btns .btn-gold{grid-column:auto}}
+.res-hint{margin:10px 0 0;font-size:11.5px;line-height:1.55;color:#D9B99A}
+
+/* ---------- footer ---------- */
+.foot{background:#120A05;color:#D9B99A;border-top:1px solid rgba(255,180,50,.2);padding:28px 0 calc(30px + env(safe-area-inset-bottom) + 76px)}
+.foot-brand{display:flex;align-items:center;gap:8px}
+.foot-brand img{width:30px;height:30px;border-radius:50%}
+.foot-brand span{font-size:13px;font-weight:700;color:#FFE7C4;display:flex;align-items:center;gap:5px}
+.foot-brand em{font-style:normal;opacity:.6;font-size:11px}
+.foot-brand b{font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:19px;color:var(--gold)}
+.foot-info{margin-top:14px;display:grid;gap:4px;font-size:12.5px;line-height:1.55}
+.foot-info div{display:flex;gap:8px;flex-wrap:wrap}
+.foot-info span{color:#9C7F63;flex:none;min-width:104px;font-weight:700}
+.foot-info b{color:#FFE7C4;font-weight:800}
+.foot-info a{color:#FFD27A;text-decoration:none;border-bottom:1px solid rgba(255,210,122,.35)}
+.foot-links{display:flex;gap:14px;margin-top:16px;flex-wrap:wrap}
+.foot-links a{color:#D9B99A;font-size:12.5px;font-weight:700;text-decoration:none}
+.foot-copy{margin:16px 0 0;font-size:11.5px;color:#7E6249;line-height:1.6}
+
+/* ---------- bottom bag bar + toast ---------- */
+.bagbar{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));z-index:55;width:min(560px,calc(100vw - 24px));
+  display:flex;align-items:center;gap:10px;padding:10px 12px 10px 16px;border-radius:20px;
+  border:1.5px solid rgba(255,180,50,.45);background:linear-gradient(135deg,#2B1710,#1A0E08);color:#FFE9CC;text-align:left;
+  cursor:pointer;box-shadow:0 16px 40px rgba(0,0,0,.45);opacity:0;pointer-events:none;
+  transform:translateX(-50%) translateY(20px);transition:transform .25s,opacity .25s;min-height:62px;-webkit-tap-highlight-color:transparent}
+.bagbar.show{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.bagbar .bb-tx{display:flex;flex-direction:column;min-width:0}
+.bagbar .bb-tx b{font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:18px;line-height:1.2;color:#FFE9CC}
+.bagbar .bb-tx b em{font-style:normal;color:var(--gold);margin-left:2px}
+.bagbar .bb-tx small{font-size:11px;color:#D9B99A;margin-top:2px}
+.bagbar .go{margin-left:auto;flex:none;background:linear-gradient(135deg,#FF9A4D,#F26D19 55%,#E2570F);color:#fff;font-weight:800;
+  font-size:13.5px;padding:11px 14px;border-radius:12px;white-space:nowrap}
+.toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));z-index:78;max-width:calc(100vw - 32px);
+  background:#1E110A;color:#FFE9CC;border:1px solid rgba(255,180,50,.4);border-radius:999px;padding:11px 18px;
+  font-size:13.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 12px 30px rgba(0,0,0,.4);
+  opacity:0;pointer-events:none;transform:translateX(-50%) translateY(10px);transition:opacity .2s,transform .2s}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- overlay & sheets ---------- */
+.overlay{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center}
+.scrim{position:absolute;inset:0;background:rgba(12,6,3,.64);opacity:0;transition:opacity .25s;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+.overlay.open .scrim{opacity:1}
+.sheet{position:relative;z-index:1;display:flex;flex-direction:column;width:100%;max-width:560px;max-height:92vh;max-height:92dvh;
+  background:var(--cream-2);border-radius:26px 26px 0 0;box-shadow:0 -10px 50px rgba(0,0,0,.5);
+  transform:translateY(28px);opacity:0;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .2s;overflow:hidden;
+  padding-bottom:env(safe-area-inset-bottom)}
+.sheet.open{transform:none;opacity:1}
+@media(min-width:720px){
+  .overlay{align-items:center;padding:20px}
+  .sheet{max-width:640px;border-radius:28px;max-height:88vh;transform:translateY(12px) scale(.985)}
+  .sheet.bag-sheet{max-width:560px}
+  .sheet.open{transform:none}
+}
+.sheet-head{display:flex;align-items:center;gap:10px;padding:14px 14px 10px 18px;border-bottom:1px solid var(--line);flex:none}
+.sheet-head h2{margin:0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:21px;line-height:1.25;color:var(--roast-800);
+  flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sheet-x{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:#F1E1C8;color:#5B3B26;display:grid;place-items:center;cursor:pointer}
+.sheet-x .ic{width:20px;height:20px;stroke-width:2.4}
+.sheet-body{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:14px 16px 18px}
+.sheet-foot{flex:none;display:flex;align-items:center;gap:10px;padding:10px 16px 12px;border-top:1px solid var(--line);background:#FFF8EC}
+.stp{display:flex;align-items:center;flex:none;height:50px;border:1.5px solid #DCC3A2;border-radius:14px;background:#fff;overflow:hidden}
+.stp button{width:44px;height:46px;border:0;background:transparent;color:#5B3B26;display:grid;place-items:center;cursor:pointer}
+.stp button .ic{width:18px;height:18px;stroke-width:2.6}
+.stp span{min-width:34px;text-align:center;font-weight:800;font-size:16px;color:var(--ink)}
+.stp.sm{height:42px;border-radius:12px}
+.stp.sm button{width:36px;height:38px}
+.stp.sm span{min-width:24px;font-size:14px}
+.sheet-foot .btn-add{flex:1;height:52px;font-size:16px;border-radius:16px}
+
+/* product sheet */
+.ps-media{display:grid;grid-template-columns:.88fr 1.12fr;gap:8px}
+.ps-fig{position:relative;margin:0;border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#FBF0DE,#F3E0C5);height:236px}
+.ps-pack{cursor:zoom-in;border:0;padding:0}
+.ps-pack img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.ps-food img{display:block;width:100%;height:100%;object-fit:cover}
+.ps-fig figcaption{position:absolute;left:8px;bottom:8px;padding:4px 8px;border-radius:8px;background:rgba(18,10,5,.72);color:#FFE9CC;font-size:10.5px;font-weight:700}
+.ps-name{margin:14px 0 0;font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:26px;line-height:1.2;color:var(--roast-800);
+  display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.ps-name span{font-family:'Pretendard',sans-serif;font-size:15px;font-weight:800;color:var(--ember)}
+.ps-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ps-chips .chip{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:800;
+  background:#F6E7CF;color:#5B3B26;border:1px solid #E6D0B2;white-space:nowrap}
+.ps-chips .chip.cool{background:#E7F3E9;border-color:#BFDCC6;color:#14532D}
+.ps-chips .chip.frozen{background:#E3EEF9;border-color:#BCD4EC;color:#0A3D6B}
+.ps-chips .chip.haccp{background:#E7F3E9;border-color:#BFDCC6;color:#166534}
+.ps-chips .chip.price{background:#FFE3CC;border-color:#F4B88A;color:#C2410C}
+.ps-chips .chip .ic{width:13px;height:13px;stroke-width:2.4}
+.ps-lead{margin:12px 0 0;font-size:14px;line-height:1.62;color:var(--ink-2);word-break:keep-all}
+.ps-h{margin:20px 0 8px;font-size:14px;font-weight:800;color:var(--roast-800);display:flex;align-items:baseline;gap:6px}
+.ps-h small{font-size:11.5px;font-weight:700;color:var(--muted)}
+.kv{margin:0;display:grid}
+.kv>div{display:grid;grid-template-columns:88px 1fr;gap:8px;padding:9px 0;border-bottom:1px dashed #E4CFB2}
+.kv dt{font-size:12.5px;font-weight:800;color:var(--muted)}
+.kv dd{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink);word-break:keep-all}
+.kv-sub{display:block;margin-top:2px;font-size:12px;color:var(--muted)}
+.nutri{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.nutri>div{display:flex;justify-content:space-between;align-items:center;gap:6px;background:#FFF3E0;border:1px solid #EAD6BA;border-radius:10px;padding:8px 10px;font-size:12px}
+.nutri span{color:#6A5240;font-weight:700}
+.nutri b{font-weight:800;color:var(--ink);white-space:nowrap}
+.nutri-none{margin:0;padding:12px;border-radius:12px;background:#FFF3E0;border:1px solid #EAD6BA;font-size:13px;color:var(--ink-2);line-height:1.55}
+.nut-note{margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.5}
+.cook-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cook-chips span{padding:7px 11px;border-radius:999px;background:#FFE3CC;border:1px solid #F4B88A;color:#9A3412;font-size:12.5px;font-weight:800}
+.howto{margin:10px 0 0;font-size:13.5px;line-height:1.62;color:var(--ink-2);word-break:keep-all}
+.allergen{margin:16px 0 0;padding:11px 12px;border-radius:12px;background:#FFF3DC;border:1px solid #EBD4B0;font-size:12px;line-height:1.55;color:#6A5240;word-break:keep-all}
+.allergen b{display:block;font-size:12px;color:#8A5A20;margin-bottom:2px}
+
+/* bag sheet */
+.bi-row{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px dashed #E4CFB2}
+.bi-row img{width:56px;height:56px;border-radius:12px;object-fit:contain;background:linear-gradient(180deg,#FBF0DE,#F3E0C5);flex:none}
+.bi-in{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.bi-in b{font-size:14px;font-weight:800;color:var(--ink);line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bi-in span{font-size:12px;color:var(--muted)}
+.bi-x{flex:none;width:44px;height:44px;border-radius:12px;border:1.5px solid #DCC4A3;background:#FFF7EA;color:#8A5A20;display:grid;place-items:center;cursor:pointer}
+.bi-x .ic{width:16px;height:16px;stroke-width:2.4}
+.bag-save{margin:14px 0 0;font-size:12px;color:var(--muted);line-height:1.5}
+.bag-cta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.bag-cta a,.bag-cta button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:12px;
+  font-weight:800;font-size:13.5px;text-decoration:none;cursor:pointer;font-family:inherit;padding:0 10px;-webkit-tap-highlight-color:transparent}
+.bag-cta .bag-sms,.bag-cta .bag-copy{background:#FFF7EA;border:1.5px solid #DCC4A3;color:#5B3B26}
+.bag-cta .ic{width:16px;height:16px;stroke-width:2.6}
+.bag-foot{flex-direction:column;align-items:stretch;gap:8px}
+.bf-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--roast-800)}
+.bf-top b{font-family:'Jua','Pretendard',sans-serif;font-weight:400;font-size:19px;color:var(--ember);margin:0 1px}
+.bf-note{font-size:11.5px;font-weight:600;color:var(--muted)}
+.bf-btns{display:flex;gap:8px}
+.bf-btns .btn-line.big{flex:1;height:50px;font-size:13.5px;gap:5px;padding:0 8px}
+.bf-btns .btn-add.big{flex:1;height:50px;font-size:14px;border-radius:14px}
+.bag-empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:26px 10px}
+.bag-empty .ic.big{width:46px;height:46px;color:#C9A77F;stroke-width:1.6}
+.bag-empty p{margin:0;font-size:14px;line-height:1.6;color:var(--ink-2)}
+.bag-empty p b{color:var(--ink);font-size:15px}
+.bag-empty .btn-add{padding:0 20px;min-height:48px;font-size:14.5px}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;z-index:95;background:rgba(8,4,2,.96);display:flex;align-items:center;justify-content:center;padding:10px;
+  opacity:0;transition:opacity .18s;cursor:zoom-out}
+.lightbox.open{opacity:1}
+.lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px}
+.light-x{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;height:44px;padding:0 14px;border-radius:999px;border:0;
+  background:rgba(255,244,227,.14);color:#FFE9CC;font-weight:800;font-size:13px;cursor:pointer}
+.light-hint{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));font-size:12px;color:rgba(255,233,204,.6);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="4.9" y1="4.9" x2="19.1" y2="19.1"/><line x1="19.1" y1="4.9" x2="4.9" y2="19.1"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="동원축산 × 동덕이, 맨 위로">
+      <img class="brand-ci" src="assets/ci-mark.webp" alt="" width="256" height="256">
+      <span class="brand-ci-t">동원축산</span>
+      <span class="brand-x" aria-hidden="true">×</span>
+      <span class="brand-bi-t">동덕이</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#products">제품</a>
+      <a href="#brand">브랜드</a>
+      <a href="#b2b">납품·홈쇼핑</a>
+      <a href="#inquiry">문의</a>
+    </nav>
+    <button type="button" class="bag-btn" id="bagBtn" aria-label="문의함 열기">
+      <svg class="ic"><use href="#i-bag"></use></svg>
+      <span class="bag-lbl">문의함</span>
+      <span class="bag-n" id="bagN">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-in">
+      <div class="hero-copy">
+        <span class="hero-pill"><span class="dot"></span>경남 양산 물금 · 동원축산 직송</span>
+        <h1>양산에서 온 불맛 가득한<br>오리 한 끼, <em>동덕이</em></h1>
+        <p class="hero-sub">국내산 유황오리 양념불고기부터 훈제, 육즙 가득 오리함박, 매콤 닭갈비까지 — 냉장·냉동 그대로 양산에서 보내드립니다.</p>
+        <div class="hero-tags">
+          <span><svg class="ic"><use href="#i-check"></use></svg>HACCP 인증</span>
+          <span><svg class="ic"><use href="#i-check"></use></svg>국내산 유황오리</span>
+          <span><svg class="ic"><use href="#i-check"></use></svg>냉장·냉동 직배송</span>
+          <span><svg class="ic"><use href="#i-check"></use></svg>B2B 대량 납품</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn-ember" href="#products">제품 전체 보기</a>
+          <a class="btn-outline" href="#b2b">도매·납품 문의</a>
+        </div>
+      </div>
+      <div class="hero-vis">
+        <div class="hero-frame">
+          <img class="hero-main" src="assets/food-hero.jpg" alt="지글지글 끓는 양념오리불고기 조리 예시" width="1000" height="750" fetchpriority="high">
+          <img class="hero-stamp" src="assets/bi-mark.webp" alt="동덕이 BI 엠블럼" width="256" height="256">
+          <span class="hero-chip">지글지글 양념오리불고기</span>
+          <span class="hero-note">조리 예시</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-wrap" aria-label="동원축산 핵심 강점">
+    <div class="stats">
+      <div class="stat"><b>100%</b><strong>국내산 유황오리 원육</strong><span>양념불고기·생오리 라인업</span></div>
+      <div class="stat"><b>HACCP</b><strong>안전관리인증</strong><span>식품의약품안전처 안전관리인증</span></div>
+      <div class="stat"><b>7종</b><strong>냉장·냉동 라인업</strong><span>오리·닭·함박 7종</span></div>
+      <div class="stat"><b>B2B</b><strong>소매·업소·OEM·홈쇼핑</strong><span>대량·맞춤 견적 상담</span></div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2>오늘 한 끼는, <em>동덕이 7종</em></h2>
+        <p>실제 제품 라벨과 영양성분 그대로 담았어요. 가격·단가는 문의 후 확정됩니다.</p>
+      </header>
+      <div class="tabs-bar" id="tabsBar">
+        <div class="tabs" id="tabs" role="group" aria-label="제품 카테고리"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="fineprint">· 제품 사진은 실제 포장, 조리 예시 사진은 연출 컷입니다. · 표시된 소비기한은 각 제품 라벨에 찍힌 예시이며 실제 제품은 전면 하단 표시일까지입니다. · 가격·단가는 문의 후 확정됩니다.</p>
+    </div>
+  </section>
+
+  <!-- BRAND: CI × BI -->
+  <section class="brand-sec" id="brand">
+    <div class="wrap">
+      <header class="sec-head light">
+        <h2>동원축산의 믿음, <em>동덕이</em>의 불맛</h2>
+        <p>CI는 원육의 신뢰를, BI는 한 입 베어 물고 싶은 식욕을 맡습니다.</p>
+      </header>
+
+      <div class="duo">
+        <article class="duo-card ci">
+          <img class="duo-emblem" src="assets/ci-emblem.webp" alt="동원축산 CI 엠블럼" width="512" height="512" loading="lazy">
+          <p class="duo-role">신뢰 · 청정 원육</p>
+          <h3>동원축산 <span>DONGWON LIVESTOCK</span></h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-check"></use></svg>국내산 유황오리·국내산 오리 원육</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>HACCP 안전관리인증 제품</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>경남 양산 물금 공장·영업소</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>사업자 248-24-00480 · 대표 김소정</li>
+          </ul>
+        </article>
+        <article class="duo-card bi">
+          <img class="duo-emblem" src="assets/bi-emblem.webp" alt="동덕이 BI 엠블럼" width="512" height="512" loading="lazy">
+          <p class="duo-role">불맛 · 직화 식욕 자극</p>
+          <h3>동덕이 <span>DONGDUCK</span></h3>
+          <ul>
+            <li><svg class="ic"><use href="#i-check"></use></svg>불향 가득 양념오리불고기·주물럭</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>노릇한 훈제·육즙 함박·매콤 닭갈비</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>홈쇼핑·숏폼·스마트스토어용 식욕 자극 브랜드</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>동원축산의 맛있는 얼굴</li>
+          </ul>
+        </article>
+      </div>
+
+      <figure class="brand-shot">
+        <img src="assets/brand-package.jpg" alt="동덕이 리뉴얼 푸드 패키지 목업 — 파우치·선물 박스·쇼핑백" width="1024" height="576" loading="lazy">
+        <figcaption>동덕이 리뉴얼 패키지 — 보기만 해도 먹고 싶은 브랜드</figcaption>
+      </figure>
+
+      <h3 class="sets-title">동덕이 세트 제안</h3>
+      <div class="sets">
+        <article class="set-card">
+          <h4>오리·닭 반반 패밀리 세트</h4>
+          <p class="set-meta">양념오리불고기 + 웰빙 닭갈비 · 분리 포장 합포장</p>
+          <p class="set-desc">오리와 닭을 반반씩 — 온 가족이 둘러앉기 좋은 한 상. 구성·중량 상담 환영.</p>
+          <button type="button" class="btn-add" data-add="set1" data-label="세트 문의 담기">세트 문의 담기</button>
+        </article>
+        <article class="set-card">
+          <h4>홈쇼핑·선물세트</h4>
+          <p class="set-meta">공영홈쇼핑·인포벨·라이브커머스·명절 선물 구성</p>
+          <p class="set-desc">방송·선물용 세트 구성과 식품 QA·영상 제작까지 함께 상담해요.</p>
+          <button type="button" class="btn-add" data-add="set2" data-label="세트 문의 담기">세트 문의 담기</button>
+        </article>
+        <article class="set-card">
+          <h4>캠핑·혼밥 소포장</h4>
+          <p class="set-meta">500g 단위 소포장 — 양념불고기·간장 주물럭·닭갈비</p>
+          <p class="set-desc">1~2인 가구, 캠핑·혼밥 한 끼에 딱 맞는 크기.</p>
+          <button type="button" class="btn-add" data-add="set3" data-label="세트 문의 담기">세트 문의 담기</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- B2B -->
+  <section class="b2b" id="b2b">
+    <div class="wrap">
+      <header class="sec-head">
+        <h2>식당·급식·유통·홈쇼핑, <em>동원축산</em>과 함께하세요</h2>
+        <p>냉장·냉동 7종을 업태에 맞게 — 납품·OEM·방송 세트 구성까지 상담해 드립니다.</p>
+      </header>
+
+      <div class="b2b-grid">
+        <article class="b2b-card">
+          <h3>식당·급식·프랜차이즈</h3>
+          <p>1kg~6kg 업소용 중량, 정기 납품과 메뉴 개발까지 상담해 드려요.</p>
+        </article>
+        <article class="b2b-card">
+          <h3>유통사·정육점·온라인몰</h3>
+          <p>7종 라인업과 소포장·세트 구성 — 스마트스토어·틱톡 판매에도 대응합니다.</p>
+        </article>
+        <article class="b2b-card">
+          <h3>공영홈쇼핑·인포벨·라이브커머스</h3>
+          <p>방송용 세트 구성과 식품 QA 서류·영상 제작 협업까지 함께 상담해요.</p>
+        </article>
+        <article class="b2b-card">
+          <h3>해외 수출 상담</h3>
+          <p>수출 서류와 바이어 상담 문의를 받습니다.</p>
+        </article>
+      </div>
+
+      <a class="call-card" href="tel:0553815252">
+        <span class="call-ic"><svg class="ic"><use href="#i-phone"></use></svg></span>
+        <span class="call-tx">
+          <small>바로 전화 상담</small>
+          <strong>055-381-5252</strong>
+          <span>고객센터·납품문의 055-381-5252, 5282 · FAX 055-383-2451</span>
+        </span>
+        <span class="call-go">전화 걸기</span>
+      </a>
+
+      <form class="inq" id="inquiry" novalidate>
+        <h3>도매·납품 간편 견적 문의</h3>
+        <p class="inq-sub">아래 내용을 입력해 두면 자동으로 저장되고, 버튼 한 번으로 담당자에게 전달할 문의 문구가 만들어집니다.</p>
+        <div class="row2">
+          <div class="field">
+            <label for="inqCompany">상호 / 담당자</label>
+            <input class="inp" id="inqCompany" name="company" type="text" autocomplete="organization" placeholder="예: 동원식당 김철수">
+            <p class="err">상호 또는 담당자를 입력해 주세요.</p>
+          </div>
+          <div class="field">
+            <label for="inqPhone">연락처</label>
+            <input class="inp" id="inqPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="예: 010-0000-0000">
+            <p class="err">연락처를 입력해 주세요.</p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="inqProduct">관심 제품</label>
+          <select class="inp" id="inqProduct" name="product">
+            <option value="">관심 제품을 선택해 주세요</option>
+            <option value="전체 제품 상담">전체 제품 상담</option>
+            <option value="웰빙오리 양념불고기 1.2kg (냉장)">웰빙오리 양념불고기 1.2kg (냉장)</option>
+            <option value="웰빙오리 양념불고기 500g (냉동)">웰빙오리 양념불고기 500g (냉동)</option>
+            <option value="간장 양념 오리 주물럭 500g (냉동)">간장 양념 오리 주물럭 500g (냉동)</option>
+            <option value="신선 생오리 슬라이스 1.2kg (냉장)">신선 생오리 슬라이스 1.2kg (냉장)</option>
+            <option value="오리훈제 바베큐 슬라이스 1kg (냉장)">오리훈제 바베큐 슬라이스 1kg (냉장)</option>
+            <option value="웰빙 닭갈비 1kg~6kg (냉장)">웰빙 닭갈비 1kg~6kg (냉장)</option>
+            <option value="오리 함박 스테이크 600g 4입 (냉동)">오리 함박 스테이크 600g 4입 (냉동)</option>
+            <option value="동덕이 세트 (반반 패밀리·홈쇼핑·소포장)">동덕이 세트 (반반 패밀리·홈쇼핑·소포장)</option>
+            <option value="OEM·기타 문의">OEM·기타 문의</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="inqNeed">수량 / 용도</label>
+          <input class="inp" id="inqNeed" name="need" type="text" placeholder="예: 식당용 1.2kg 주 200kg / 홈쇼핑 세트 500세트">
+        </div>
+        <div class="field">
+          <label for="inqNote">요청 사항 <small>선택</small></label>
+          <textarea class="inp" id="inqNote" name="note" rows="3" placeholder="예: 샘플 요청, 납부 조건, 희망 납기일 등"></textarea>
+        </div>
+        <button type="submit" class="btn-ember inq-btn">견적 문의 문구 만들기</button>
+
+        <div class="inq-result" id="inqResult" hidden>
+          <pre id="inqText"></pre>
+          <div class="res-btns">
+            <a class="btn-gold" id="inqCall" href="tel:055-381-5252"><svg class="ic"><use href="#i-phone"></use></svg>055-381-5252 전화하기</a>
+            <a class="btn-outline-light" id="inqSms" href="sms:055-381-5252">문자로 문의 보내기</a>
+            <button type="button" class="btn-outline-light" id="inqCopy">문의 문구 복사</button>
+          </div>
+          <p class="res-hint">전화 버튼으로 바로 통화하거나, ‘문자로 문의 보내기’를 누르면 위 문의 내용이 문자 앱에 자동으로 채워져요. ‘문의 문구 복사’로 복사해 카카오톡·문자에 붙여넣어도 됩니다. 입력한 내용은 이 화면에 자동 저장되어 다음에 열어도 그대로 남아 있습니다.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-brand">
+      <img src="assets/ci-mark.webp" alt="" width="256" height="256" loading="lazy">
+      <span>동원축산 <em>×</em> <b>동덕이</b></span>
+    </div>
+    <div class="foot-info">
+      <div><span>상호</span>동원축산</div>
+      <div><span>대표</span>김소정</div>
+      <div><span>사업자등록번호</span><b>248-24-00480</b></div>
+      <div><span>주소</span>경남 양산시 물금읍 범어 647-6 / 오봉로 86</div>
+      <div><span>고객센터·납품문의</span><a href="tel:0553815252">055-381-5252</a>, <a href="tel:0553815282">5282</a> · FAX 055-383-2451</div>
+      <div><span>부정·불량 축산물 신고</span>국번없이 <b>1399</b></div>
+    </div>
+    <div class="foot-links">
+      <a href="#products">제품</a>
+      <a href="#brand">브랜드</a>
+      <a href="#b2b">납품·홈쇼핑</a>
+      <a href="#inquiry">문의</a>
+    </div>
+    <p class="foot-copy">© 2026 동원축산 × 동덕이(DONGDUCK). All rights reserved. · 제품 정보는 각 제품 라벨 기준이며, 조리 예시 사진은 연출 이미지입니다.</p>
+  </div>
+</footer>
+
+<button type="button" class="bagbar" id="bagBar" aria-label="문의함 열기">
+  <span class="bb-tx">
+    <b>문의함 <em id="bagBarN">0</em>개</b>
+    <small>단가·배송비는 상담 후 확정 · 눌러서 확인</small>
+  </span>
+  <span class="go">문의함 보기</span>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="overlay" id="overlay" hidden>
+  <div class="scrim" data-close></div>
+
+  <!-- product detail sheet -->
+  <section class="sheet" id="prodSheet" role="dialog" aria-modal="true" aria-labelledby="psTitle" hidden>
+    <div class="sheet-head">
+      <h2 id="psTitle">제품 상세</h2>
+      <button type="button" class="sheet-x" data-close aria-label="닫기"><svg class="ic"><use href="#i-x"></use></svg></button>
+    </div>
+    <div class="sheet-body" id="prodBody"></div>
+    <div class="sheet-foot">
+      <div class="stp" role="group" aria-label="수량 선택">
+        <button type="button" id="psMinus" aria-label="수량 빼기"><svg class="ic"><use href="#i-minus"></use></svg></button>
+        <span id="psQtyN" aria-live="polite">1</span>
+        <button type="button" id="psPlus" aria-label="수량 더하기"><svg class="ic"><use href="#i-plus"></use></svg></button>
+      </div>
+      <button type="button" class="btn-add" id="psAdd">문의함에 1개 담기</button>
+    </div>
+  </section>
+
+  <!-- inquiry bag sheet -->
+  <section class="sheet bag-sheet" id="bagSheet" role="dialog" aria-modal="true" aria-labelledby="bsTitle" hidden>
+    <div class="sheet-head">
+      <h2 id="bsTitle">문의함</h2>
+      <button type="button" class="sheet-x" data-close aria-label="닫기"><svg class="ic"><use href="#i-x"></use></svg></button>
+    </div>
+    <div class="sheet-body" id="bagBody"></div>
+    <div class="sheet-foot bag-foot" id="bagFoot" hidden>
+      <div class="bf-top"><span>총 <b id="bagFootN">0</b>개</span><span class="bf-note">단가·배송비 상담 후 확정</span></div>
+      <div class="bf-btns">
+        <a class="btn-line big" href="tel:0553815252"><svg class="ic"><use href="#i-phone"></use></svg>전화 055-381-5252</a>
+        <button type="button" class="btn-add big" id="toInq">견적 문의 폼으로</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="lightbox" id="light" hidden>
+  <img id="lightImg" src="" alt="">
+  <button type="button" class="light-x" aria-label="확대 닫기">닫기</button>
+  <span class="light-hint">화면을 탭하면 닫혀요</span>
+</div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s,r){return (r||document).querySelector(s);};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+
+/* ---------------- data ---------------- */
+var PRODUCTS=[
+{
+  id:'p1', name:'웰빙오리 양념불고기', weight:'1.2kg', storage:'냉장', temp:'-2~5℃', badge:'대표',
+  cats:['yangnyeom','chilled'], type:'양념육(비가열제품)',
+  img:'assets/p1-bulgogi-1.2kg.jpg', food:'assets/food-hero.jpg', foodAlt:'지글지글 양념오리불고기 조리 예시',
+  raw:'오리정육(국내산 유황오리) 75% + 양념장 25%',
+  rawSub:'고추장·혼합양념·간장 양념장에 버무린 양념육 (비가열제품)',
+  report:'199806143401', permit:'제1998-0614340호', storeText:'-2~5℃ 냉장보관', expiry:'2027.01.07',
+  short:'100g당 233 kcal · 나트륨 535mg',
+  lead:'양산 동원축산의 대표 메뉴. 매콤달콤 양념이 국내산 유황오리 정육에 배어, 프라이팬 하나로 불맛 한 상이 완성됩니다.',
+  nut:{kcal:'233.2 kcal', na:'535.1 mg', carb:'9.1 g', sugar:'5.3 g', fat:'14.2 g', sat:'4.2 g', trans:'0.0 g', chol:'47.2 mg', pro:'11.4 g'},
+  allergen:'대두, 밀 함유. 같은 제조시설에서 난류·우유·땅콩·게·새우·돼지고기·토마토·닭고기·오징어·조개류를 사용한 제품을 제조하고 있습니다.',
+  cook:['프라이팬','에어프라이어','캠핑','업소용'],
+  howto:'달군 프라이팬에 양념까지 함께 부어 중불에서 5~6분, 국물이 졸아들면 완성. 대파·깻잎·치즈를 곁들이면 더 맛있어요. 반드시 가열 후 드세요.',
+  extra:[['안전관리','HACCP 안전관리인증']]
+},
+{
+  id:'p2', name:'웰빙오리 양념불고기', weight:'500g', storage:'냉동', temp:'-18℃ 이하', badge:null,
+  cats:['yangnyeom','frozen'], type:'양념육(비가열제품)',
+  img:'assets/p2-bulgogi-500g.jpg', food:'assets/food-hero.jpg', foodAlt:'지글지글 양념오리불고기 조리 예시',
+  raw:'오리정육(국내산 유황오리) 75% + 양념장 25%',
+  rawSub:'고추장·혼합양념·간장 양념장에 버무린 양념육 (비가열제품)',
+  report:'199806143401', permit:'제1998-0614340호', storeText:'-18℃ 이하 냉동보관', expiry:'2027.11.18',
+  short:'100g당 233 kcal · 나트륨 535mg',
+  lead:'같은 양념불고기를 500g 냉동으로 — 한 끼 분량이라 캠핑·1~2인 가구에 딱 맞아요.',
+  nut:{kcal:'233.2 kcal', na:'535.1 mg', carb:'9.1 g', sugar:'5.3 g', fat:'16.8 g', sat:'4.2 g', trans:'0.0 g', chol:'47.2 mg', pro:'11.4 g'},
+  allergen:'대두, 밀 함유. 같은 제조시설에서 난류·우유·땅콩·게·새우·돼지고기·토마토·닭고기·오징어·조개류를 사용한 제품을 제조하고 있습니다.',
+  cook:['프라이팬','에어프라이어','캠핑'],
+  howto:'해동 후 프라이팬에 양념까지 부어 중불 5~6분. 에어프라이어는 180℃에서 8~10분, 중간에 한 번 섞어 주세요. 반드시 가열 후 드세요.',
+  extra:[['안전관리','HACCP 안전관리인증']]
+},
+{
+  id:'p3', name:'간장 양념 오리 주물럭', weight:'500g', storage:'냉동', temp:'-18℃ 이하', badge:null,
+  cats:['yangnyeom','frozen'], type:'양념육(비가열제품)',
+  img:'assets/p3-ganjang-500g.jpg', food:'assets/food-ganjang.jpg', foodAlt:'간장 양념 오리 주물럭 조리 예시',
+  raw:'오리정육(국내산) 65% + 양념장 35%',
+  rawSub:'제품명 웰빙간장양념 오리불고기 · 간장 양념육 (비가열제품)',
+  report:'1998061434055', permit:null, storeText:'-18℃ 이하 냉동보관', expiry:'2027.12.08',
+  short:'100g당 214 kcal · 나트륨 446mg',
+  lead:'간장 양념으로 짭짤달콤하게. 불판에 올리면 윤기 흐르는 주물럭 한 접시가 완성됩니다.',
+  nut:{kcal:'214.3 kcal', na:'446.2 mg', carb:'7.0 g', sugar:'5.7 g', fat:'16.6 g', sat:'4.3 g', trans:'0.0 g', chol:'46.9 mg', pro:'9.3 g'},
+  allergen:'대두, 밀 함유. 같은 제조시설에서 난류·우유·땅콩·게·새우·돼지고기·토마토·닭고기·오징어·조개류를 사용한 제품을 제조하고 있습니다.',
+  cook:['프라이팬','숯불구이','캠핑'],
+  howto:'해동 후 프라이팬·불판에 올려 중불 4~5분, 간장 양념이 살짝 졸면 완성. 밥 위에 얹어 덮밥으로도 좋아요. 반드시 가열 후 드세요.',
+  extra:[['안전관리','HACCP 안전관리인증']]
+},
+{
+  id:'p4', name:'신선 생오리 슬라이스', weight:'1.2kg', storage:'냉장', temp:'-2~5℃', badge:null,
+  cats:['fresh','chilled'], type:'포장육',
+  img:'assets/p4-fresh-duck-1.2kg.jpg', food:'assets/food-fresh.jpg', foodAlt:'신선한 생오리 슬라이스 조리 예시',
+  raw:'오리육(국내산 유황오리) 100%',
+  rawSub:'도톰하게 슬라이스한 포장육',
+  report:'200206146786', permit:'제2002-0614678호', storeText:'-2~5℃ 냉장보관', expiry:'2027.01.03',
+  short:'원육 100% · 국내산 유황오리',
+  lead:'국내산 유황오리 원육을 도톰하게 슬라이스 — 숯불에 구워 소금·후추만으로도 고소해요.',
+  nut:null, nutNote:'포장육(단일 원료) 제품으로 별도 영양성분 표기가 없습니다.',
+  allergen:null,
+  cook:['숯불구이','프라이팬','전골·샤브'],
+  howto:'달군 팬이나 숯불에 양면을 살짝 구워 소금·후추에 찍어 드세요. 1.2kg 대용량은 전골·샤브용으로도 좋아요.',
+  extra:[['안전관리','HACCP 안전관리인증'],['취급 참고','포장육 — 구이·전골용']]
+},
+{
+  id:'p5', name:'오리훈제 바베큐 슬라이스', weight:'1kg', storage:'냉장', temp:'-2~5℃', badge:null,
+  cats:['fresh','chilled'], type:'햄(비살균제품)',
+  img:'assets/p5-smoked-duck-1kg.jpg', food:'assets/food-smoked.jpg', foodAlt:'노릇하게 구운 오리훈제 슬라이스 조리 예시',
+  raw:'국내산 오리고기 96.901%',
+  rawSub:'훈연 슬라이스',
+  report:null, permit:null, storeText:'-2~5℃ 냉장보관', expiry:null,
+  short:'가열 후 섭취 · 5억원 배상책임보험',
+  lead:'훈연 향 가득한 바베큐 슬라이스. 가열 후 샐러드·야채와 곁들이면 한 접시가 뚝딱.',
+  nut:null, nutNote:'영양성분표는 제품 뒷면 라벨 기준으로, 상담 시 확인해 드립니다.',
+  allergen:null,
+  cook:['프라이팬','에어프라이어','샐러드·캠핑'],
+  howto:'비살균 제품이라 충분히 가열 후 드세요 — 에어프라이어 180℃ 5~7분 또는 프라이팬에 노릇하게. 샐러드·야채와 곁들이면 좋아요.',
+  extra:[['안전관리','HACCP 인증 · 5억원 생산물배상책임보험'],['유형 참고','햄(비살균제품) — 가열 후 섭취'],['취급·납품','DUCK-SEONG FOOD 협력제품']]
+},
+{
+  id:'p6', name:'웰빙 닭갈비', weight:'1kg~6kg', storage:'냉장', temp:'-2~5℃', badge:null,
+  cats:['dak','chilled'], type:'양념육(비가열제품)', haccp:false,
+  img:'assets/p6-dakgalbi.jpg', food:'assets/food-dakgalbi.jpg', foodAlt:'매콤 웰빙 닭갈비 조리 예시',
+  raw:'계육(국내산) 65% + 양념장 35%',
+  rawSub:'고추장·간장·마늘 양념 닭갈비 (비가열제품)',
+  report:'199806143406', permit:'제2002-0614678호', storeText:'-2~5℃ 냉장보관', expiry:'2027.01.06',
+  short:'100g당 192 kcal · 나트륨 579mg',
+  lead:'매콤달콤 양념 닭갈비를 1kg~6kg 업소용까지 — 철판에 볶고, 볶음밥까지 마무리!',
+  nut:{kcal:'192.4 kcal', na:'579.0 mg', carb:'12.7 g', sugar:'6.4 g', fat:'10.3 g', sat:'2.9 g', trans:'0.0 g', chol:'52.8 mg', pro:'12.2 g'},
+  allergen:'같은 제조시설에서 난류·우유·땅콩·대두·밀·게·새우·돼지고기·토마토·닭고기·오징어·조개류를 사용한 제품을 제조하고 있습니다.',
+  cook:['프라이팬','철판','캠핑'],
+  howto:'해동 후 달군 팬에 양념까지 부어 중불 6~8분. 양배추·고구마·떡을 곁들이면 더 푸짐해요. 반드시 가열 후 드세요.',
+  extra:[['중량 안내','1kg ~ 6kg 주문 가능'],['취급 참고','가열 후 섭취 (비가열 양념육)']]
+},
+{
+  id:'p7', name:'오리 함박 스테이크', weight:'600g (4입)', storage:'냉동', temp:'-18℃ 이하', badge:null,
+  cats:['dak','frozen'], type:'함박 스테이크 · 개별 진공 4입',
+  img:'assets/p7-hambak.jpg', food:'assets/food-hambak.jpg', foodAlt:'육즙 가득 오리 함박 스테이크 조리 예시',
+  raw:'오리정육(국내산) 62.02% + 돼지정육(국내산) 15%',
+  rawSub:'개별 진공 4입 · 판매원 동원축산 / 제조원 이지쿡(주)',
+  report:'20180125032221', permit:null, storeText:'-18℃ 이하 냉동보관', expiry:null,
+  short:'100g당 241 kcal · 단백질 16g',
+  lead:'오리 정육에 돼지 정육을 더해 육즙 가득. 개별 진공 4입이라 한 장씩 꺼내 구워 먹기 좋아요.',
+  nut:{kcal:'240.6 kcal', na:'725.6 mg', pro:'15.7 g'},
+  nutNote:'제공된 라벨 정보 기준(열량·나트륨·단백질). 탄수화물·지방 등 상세 수치는 상담 시 확인해 드립니다.',
+  allergen:null,
+  cook:['프라이팬','에어프라이어','오븐'],
+  howto:'진공팩을 개봉해 해동한 뒤 약불 프라이팬에 양면 5~6분, 또는 에어프라이어 180℃ 10분. 소스·샐러드를 곁들여 한 끼로 즐겨 보세요.',
+  extra:[['안전관리','HACCP 안전관리인증'],['구성','개별 진공 4입'],['판매·제조','판매원 동원축산 / 제조원 이지쿡(주)']]
+}
+];
+
+var SETS=[
+ {id:'set1', name:'오리·닭 반반 패밀리 세트', meta:'양념오리불고기 + 웰빙 닭갈비 · 분리 포장 합포장', img:'assets/food-dakgalbi.jpg'},
+ {id:'set2', name:'홈쇼핑·선물세트', meta:'공영홈쇼핑·인포벨·라이브커머스·명절 선물 구성', img:'assets/food-smoked.jpg'},
+ {id:'set3', name:'캠핑·혼밥 소포장', meta:'500g 단위 소포장 — 양념불고기·간장 주물럭·닭갈비', img:'assets/food-ganjang.jpg'}
+];
+var ALL=PRODUCTS.concat(SETS);
+var FILTERS=[
+ {k:'all',t:'전체'},{k:'yangnyeom',t:'양념오리'},{k:'fresh',t:'생·훈제오리'},{k:'dak',t:'닭·함박'},
+ {k:'chilled',t:'냉장'},{k:'frozen',t:'냉동'}
+];
+
+/* ---------------- saved bag (localStorage, one key per item) ---------------- */
+var QK=function(id){return 'dw_qty_'+id;};
+function getQty(id){var n=parseInt(localStorage.getItem(QK(id))||'0',10);return (isNaN(n)||n<0)?0:n;}
+function setQty(id,n){try{ if(n>0) localStorage.setItem(QK(id),String(n)); else localStorage.removeItem(QK(id)); }catch(e){} refreshBag();}
+function bagItems(){var out=[];ALL.forEach(function(it){var q=getQty(it.id);if(q>0) out.push({it:it,q:q});});return out;}
+function bagTotal(){return bagItems().reduce(function(s,x){return s+x.q;},0);}
+
+/* ---------------- toast ---------------- */
+var toastTimer=null;
+function toast(msg){
+  var t=$('#toast'); t.textContent=msg; t.classList.add('show');
+  clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+}
+
+/* ---------------- grid ---------------- */
+var activeFilter='all';
+var grid=$('#grid');
+
+function countFor(k){return k==='all'?PRODUCTS.length:PRODUCTS.filter(function(p){return p.cats.indexOf(k)>=0;}).length;}
+
+function cardHTML(p){
+  var q=getQty(p.id);
+  var store = p.storage==='냉동'
+    ? '<span class="badge frozen"><svg class="ic"><use href="#i-snow"></use></svg>냉동</span>'
+    : '<span class="badge cool">냉장</span>';
+  var addCls = q?' added':'';
+  var addTxt = q?('담김 ✓ '+q):'문의함 담기';
+  return '<article class="card">'
+    + '<button type="button" class="card-media" data-open="'+p.id+'" aria-label="'+p.name+' '+p.weight+' 상세 보기">'
+    +   '<img src="'+p.img+'" alt="'+p.name+' '+p.weight+' 실제 제품 포장 사진" width="800" height="1067" loading="lazy">'
+    +   store+'<span class="badge wt">'+p.weight+'</span>'+(p.badge?'<span class="badge pick">'+p.badge+'</span>':'')
+    + '</button>'
+    + '<div class="card-body">'
+    +   '<h3 class="card-name">'+p.name+'</h3>'
+    +   '<p class="card-raw">'+p.raw+'</p>'
+    +   '<p class="card-kcal">'+p.short+'</p>'
+    +   '<p class="card-price">가격·단가 문의</p>'
+    +   '<div class="card-btns">'
+    +     '<button type="button" class="btn-line" data-open="'+p.id+'">상세 보기</button>'
+    +     '<button type="button" class="btn-add'+addCls+'" data-add="'+p.id+'" data-label="문의함 담기">'+addTxt+'</button>'
+    +   '</div>'
+    + '</div>'
+    + '</article>';
+}
+var PROMO='<article class="card promo">'
+  + '<p class="promo-k">납품·OEM 상담</p>'
+  + '<h3 class="promo-t">원하는 대로<br>맞춤 견적</h3>'
+  + '<p class="promo-d">식당·급식·유통·홈쇼핑·OEM까지 상담해 드려요.</p>'
+  + '<a class="btn-gold" href="#b2b">납품 문의 <svg class="ic"><use href="#i-arrow"></use></svg></a>'
+  + '</article>';
+
+function renderGrid(){
+  var list = activeFilter==='all' ? PRODUCTS : PRODUCTS.filter(function(p){return p.cats.indexOf(activeFilter)>=0;});
+  grid.innerHTML = list.map(cardHTML).join('') + (activeFilter==='all'?PROMO:'');
+}
+
+var tabsEl=$('#tabs');
+tabsEl.innerHTML = FILTERS.map(function(f){
+  return '<button type="button" class="chip-t" data-f="'+f.k+'" aria-pressed="'+(f.k==='all')+'">'+f.t+'<span class="n">'+countFor(f.k)+'</span></button>';
+}).join('');
+tabsEl.addEventListener('click',function(e){
+  var b=e.target.closest('[data-f]'); if(!b) return;
+  activeFilter=b.getAttribute('data-f');
+  $$('[data-f]',tabsEl).forEach(function(x){x.setAttribute('aria-pressed', x===b?'true':'false');});
+  renderGrid();
+});
+
+/* ---------------- header + sticky tabs shadow ---------------- */
+var hdr=$('#hdr'), tabsBar=$('#tabsBar');
+function onScroll(){
+  var y=window.scrollY||window.pageYOffset||0;
+  hdr.classList.toggle('scrolled', y>10);
+  var hb=hdr.getBoundingClientRect().bottom;
+  var r=tabsBar.getBoundingClientRect();
+  tabsBar.classList.toggle('stuck', y>60 && r.top<=hb+1);
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+
+/* ---------------- overlay sheets ---------------- */
+var overlay=$('#overlay');
+var prodSheet=$('#prodSheet'), bagSheet=$('#bagSheet');
+var light=$('#light');
+var sheetOpen=null, lastFocus=null, lightLast=null;
+var psId=null, psQty=1;
+
+function openSheet(name){
+  lastFocus=document.activeElement;
+  overlay.hidden=false;
+  prodSheet.hidden = name!=='prod';
+  bagSheet.hidden = name!=='bag';
+  document.documentElement.classList.add('lock');
+  requestAnimationFrame(function(){requestAnimationFrame(function(){
+    overlay.classList.add('open');
+    (name==='prod'?prodSheet:bagSheet).classList.add('open');
+  });});
+  sheetOpen=name;
+  if(name==='bag') renderBag();
+  updateBar();
+  var cb=(name==='prod'?prodSheet:bagSheet).querySelector('.sheet-x');
+  setTimeout(function(){try{cb.focus({preventScroll:true});}catch(e){}},80);
+}
+function closeSheet(){
+  if(!sheetOpen) return;
+  overlay.classList.remove('open');
+  prodSheet.classList.remove('open'); bagSheet.classList.remove('open');
+  document.documentElement.classList.remove('lock');
+  sheetOpen=null;
+  updateBar();
+  setTimeout(function(){
+    if(!sheetOpen){ overlay.hidden=true; prodSheet.hidden=true; bagSheet.hidden=true; }
+  },320);
+  if(lastFocus && lastFocus.focus){ setTimeout(function(){try{lastFocus.focus({preventScroll:true});}catch(e){}},20); }
+}
+
+function openLight(src, alt){
+  lightLast=document.activeElement;
+  var im=$('#lightImg'); im.src=src; im.alt=alt+' 라벨 확대';
+  light.hidden=false;
+  requestAnimationFrame(function(){requestAnimationFrame(function(){light.classList.add('open');});});
+  setTimeout(function(){try{$('.light-x').focus({preventScroll:true});}catch(e){}},60);
+}
+function closeLight(){
+  if(light.hidden) return;
+  light.classList.remove('open');
+  setTimeout(function(){light.hidden=true; if(lightLast&&lightLast.focus){try{lightLast.focus({preventScroll:true});}catch(e){}}},190);
+}
+
+light.addEventListener('click',function(e){ if(e.target.closest('.light-x')||e.target.id==='lightImg'||e.target===light) closeLight(); });
+overlay.addEventListener('click',function(e){
+  if(e.target.closest('[data-close]')||e.target.classList.contains('scrim')) closeSheet();
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    if(!light.hidden){ closeLight(); }
+    else if(sheetOpen){ closeSheet(); }
+  }
+});
+
+/* ---------------- product sheet ---------------- */
+function nutriHTML(p){
+  if(!p.nut){
+    return '<p class="nutri-none">'+(p.nutNote||'영양성분 정보는 상담 시 확인해 드립니다.')+'</p>';
+  }
+  var rows=[['열량',p.nut.kcal],['나트륨',p.nut.na],['탄수화물',p.nut.carb],['당류',p.nut.sugar],['지방',p.nut.fat],
+            ['포화지방',p.nut.sat],['트랜스지방',p.nut.trans],['콜레스테롤',p.nut.chol],['단백질',p.nut.pro]]
+    .filter(function(r){return !!r[1];});
+  return '<div class="nutri">'+rows.map(function(r){return '<div><span>'+r[0]+'</span><b>'+r[1]+'</b></div>';}).join('')+'</div>'
+    + (p.nutNote?'<p class="nut-note">'+p.nutNote+'</p>':'');
+}
+
+function productSheetHTML(p){
+  var storeChip = p.storage==='냉동'
+    ? '<span class="chip frozen"><svg class="ic"><use href="#i-snow"></use></svg>냉동 · '+p.temp+'</span>'
+    : '<span class="chip cool">냉장 · '+p.temp+'</span>';
+  var kv=[
+    ['원재료', p.raw + (p.rawSub?'<span class="kv-sub">'+p.rawSub+'</span>':'')],
+    ['제품유형', p.type],
+    ['품목보고번호', p.report ? p.report : 'DUCK-SEONG FOOD 협력제품 · 라벨 뒷면 표기'],
+    ['보관방법', p.storeText],
+    ['소비기한', p.expiry ? (p.expiry+' (예시) · 실제 제품 전면 하단 표시일까지') : '제품 별도 표기 (전면 하단)']
+  ];
+  if(p.permit) kv.push(['영업허가', p.permit]);
+  (p.extra||[]).forEach(function(x){kv.push(x);});
+
+  return ''
+  + '<div class="ps-media">'
+  +   '<figure class="ps-fig ps-pack" id="psPack" role="button" tabindex="0" aria-label="실제 제품 라벨 사진 크게 보기">'
+  +     '<img src="'+p.img+'" alt="'+p.name+' '+p.weight+' 실제 제품 라벨 사진">'
+  +     '<figcaption>실제 라벨 · 탭해서 확대</figcaption>'
+  +   '</figure>'
+  +   '<figure class="ps-fig ps-food">'
+  +     '<img src="'+p.food+'" alt="'+(p.foodAlt||(p.name+' 조리 예시'))+'" loading="lazy">'
+  +     '<figcaption>조리 예시</figcaption>'
+  +   '</figure>'
+  + '</div>'
+  + '<h3 class="ps-name">'+p.name+'<span>'+p.weight+'</span></h3>'
+  + '<div class="ps-chips">'+storeChip+'<span class="chip">'+p.weight+'</span>'+(p.haccp===false?'':'<span class="chip haccp">HACCP</span>')+'<span class="chip price">가격·단가 문의</span></div>'
+  + '<p class="ps-lead">'+p.lead+'</p>'
+  + '<h4 class="ps-h">원재료 · 스펙</h4>'
+  + '<dl class="kv">'+kv.map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>';}).join('')+'</dl>'
+  + '<h4 class="ps-h">영양성분 <small>100g당</small></h4>'
+  + nutriHTML(p)
+  + '<h4 class="ps-h">이렇게 드세요</h4>'
+  + '<div class="cook-chips">'+p.cook.map(function(c){return '<span>'+c+'</span>';}).join('')+'</div>'
+  + '<p class="howto">'+p.howto+'</p>'
+  + (p.allergen?'<p class="allergen"><b>알레르기·주의</b>'+p.allergen+'</p>':'')
+  ;
+}
+
+function syncPsFoot(){
+  $('#psQtyN').textContent = psQty;
+  $('#psAdd').textContent = '문의함에 '+psQty+'개 담기';
+}
+
+function openProduct(id){
+  var p=null;
+  for(var i=0;i<PRODUCTS.length;i++){ if(PRODUCTS[i].id===id){p=PRODUCTS[i];break;} }
+  if(!p) return;
+  psId=id; psQty=1;
+  $('#psTitle').textContent = p.name+' '+p.weight;
+  var body=$('#prodBody');
+  body.innerHTML = productSheetHTML(p);
+  body.scrollTop = 0;
+  syncPsFoot();
+  var pack=$('#psPack');
+  pack.addEventListener('click',function(){openLight(p.img,p.name);});
+  pack.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openLight(p.img,p.name); } });
+  openSheet('prod');
+}
+
+$('#psMinus').addEventListener('click',function(){ if(psQty>1){psQty--; syncPsFoot();} });
+$('#psPlus').addEventListener('click',function(){ if(psQty<99){psQty++; syncPsFoot();} });
+$('#psAdd').addEventListener('click',function(){
+  if(!psId) return;
+  addItem(psId, psQty);
+});
+
+/* ---------------- basket ---------------- */
+function addItem(id,n){
+  var cur=getQty(id);
+  var nx=Math.min(999, cur+n);
+  try{ localStorage.setItem(QK(id),String(nx)); }catch(e){}
+  refreshBag();
+  toast('문의함에 '+n+'개 담았어요 · 총 '+bagTotal()+'개');
+}
+
+function updateBar(){
+  var n=bagTotal();
+  var show = n>0 && !sheetOpen && light.hidden;
+  $('#bagBar').classList.toggle('show', show);
+}
+
+function refreshBag(){
+  var n=bagTotal();
+  var bn=$('#bagN'); bn.textContent=n; bn.classList.toggle('has', n>0);
+  $('#bagBarN').textContent=n;
+  $$('[data-add]').forEach(function(b){
+    var q=getQty(b.getAttribute('data-add'));
+    var lbl=b.getAttribute('data-label')||'문의함 담기';
+    if(q>0){ b.classList.add('added'); b.textContent='담김 ✓ '+q; }
+    else { b.classList.remove('added'); b.textContent=lbl; }
+  });
+  if(sheetOpen==='bag') renderBag();
+  updateBar();
+}
+
+function renderBag(){
+  var items=bagItems();
+  var body=$('#bagBody'), foot=$('#bagFoot');
+  $('#bsTitle').textContent = items.length ? '문의함 · '+bagTotal()+'개' : '문의함';
+  if(!items.length){
+    body.innerHTML = '<div class="bag-empty">'
+      + '<svg class="ic big"><use href="#i-bag"></use></svg>'
+      + '<p><b>아직 문의함이 비어 있어요</b><br>제품 카드의 ‘문의함 담기’를 눌러 담아 보세요.</p>'
+      + '<button type="button" class="btn-add" id="bagGoProducts">제품 보러 가기</button>'
+      + '</div>';
+    foot.hidden=true;
+    return;
+  }
+  var rows=items.map(function(x){
+    var it=x.it, q=x.q;
+    var sub = it.weight ? (it.weight+' · '+it.storage) : it.meta;
+    return '<div class="bi-row">'
+      + '<img src="'+(it.img)+'" alt="" width="56" height="56">'
+      + '<div class="bi-in"><b>'+it.name+'</b><span>'+sub+'</span></div>'
+      + '<div class="stp sm" role="group" aria-label="'+it.name+' 수량">'
+      +   '<button type="button" data-bq="'+it.id+'" data-d="-1" aria-label="'+it.name+' 수량 빼기"><svg class="ic"><use href="#i-minus"></use></svg></button>'
+      +   '<span>'+q+'</span>'
+      +   '<button type="button" data-bq="'+it.id+'" data-d="1" aria-label="'+it.name+' 수량 더하기"><svg class="ic"><use href="#i-plus"></use></svg></button>'
+      + '</div>'
+      + '<button type="button" class="bi-x" data-bx="'+it.id+'" aria-label="'+it.name+' 문의함에서 빼기"><svg class="ic"><use href="#i-x"></use></svg></button>'
+      + '</div>';
+  }).join('');
+  body.innerHTML = rows
+    + '<p class="bag-save">담은 수량은 자동으로 저장돼요. 단가·배송비는 상담 후 확정됩니다.</p>'
+    + '<div class="bag-cta">'
+    +   '<a class="bag-sms" href="'+smsHref(bagInquiryText())+'">문자로 문의 보내기</a>'
+    +   '<button type="button" class="bag-copy" data-bag-copy>문의 내용 복사</button>'
+    + '</div>';
+  foot.hidden=false;
+  $('#bagFootN').textContent = bagTotal();
+}
+
+$('#bagBody').addEventListener('click',function(e){
+  var bq=e.target.closest('[data-bq]');
+  if(bq){ var id=bq.getAttribute('data-bq'); var d=parseInt(bq.getAttribute('data-d'),10)||0; setQty(id,getQty(id)+d); return; }
+  var bx=e.target.closest('[data-bx]');
+  if(bx){ setQty(bx.getAttribute('data-bx'),0); return; }
+  var cp=e.target.closest('[data-bag-copy]');
+  if(cp){ copyText(bagInquiryText(), '문의 내용을 복사했어요'); return; }
+  var go=e.target.closest('#bagGoProducts');
+  if(go){ closeSheet(); goTo('#products'); return; }
+});
+$('#toInq').addEventListener('click',function(){
+  closeSheet();
+  setTimeout(function(){
+    goTo('#inquiry');
+    setTimeout(function(){var c=$('#inqCompany'); if(c) try{c.focus({preventScroll:true});}catch(e){}},450);
+  },180);
+});
+$('#bagBtn').addEventListener('click',function(){ openSheet('bag'); });
+$('#bagBar').addEventListener('click',function(){ openSheet('bag'); });
+
+function goTo(sel){
+  var el=$(sel); if(!el) return;
+  try{ el.scrollIntoView({behavior:'smooth',block:'start'}); }
+  catch(e){ el.scrollIntoView(); }
+}
+
+/* delegated clicks: open product / add to bag */
+document.addEventListener('click',function(e){
+  var op=e.target.closest('[data-open]');
+  if(op){ openProduct(op.getAttribute('data-open')); return; }
+  var ad=e.target.closest('[data-add]');
+  if(ad){ addItem(ad.getAttribute('data-add'),1); return; }
+});
+
+/* ---------------- inquiry form (saved per field) ---------------- */
+var INQ=[
+  ['#inqCompany','dw_inq_company'],
+  ['#inqPhone','dw_inq_phone'],
+  ['#inqProduct','dw_inq_product'],
+  ['#inqNeed','dw_inq_need'],
+  ['#inqNote','dw_inq_note']
+];
+INQ.forEach(function(pair){
+  var el=$(pair[0]), key=pair[1];
+  var saved=null;
+  try{ saved=localStorage.getItem(key); }catch(e){}
+  if(saved!==null){
+    if(el.tagName==='SELECT'){
+      var ok=false;
+      for(var i=0;i<el.options.length;i++){ if(el.options[i].value===saved) ok=true; }
+      el.value = ok ? saved : '';
+    } else {
+      el.value = saved;
+    }
+  }
+  var ev = el.tagName==='SELECT' ? 'change' : 'input';
+  el.addEventListener(ev,function(){
+    try{ if(el.value) localStorage.setItem(key,el.value); else localStorage.removeItem(key); }catch(e){}
+    var f=el.closest('.field');
+    if(f && el.value.trim()) f.classList.remove('error');
+  });
+});
+
+/* ---------------- 외부 웹용: 문자(sms:) 링크 · 문구 복사 ---------------- */
+function isIOSDevice(){
+  var ua=navigator.userAgent||'';
+  return /iPad|iPhone|iPod/.test(ua) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
+}
+function smsHref(txt){
+  // iOS는 sms:번호&body=..., Android는 sms:번호?body=... 형식을 사용해요
+  return 'sms:055-381-5252' + (isIOSDevice() ? '&' : '?') + 'body=' + encodeURIComponent(txt);
+}
+function copyText(txt, okMsg){
+  function fallback(){
+    var ta=document.createElement('textarea');
+    ta.value=txt; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.top='0'; ta.style.left='-9999px'; ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.focus(); ta.select();
+    try{ ta.setSelectionRange(0, txt.length); }catch(e){}
+    var ok=false;
+    try{ ok=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    toast(ok ? okMsg : '길게 눌러 직접 복사해 주세요');
+  }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){toast(okMsg);},fallback);
+  } else { fallback(); }
+}
+
+function bagInquiryText(){
+  var items=bagItems();
+  var company=$('#inqCompany').value.trim();
+  var phone=$('#inqPhone').value.trim();
+  var sel=$('#inqProduct');
+  var prod = sel.value ? sel.options[sel.selectedIndex].text : '';
+  var need=$('#inqNeed').value.trim();
+  var note=$('#inqNote').value.trim();
+  var lines=['[동원축산 × 동덕이 견적 문의]'];
+  if(company) lines.push('· 상호/담당자: '+company);
+  if(phone) lines.push('· 연락처: '+phone);
+  lines.push('· 문의함: '+items.map(function(x){
+    var it=x.it;
+    return it.name + (it.weight ? (' '+it.weight) : '') + ' × '+x.q;
+  }).join(', '));
+  if(prod) lines.push('· 관심 제품: '+prod);
+  if(need) lines.push('· 수량·용도: '+need);
+  if(note) lines.push('· 요청 사항: '+note);
+  lines.push('· 단가·배송비 상담 부탁드립니다.');
+  return lines.join('\n');
+}
+
+function buildInquiryText(){
+  var company=$('#inqCompany').value.trim();
+  var phone=$('#inqPhone').value.trim();
+  var sel=$('#inqProduct');
+  var prod = sel.value ? sel.options[sel.selectedIndex].text : '';
+  var need=$('#inqNeed').value.trim();
+  var note=$('#inqNote').value.trim();
+  var items=bagItems();
+  var lines=[];
+  lines.push('[동원축산 × 동덕이 도매·납품 견적 문의]');
+  lines.push('· 상호/담당자: '+company);
+  lines.push('· 연락처: '+phone);
+  lines.push('· 관심 제품: '+(prod||'미지정'));
+  if(need) lines.push('· 수량·용도: '+need);
+  if(note) lines.push('· 요청 사항: '+note);
+  if(items.length){
+    lines.push('· 문의함: '+items.map(function(x){
+      var it=x.it;
+      return it.name + (it.weight ? (' '+it.weight) : '') + ' × '+x.q;
+    }).join(', '));
+  }
+  return lines.join('\n');
+}
+
+$('#inquiry').addEventListener('submit',function(e){
+  e.preventDefault();
+  var company=$('#inqCompany'), phone=$('#inqPhone');
+  var firstBad=null;
+  [company,phone].forEach(function(el){
+    var bad=!el.value.trim();
+    el.closest('.field').classList.toggle('error',bad);
+    if(bad && !firstBad) firstBad=el;
+  });
+  if(firstBad){ toast('상호/담당자와 연락처를 먼저 입력해 주세요'); try{firstBad.focus();}catch(e){} return; }
+  $('#inqText').textContent = buildInquiryText();
+  var sms=$('#inqSms'); if(sms) sms.setAttribute('href', smsHref($('#inqText').textContent));
+  var res=$('#inqResult'); res.hidden=false;
+  try{ res.scrollIntoView({behavior:'smooth',block:'nearest'}); }catch(e){}
+  toast('견적 문의 문구를 만들었어요');
+});
+
+$('#inqCopy').addEventListener('click',function(){
+  copyText($('#inqText').textContent, '문의 문구를 복사했어요');
+});
+
+/* ---------------- init ---------------- */
+renderGrid();
+refreshBag();
+onScroll();
+})();
+</script>
+</body>
+</html>
